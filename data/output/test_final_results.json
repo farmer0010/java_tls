@@ -1,0 +1,1168 @@
+[
+  {
+    "filename": "PO_PO-2025-0006.pdf",
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.9899607683931079
+    },
+    "full_text_ocr": "[Page 1] PO No.: PO-2025-0006 Purchase Order Date: November 03, 2025 Project No.: PROJ-2025-75201 Buyer: Vendor: Digital Government Development Agency Cloud Computing (Thailand) Co., Ltd. Address: 61133 Heather Mills, Harrismouth,. Address: 09230 Carolyn Inlet, North Tony,. AK 71751 WY68942 Tax ID: 0994000155261 Tax ID: 0105560121510 (Head Office) Reference: High-Performance Server Procurement Project No. Description Quantity Unit Price Total Amount 1 1-Year Maintenance Service 1 Service 5,500.00 5,500.00 2 1-Year Maintenance Service 1 Service 5,500.00 5,500.00 Subtotal 11,000.00 VAT 7% 770.00 Grand Total (in words): Eleven Thousand, Seven Hundred. Grand Total 11,770.00 And Seventy Euro, Zero Cents Less Withholding Tax 3% (on service total of 11,000.00): 330.00 Net Payable:11,440.00 Signature. (Susan Morales) Chief Financial Officer Authorized Signatory",
+    "extracted_data": {
+      "po_number": "PO-2025-0006",
+      "po_date": "2025-11-03",
+      "po_date_str": "November 03, 2025",
+      "delivery_date_str": "January 20, 2026",
+      "project_number": "PROJ-2025-75201",
+      "project_name": "No.: PROJ-2025-75201",
+      "buyer": {
+        "name": "Vendor: Digital Government Development Agency Cloud Computing (Thailand) Co., Ltd.. Address: 61133 Heather Mills, Harrismouth,. Address: 09230 Carolyn Inlet, North Tony,. AK 71751 WY68942 Tax ID: 0994000155261 Tax ID: 0105560121510 (Head Office) Reference: High-Performance Server Procurement Project No. Description Quantity Unit Price Total Amount 1 1-Year Maintenance Service 1 Service 5,500.00 5,500.00 2 1-Year Maintenance Service 1 Service 5,500.00 5,500.00 Subtotal 11,000.00 VAT 7% 770.00 Grand Total (in words): Eleven Thousand, Seven Hundred. Grand Total 11,770.00 And Seventy Euro, Zero Cents Less Withholding Tax 3% (on service total of 11,000.00): 330.00 Net Payable:11,440.00 Signature. (Susan Morales) Chief Financial Officer Authorized Signatory [Page 1] PO No.: PO-2025-0006 Purchase Order Date: November 03, 2025 Project No.: PROJ-2025-75201 Buyer:",
+        "address": "61133 Heather Mills, Harrismouth",
+        "tax_id": "0994000155261"
+      },
+      "vendor": {
+        "name": "Digital Government Development Agency Cloud Computing (Thailand) Co., Ltd",
+        "address": "09230 Carolyn Inlet, North Tony, AK 71751, WY 68942",
+        "tax_id": "0105560121510"
+      },
+      "items": [
+        {
+          "name": "Description Quantity Unit Price Total Amount 1 1-Year Maintenance Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 5500.0,
+          "total": 5500.0,
+          "type": "service"
+        },
+        {
+          "name": "2 1-Year Maintenance Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 5500.0,
+          "total": 5500.0,
+          "type": "service"
+        },
+        {
+          "name": "Description Quantity Unit Price Total Amount 1 1-Year Maintenance Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 5500.0,
+          "total": 5500.0,
+          "type": "service"
+        },
+        {
+          "name": "2 1-Year Maintenance Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 5500.0,
+          "total": 5500.0,
+          "type": "service"
+        }
+      ],
+      "subtotal": 11000.0,
+      "vat_amount": 770.0,
+      "grand_total": 11770.0,
+      "grand_total_en_str": "Eleven Thousand, Seven Hundred And Seventy Euro, Zero Cents",
+      "service_total": 22000.0,
+      "wht_amount": 660.0,
+      "net_payable": 11110.0,
+      "approver_name": null,
+      "approver_title": null,
+      "_validation_warning": {
+        "reason": "schema_validation_failed",
+        "first_error": "None is not of type 'string'\n\nFailed validating 'type' in schema['properties']['grand_total_en_str']:\n    {'type': 'string',\n     'pattern': '^[A-Za-z ,\\\\-]+ And [A-Za-z ,\\\\-]+ Euro, Zero Cents$',\n     'description': 'English words for grand_total with comma before '\n                    \"hundreds and 'And' before tens.\"}\n\nOn instance['grand_total_en_str']:\n    None",
+        "second_error": "None is not of type 'string'\n\nFailed validating 'type' in schema['properties']['grand_total_en_str']:\n    {'type': 'string',\n     'pattern': '^[A-Za-z ,\\\\-]+ And [A-Za-z ,\\\\-]+ Euro, Zero Cents$',\n     'description': 'English words for grand_total with comma before '\n                    \"hundreds and 'And' before tens.\"}\n\nOn instance['grand_total_en_str']:\n    None"
+      }
+    },
+    "pii_detected": [
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-0006"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-75201"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0994000155261"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0105560121510"
+      }
+    ],
+    "full_text_masked": "[Page 1] PO No.: PO-2025-0006 Purchase Order Date: November 03, 2025 Project No.: PROJ-2025-75201 Buyer: Vendor: Digital Government Development Agency Cloud Computing (Thailand) Co., Ltd. Address: 61133 Heather Mills, Harrismouth,. Address: 09230 Carolyn Inlet, North Tony,. AK 71751 WY68942 Tax ID: 0994000155261 Tax ID: 0105560121510 (Head Office) Reference: High-Performance Server Procurement Project No. Description Quantity Unit Price Total Amount 1 1-Year Maintenance Service 1 Service 5,500.00 5,500.00 2 1-Year Maintenance Service 1 Service 5,500.00 5,500.00 Subtotal 11,000.00 VAT 7% 770.00 Grand Total (in words): Eleven Thousand, Seven Hundred. Grand Total 11,770.00 And Seventy Euro, Zero Cents Less Withholding Tax 3% (on service total of 11,000.00): 330.00 Net Payable:11,440.00 Signature. (Susan Morales) Chief Financial Officer Authorized Signatory",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "4 PII items detected and masked",
+      "pii_handling": {
+        "detected": true,
+        "count": 4,
+        "types_found": [
+          "PHONE_NUMBER"
+        ],
+        "all_masked": true
+      }
+    },
+    "summary": "PO PO-2025-0006 | Vendor Digital Government Development Agency Cloud Computing (Thailand) Co., Ltd | Buyer Vendor: Digital Government Development Agency Cloud Computing (Thailand) Co., Ltd.. Address: 61133 Heather Mills, Harrismouth,. Address: 09230 Carolyn Inlet, North Tony,. AK 71751 WY68942 Tax ID: 0994000155261 Tax ID: 0105560121510 (Head Office) Reference: High-Performance Server Procurement Project No. Description Quantity Unit Price Total Amount 1 1-Year Maintenance Service 1 Service 5,500.00 5,500.00 2 1-Year Maintenance Service 1 Service 5,500.00 5,500.00 Subtotal 11,000.00 VAT 7% 770.00 Grand Total (in words): Eleven Thousand, Seven Hundred. Grand Total 11,770.00 And Seventy Euro, Zero Cents Less Withholding Tax 3% (on service total of 11,000.00): 330.00 Net Payable:11,440.00 Signature. (Susan Morales) Chief Financial Officer Authorized Signatory [Page 1] PO No.: PO-2025-0006 Purchase Order Date: November 03, 2025 Project No.: PROJ-2025-75201 Buyer: | Total 11770.0 | 2025-11-03",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T13:23:31Z",
+      "doc_type": "purchase_order"
+    }
+  },
+  {
+    "filename": "PO_PO-2025-0008.pdf",
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.9641740791341091
+    },
+    "full_text_ocr": "[Page 1] Purchase Order Project No.:PROJ-2025-18498 PO No.:PO-2025-0008 Date:November 09,2025 Buyer: Vendor: Ministry of Finance Ultimate Software &Hardware Co.,Ltd. Address:313 Sanders Rest,Normaview,SD Address:196Kim Avenue,North 42029 Rodneymouth,OH11762 Tax ID:0994000021239 Tax ID:0105528519642(Head Office) Reference:High-Performance Server Procurement Project No. Description Quantity Unit Price Total Amount 1 Database Server License 1 Set 6,000.00 6,000.00 2 Administrator Training Service 1 Service 1,500.00 1,500.00 3 System Installation &Configuration Service 1 Service 8,000.00 8,000.00 Subtotal 15,500.00 VAT7% 1,085.00 Grand Total (in words): Sixteen Thousand,Five Hundred Grand Total 16,585.00 And Eighty-Five Euro,Zero Cents Less Withholding Tax 3% (on service total of 9,500.00):285.00 Net Payable:16,300.00 Signature. (Daniel Cook) Chief Financial Officer AuthorizedSignatory",
+    "extracted_data": {
+      "po_number": "PO-2025-0008",
+      "po_date": "2025-11-09",
+      "po_date_str": "November 09,2025",
+      "delivery_date_str": "January 26, 2026",
+      "project_number": "PROJ-2025-18498",
+      "project_name": "No.:PROJ-2025-18498",
+      "buyer": {
+        "name": "Vendor: Ministry of Finance Ultimate Software &Hardware Co., Ltd.. Address:313 Sanders Rest,Normaview,SD Address:196Kim Avenue,North 42029 Rodneymouth,OH11762 Tax ID:0994000021239 Tax ID:0105528519642(Head Office) Reference:High-Performance Server Procurement Project No. Description Quantity Unit Price Total Amount 1 Database Server License 1 Set 6,000.00 6,000.00 2 Administrator Training Service 1 Service 1,500.00 1,500.00 3 System Installation &Configuration Service 1 Service 8,000.00 8,000.00 Subtotal 15,500.00 VAT7% 1,085.00 Grand Total (in words): Sixteen Thousand,Five Hundred Grand Total 16,585.00 And Eighty-Five Euro,Zero Cents Less Withholding Tax 3% (on service total of 9,500.00):285.00 Net Payable:16,300.00 Signature. (Daniel Cook) Chief Financial Officer AuthorizedSignatory [Page 1] Purchase Order Project No.:PROJ-2025-18498 PO No.:PO-2025-0008 Date:November 09,2025 Buyer:",
+        "address": "313 Sanders Rest, Normaview, SD",
+        "tax_id": "0994000021239"
+      },
+      "vendor": {
+        "name": "Ministry of Finance Ultimate Software &Hardware Co., Ltd",
+        "address": "196Kim Avenue, North 42029 Rodneymouth, OH 11762",
+        "tax_id": "0105528519642"
+      },
+      "items": [
+        {
+          "name": "Description Quantity Unit Price Total Amount 1 Database Server License",
+          "quantity": 1,
+          "unit": "Set",
+          "unit_price": 6000.0,
+          "total": 6000.0,
+          "type": "software"
+        },
+        {
+          "name": "2 Administrator Training Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 1500.0,
+          "total": 1500.0,
+          "type": "service"
+        },
+        {
+          "name": "3 System Installation &Configuration Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 8000.0,
+          "total": 8000.0,
+          "type": "service"
+        },
+        {
+          "name": "Description Quantity Unit Price Total Amount 1 Database Server License",
+          "quantity": 1,
+          "unit": "Set",
+          "unit_price": 6000.0,
+          "total": 6000.0,
+          "type": "software"
+        },
+        {
+          "name": "2 Administrator Training Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 1500.0,
+          "total": 1500.0,
+          "type": "service"
+        },
+        {
+          "name": "3 System Installation &Configuration Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 8000.0,
+          "total": 8000.0,
+          "type": "service"
+        }
+      ],
+      "subtotal": 15500.0,
+      "vat_amount": 1085.0,
+      "grand_total": 16585.0,
+      "grand_total_en_str": "Sixteen Thousand, Five Hundred And Eighty-Five Euro, Zero Cents",
+      "service_total": 19000.0,
+      "wht_amount": 570.0,
+      "net_payable": 16015.0,
+      "approver_name": "Daniel Cook",
+      "approver_title": "Chief Financial Officer",
+      "_validation_warning": {
+        "reason": "schema_validation_failed",
+        "first_error": "None is not of type 'string'\n\nFailed validating 'type' in schema['properties']['grand_total_en_str']:\n    {'type': 'string',\n     'pattern': '^[A-Za-z ,\\\\-]+ And [A-Za-z ,\\\\-]+ Euro, Zero Cents$',\n     'description': 'English words for grand_total with comma before '\n                    \"hundreds and 'And' before tens.\"}\n\nOn instance['grand_total_en_str']:\n    None",
+        "second_error": "None is not of type 'string'\n\nFailed validating 'type' in schema['properties']['grand_total_en_str']:\n    {'type': 'string',\n     'pattern': '^[A-Za-z ,\\\\-]+ And [A-Za-z ,\\\\-]+ Euro, Zero Cents$',\n     'description': 'English words for grand_total with comma before '\n                    \"hundreds and 'And' before tens.\"}\n\nOn instance['grand_total_en_str']:\n    None"
+      }
+    },
+    "pii_detected": [
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-18498"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-0008"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0994000021239"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0105528519642"
+      }
+    ],
+    "full_text_masked": "[Page 1] Purchase Order Project No.:PROJ-2025-18498 PO No.:PO-2025-0008 Date:November 09,2025 Buyer: Vendor: Ministry of Finance Ultimate Software &Hardware Co.,Ltd. Address:313 Sanders Rest,Normaview,SD Address:196Kim Avenue,North 42029 Rodneymouth,OH11762 Tax ID:0994000021239 Tax ID:0105528519642(Head Office) Reference:High-Performance Server Procurement Project No. Description Quantity Unit Price Total Amount 1 Database Server License 1 Set 6,000.00 6,000.00 2 Administrator Training Service 1 Service 1,500.00 1,500.00 3 System Installation &Configuration Service 1 Service 8,000.00 8,000.00 Subtotal 15,500.00 VAT7% 1,085.00 Grand Total (in words): Sixteen Thousand,Five Hundred Grand Total 16,585.00 And Eighty-Five Euro,Zero Cents Less Withholding Tax 3% (on service total of 9,500.00):285.00 Net Payable:16,300.00 Signature. (Daniel Cook) Chief Financial Officer AuthorizedSignatory",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "4 PII items detected and masked",
+      "pii_handling": {
+        "detected": true,
+        "count": 4,
+        "types_found": [
+          "PHONE_NUMBER"
+        ],
+        "all_masked": true
+      }
+    },
+    "summary": "PO PO-2025-0008 | Vendor Ministry of Finance Ultimate Software &Hardware Co., Ltd | Buyer Vendor: Ministry of Finance Ultimate Software &Hardware Co., Ltd.. Address:313 Sanders Rest,Normaview,SD Address:196Kim Avenue,North 42029 Rodneymouth,OH11762 Tax ID:0994000021239 Tax ID:0105528519642(Head Office) Reference:High-Performance Server Procurement Project No. Description Quantity Unit Price Total Amount 1 Database Server License 1 Set 6,000.00 6,000.00 2 Administrator Training Service 1 Service 1,500.00 1,500.00 3 System Installation &Configuration Service 1 Service 8,000.00 8,000.00 Subtotal 15,500.00 VAT7% 1,085.00 Grand Total (in words): Sixteen Thousand,Five Hundred Grand Total 16,585.00 And Eighty-Five Euro,Zero Cents Less Withholding Tax 3% (on service total of 9,500.00):285.00 Net Payable:16,300.00 Signature. (Daniel Cook) Chief Financial Officer AuthorizedSignatory [Page 1] Purchase Order Project No.:PROJ-2025-18498 PO No.:PO-2025-0008 Date:November 09,2025 Buyer: | Total 16585.0 | 2025-11-09",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T13:23:31Z",
+      "doc_type": "purchase_order"
+    }
+  },
+  {
+    "filename": "PO_PO-2025-0002.pdf",
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.9599164792082526
+    },
+    "full_text_ocr": "[Page 1] Purchase Order PONo. PO-2025-0002 Date: October 26,2025 ProjectNo.:PROJ-2025-37921 Buyer: Vendor: Digital Government Development Agency FutureTech Innovations Co., Ltd. Address:61133Heather Mills,Harrismouth Address:67492 Aguilar Rue,Port Morgan AK71751 KS61195 TaxID:0994000155261 Tax ID:0105565281753(Head Office Reference:Cybersecurity Enhancement Project 'ON Description Quantity Unit Price Total Amount 1 VMWare vSphere Enterprise License(16 cores) 1 Set 5,000.00 5,000.00 2 Administrator Training Service 1 Service 1,500.00 1,500.00 Subtotal 6,500.00 VAT7% 455.00 Grand Total (in words): Six Thousand,Nine Hundred And Grand Total 6,955.00 Fifty-Five Euro,Zero Cents Less Withholding Tax 3% (on service total of 1,500.00):45.00 Net Payable:6,910.00 Signature. Lindsay Cain Chief Financial Officer Authorized Signatory",
+    "extracted_data": {
+      "po_number": "PO-2025-0002",
+      "po_date": "2025-10-26",
+      "po_date_str": "October 26,2025",
+      "delivery_date_str": "January 09, 2026",
+      "project_number": "PROJ-2025-37921",
+      "project_name": "No.:PROJ-2025-37921",
+      "buyer": {
+        "name": "Vendor: Digital Government Development Agency FutureTech Innovations Co., Ltd.. Address:61133Heather Mills,Harrismouth Address:67492 Aguilar Rue,Port Morgan AK71751 KS61195 TaxID:0994000155261 Tax ID:0105565281753(Head Office Reference:Cybersecurity Enhancement Project 'ON Description Quantity Unit Price Total Amount 1 VMWare vSphere Enterprise License(16 cores) 1 Set 5,000.00 5,000.00 2 Administrator Training Service 1 Service 1,500.00 1,500.00 Subtotal 6,500.00 VAT7% 455.00 Grand Total (in words): Six Thousand,Nine Hundred And Grand Total 6,955.00 Fifty-Five Euro,Zero Cents Less Withholding Tax 3% (on service total of 1,500.00):45.00 Net Payable:6,910.00 Signature. Lindsay Cain Chief Financial Officer Authorized Signatory [Page 1] Purchase Order PONo. PO-2025-0002 Date: October 26,2025 ProjectNo.:PROJ-2025-37921 Buyer:",
+        "address": "61133Heather Mills, Harrismouth",
+        "tax_id": "0994000155261"
+      },
+      "vendor": {
+        "name": "Digital Government Development Agency FutureTech Innovations Co., Ltd",
+        "address": "67492 Aguilar Rue, Port Morgan AK71751, KS 61195",
+        "tax_id": "0105565281753"
+      },
+      "items": [
+        {
+          "name": "ON Description Quantity Unit Price Total Amount 1 VMWare vSphere Enterprise License(16 cores)",
+          "quantity": 1,
+          "unit": "Set",
+          "unit_price": 5000.0,
+          "total": 5000.0,
+          "type": "software"
+        },
+        {
+          "name": "2 Administrator Training Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 1500.0,
+          "total": 1500.0,
+          "type": "service"
+        },
+        {
+          "name": "ON Description Quantity Unit Price Total Amount 1 VMWare vSphere Enterprise License(16 cores)",
+          "quantity": 1,
+          "unit": "Set",
+          "unit_price": 5000.0,
+          "total": 5000.0,
+          "type": "software"
+        },
+        {
+          "name": "2 Administrator Training Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 1500.0,
+          "total": 1500.0,
+          "type": "service"
+        }
+      ],
+      "subtotal": 6500.0,
+      "vat_amount": 455.0,
+      "grand_total": 6955.0,
+      "grand_total_en_str": "Six Thousand, Nine Hundred And Fifty-Five Euro, Zero Cents",
+      "service_total": 3000.0,
+      "wht_amount": 90.0,
+      "net_payable": 6865.0,
+      "approver_name": "Lindsay Cain",
+      "approver_title": "Chief Financial Officer",
+      "_validation_warning": {
+        "reason": "schema_validation_failed",
+        "first_error": "None is not of type 'string'\n\nFailed validating 'type' in schema['properties']['grand_total_en_str']:\n    {'type': 'string',\n     'pattern': '^[A-Za-z ,\\\\-]+ And [A-Za-z ,\\\\-]+ Euro, Zero Cents$',\n     'description': 'English words for grand_total with comma before '\n                    \"hundreds and 'And' before tens.\"}\n\nOn instance['grand_total_en_str']:\n    None",
+        "second_error": "None is not of type 'string'\n\nFailed validating 'type' in schema['properties']['grand_total_en_str']:\n    {'type': 'string',\n     'pattern': '^[A-Za-z ,\\\\-]+ And [A-Za-z ,\\\\-]+ Euro, Zero Cents$',\n     'description': 'English words for grand_total with comma before '\n                    \"hundreds and 'And' before tens.\"}\n\nOn instance['grand_total_en_str']:\n    None"
+      }
+    },
+    "pii_detected": [
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-0002"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-37921"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0994000155261"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0105565281753"
+      }
+    ],
+    "full_text_masked": "[Page 1] Purchase Order PONo. PO-2025-0002 Date: October 26,2025 ProjectNo.:PROJ-2025-37921 Buyer: Vendor: Digital Government Development Agency FutureTech Innovations Co., Ltd. Address:61133Heather Mills,Harrismouth Address:67492 Aguilar Rue,Port Morgan AK71751 KS61195 TaxID:0994000155261 Tax ID:0105565281753(Head Office Reference:Cybersecurity Enhancement Project 'ON Description Quantity Unit Price Total Amount 1 VMWare vSphere Enterprise License(16 cores) 1 Set 5,000.00 5,000.00 2 Administrator Training Service 1 Service 1,500.00 1,500.00 Subtotal 6,500.00 VAT7% 455.00 Grand Total (in words): Six Thousand,Nine Hundred And Grand Total 6,955.00 Fifty-Five Euro,Zero Cents Less Withholding Tax 3% (on service total of 1,500.00):45.00 Net Payable:6,910.00 Signature. Lindsay Cain Chief Financial Officer Authorized Signatory",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "4 PII items detected and masked",
+      "pii_handling": {
+        "detected": true,
+        "count": 4,
+        "types_found": [
+          "PHONE_NUMBER"
+        ],
+        "all_masked": true
+      }
+    },
+    "summary": "PO PO-2025-0002 | Vendor Digital Government Development Agency FutureTech Innovations Co., Ltd | Buyer Vendor: Digital Government Development Agency FutureTech Innovations Co., Ltd.. Address:61133Heather Mills,Harrismouth Address:67492 Aguilar Rue,Port Morgan AK71751 KS61195 TaxID:0994000155261 Tax ID:0105565281753(Head Office Reference:Cybersecurity Enhancement Project 'ON Description Quantity Unit Price Total Amount 1 VMWare vSphere Enterprise License(16 cores) 1 Set 5,000.00 5,000.00 2 Administrator Training Service 1 Service 1,500.00 1,500.00 Subtotal 6,500.00 VAT7% 455.00 Grand Total (in words): Six Thousand,Nine Hundred And Grand Total 6,955.00 Fifty-Five Euro,Zero Cents Less Withholding Tax 3% (on service total of 1,500.00):45.00 Net Payable:6,910.00 Signature. Lindsay Cain Chief Financial Officer Authorized Signatory [Page 1] Purchase Order PONo. PO-2025-0002 Date: October 26,2025 ProjectNo.:PROJ-2025-37921 Buyer: | Total 6955.0 | 2025-10-26",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T13:23:31Z",
+      "doc_type": "purchase_order"
+    }
+  },
+  {
+    "filename": "PO_PO-2025-0001.pdf",
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.9673801490238735
+    },
+    "full_text_ocr": "[Page 1] Purchase Order Project No.:PROJ-2025-75704 PONoPO-2025-0001 Date:October 19,2025 Buyer: Vendor: Ministry of Finance Cyber Security Enterprise Co.,Ltd Address:313 Sanders Rest,Normaview,SD Address:33309Carson IslandApt.259, 42029 Bobbybury,PW95488 Tax ID:0994000021239 Tax ID:0105570124163 (Head Office) Reference:Government Cloud Development Project No. Description Quantity Unit Price Total Amount 1 System Installation &Configuration Service 1 Service 8,000.00 8,000.00 2 1-Year Maintenance Service 1 Service 5,500.00 5,500.00 Subtotal 13,500.00 VAT7% 945.00 Grand Total (in words):Fourteen Thousand,Four Hundred Grand Total 14,445.00 And FortyFive Euro,Zero Cents Less Withholding Tax 3% (on service total of 13,500.00):405.00 Net Payable:14,040.00 Signature. (Jeremiah Delgado) Chief Financial Officer Authorized Signatory",
+    "extracted_data": {
+      "po_number": "PO-2025-0001",
+      "po_date": "2025-10-19",
+      "po_date_str": "October 19,2025",
+      "delivery_date_str": "January 17, 2026",
+      "project_number": "PROJ-2025-75704",
+      "project_name": "No.:PROJ-2025-75704",
+      "buyer": {
+        "name": "Vendor: Ministry of Finance Cyber Security Enterprise Co., Ltd. Address:313 Sanders Rest,Normaview,SD Address:33309Carson IslandApt.259, 42029 Bobbybury,PW95488 Tax ID:0994000021239 Tax ID:0105570124163 (Head Office) Reference:Government Cloud Development Project No. Description Quantity Unit Price Total Amount 1 System Installation &Configuration Service 1 Service 8,000.00 8,000.00 2 1-Year Maintenance Service 1 Service 5,500.00 5,500.00 Subtotal 13,500.00 VAT7% 945.00 Grand Total (in words):Fourteen Thousand,Four Hundred Grand Total 14,445.00 And FortyFive Euro,Zero Cents Less Withholding Tax 3% (on service total of 13,500.00):405.00 Net Payable:14,040.00 Signature. (Jeremiah Delgado) Chief Financial Officer Authorized Signatory [Page 1] Purchase Order Project No.:PROJ-2025-75704 PONoPO-2025-0001 Date:October 19,2025 Buyer:",
+        "address": "313 Sanders Rest, Normaview, SD",
+        "tax_id": "0994000021239"
+      },
+      "vendor": {
+        "name": "Ministry of Finance Cyber Security Enterprise Co., Ltd",
+        "address": "33309Carson IslandApt.259, 42029 Bobbybury, PW 95488",
+        "tax_id": "0105570124163"
+      },
+      "items": [
+        {
+          "name": "Description Quantity Unit Price Total Amount 1 System Installation &Configuration Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 8000.0,
+          "total": 8000.0,
+          "type": "service"
+        },
+        {
+          "name": "2 1-Year Maintenance Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 5500.0,
+          "total": 5500.0,
+          "type": "service"
+        },
+        {
+          "name": "Description Quantity Unit Price Total Amount 1 System Installation &Configuration Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 8000.0,
+          "total": 8000.0,
+          "type": "service"
+        },
+        {
+          "name": "2 1-Year Maintenance Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 5500.0,
+          "total": 5500.0,
+          "type": "service"
+        }
+      ],
+      "subtotal": 13500.0,
+      "vat_amount": 945.0,
+      "grand_total": 14445.0,
+      "grand_total_en_str": "Fourteen Thousand, Four Hundred And Forty-Five Euro, Zero Cents",
+      "service_total": 27000.0,
+      "wht_amount": 810.0,
+      "net_payable": 13635.0,
+      "approver_name": "Jeremiah Delgado",
+      "approver_title": "Chief Financial Officer",
+      "_validation_warning": {
+        "reason": "schema_validation_failed",
+        "first_error": "None is not of type 'string'\n\nFailed validating 'type' in schema['properties']['grand_total_en_str']:\n    {'type': 'string',\n     'pattern': '^[A-Za-z ,\\\\-]+ And [A-Za-z ,\\\\-]+ Euro, Zero Cents$',\n     'description': 'English words for grand_total with comma before '\n                    \"hundreds and 'And' before tens.\"}\n\nOn instance['grand_total_en_str']:\n    None",
+        "second_error": "None is not of type 'string'\n\nFailed validating 'type' in schema['properties']['grand_total_en_str']:\n    {'type': 'string',\n     'pattern': '^[A-Za-z ,\\\\-]+ And [A-Za-z ,\\\\-]+ Euro, Zero Cents$',\n     'description': 'English words for grand_total with comma before '\n                    \"hundreds and 'And' before tens.\"}\n\nOn instance['grand_total_en_str']:\n    None"
+      }
+    },
+    "pii_detected": [
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-75704"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-0001"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0994000021239"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0105570124163"
+      }
+    ],
+    "full_text_masked": "[Page 1] Purchase Order Project No.:PROJ-2025-75704 PONoPO-2025-0001 Date:October 19,2025 Buyer: Vendor: Ministry of Finance Cyber Security Enterprise Co.,Ltd Address:313 Sanders Rest,Normaview,SD Address:33309Carson IslandApt.259, 42029 Bobbybury,PW95488 Tax ID:0994000021239 Tax ID:0105570124163 (Head Office) Reference:Government Cloud Development Project No. Description Quantity Unit Price Total Amount 1 System Installation &Configuration Service 1 Service 8,000.00 8,000.00 2 1-Year Maintenance Service 1 Service 5,500.00 5,500.00 Subtotal 13,500.00 VAT7% 945.00 Grand Total (in words):Fourteen Thousand,Four Hundred Grand Total 14,445.00 And FortyFive Euro,Zero Cents Less Withholding Tax 3% (on service total of 13,500.00):405.00 Net Payable:14,040.00 Signature. (Jeremiah Delgado) Chief Financial Officer Authorized Signatory",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "4 PII items detected and masked",
+      "pii_handling": {
+        "detected": true,
+        "count": 4,
+        "types_found": [
+          "PHONE_NUMBER"
+        ],
+        "all_masked": true
+      }
+    },
+    "summary": "PO PO-2025-0001 | Vendor Ministry of Finance Cyber Security Enterprise Co., Ltd | Buyer Vendor: Ministry of Finance Cyber Security Enterprise Co., Ltd. Address:313 Sanders Rest,Normaview,SD Address:33309Carson IslandApt.259, 42029 Bobbybury,PW95488 Tax ID:0994000021239 Tax ID:0105570124163 (Head Office) Reference:Government Cloud Development Project No. Description Quantity Unit Price Total Amount 1 System Installation &Configuration Service 1 Service 8,000.00 8,000.00 2 1-Year Maintenance Service 1 Service 5,500.00 5,500.00 Subtotal 13,500.00 VAT7% 945.00 Grand Total (in words):Fourteen Thousand,Four Hundred Grand Total 14,445.00 And FortyFive Euro,Zero Cents Less Withholding Tax 3% (on service total of 13,500.00):405.00 Net Payable:14,040.00 Signature. (Jeremiah Delgado) Chief Financial Officer Authorized Signatory [Page 1] Purchase Order Project No.:PROJ-2025-75704 PONoPO-2025-0001 Date:October 19,2025 Buyer: | Total 14445.0 | 2025-10-19",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T13:23:31Z",
+      "doc_type": "purchase_order"
+    }
+  },
+  {
+    "filename": "PO_PO-2025-0010.pdf",
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.9614756567911669
+    },
+    "full_text_ocr": "[Page 1] Purchase Order PONo. PO-2025-0010 Date: October 28,2025 ProjectNo.:PROJ-2025-78481 Buyer: Vendor: Department of International Trade Professional Network Engineering Ltd Promotion Address:76224 Williams WellsApt.934 Address:USNV Myers,FPOAA 98062 Victorton,OH65760 TaxID:0994000226354 Tax ID:0105556955232(HeadOffice Reference:Cybersecurity Enhancement Project 'ON Description Quantity Unit Price Total Amount 1 1-Year Maintenance Service 1Service 5,500.00 5,500.00 2 System Installation & Configuration Service 1 Service 8,000.00 8,000.00 Subtotal 13,500.00 VAT7% 945.00 Grand Total (in words):Fourteen Thousand,Four Hundred Grand Total 14,445.00 And Forty-Five Euro,Zero Cents Less Withholding Tax 3% (on service total of 13,500.00):405.00 Net Payable:14,040.00 Signature. Joshua Yang) Chief Financial Officer Authorized Signatory",
+    "extracted_data": {
+      "po_number": "PO-2025-0010",
+      "po_date": "2025-10-28",
+      "po_date_str": "October 28,2025",
+      "delivery_date_str": "January 06, 2026",
+      "project_number": "PROJ-2025-78481",
+      "project_name": "No.:PROJ-2025-78481",
+      "buyer": {
+        "name": "Vendor: Department of International Trade Professional Network Engineering Ltd Promotion Address:76224 Williams WellsApt.934 Address:USNV Myers,FPOAA 98062 Victorton,OH65760 TaxID:0994000226354 Tax ID:0105556955232(HeadOffice Reference:Cybersecurity Enhancement Project 'ON Description Quantity Unit Price Total Amount 1 1-Year Maintenance Service 1Service 5,500.00 5,500.00 2 System Installation & Configuration Service 1 Service 8,000.00 8,000.00 Subtotal 13,500.00 VAT7% 945.00 Grand Total (in words):Fourteen Thousand,Four Hundred Grand Total 14,445.00 And Forty-Five Euro,Zero Cents Less Withholding Tax 3% (on service total of 13,500.00):405.00 Net Payable:14,040.00 Signature. Joshua Yang) Chief Financial Officer Authorized Signatory [Page 1] Purchase Order PONo. PO-2025-0010 Date: October 28,2025 ProjectNo.:PROJ-2025-78481 Buyer:",
+        "address": "76224 Williams WellsApt.934",
+        "tax_id": "0994000226354"
+      },
+      "vendor": {
+        "name": "Department of International Trade Professional Network Engineering Ltd Promotion",
+        "address": "USNV Myers, FPOAA 98062 Victorton, OH 65760",
+        "tax_id": "0105556955232"
+      },
+      "items": [
+        {
+          "name": "00 2 System Installation & Configuration Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 8000.0,
+          "total": 8000.0,
+          "type": "service"
+        },
+        {
+          "name": "00 2 System Installation & Configuration Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 8000.0,
+          "total": 8000.0,
+          "type": "service"
+        }
+      ],
+      "subtotal": 13500.0,
+      "vat_amount": 945.0,
+      "grand_total": 14445.0,
+      "grand_total_en_str": "Fourteen Thousand, Four Hundred And Forty-Five Euro, Zero Cents",
+      "service_total": 16000.0,
+      "wht_amount": 480.0,
+      "net_payable": 13965.0,
+      "approver_name": "Joshua Yang",
+      "approver_title": "Chief Financial Officer",
+      "_validation_warning": {
+        "reason": "schema_validation_failed",
+        "first_error": "None is not of type 'string'\n\nFailed validating 'type' in schema['properties']['grand_total_en_str']:\n    {'type': 'string',\n     'pattern': '^[A-Za-z ,\\\\-]+ And [A-Za-z ,\\\\-]+ Euro, Zero Cents$',\n     'description': 'English words for grand_total with comma before '\n                    \"hundreds and 'And' before tens.\"}\n\nOn instance['grand_total_en_str']:\n    None",
+        "second_error": "None is not of type 'string'\n\nFailed validating 'type' in schema['properties']['grand_total_en_str']:\n    {'type': 'string',\n     'pattern': '^[A-Za-z ,\\\\-]+ And [A-Za-z ,\\\\-]+ Euro, Zero Cents$',\n     'description': 'English words for grand_total with comma before '\n                    \"hundreds and 'And' before tens.\"}\n\nOn instance['grand_total_en_str']:\n    None"
+      }
+    },
+    "pii_detected": [
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-0010"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-78481"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0994000226354"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0105556955232"
+      }
+    ],
+    "full_text_masked": "[Page 1] Purchase Order PONo. PO-2025-0010 Date: October 28,2025 ProjectNo.:PROJ-2025-78481 Buyer: Vendor: Department of International Trade Professional Network Engineering Ltd Promotion Address:76224 Williams WellsApt.934 Address:USNV Myers,FPOAA 98062 Victorton,OH65760 TaxID:0994000226354 Tax ID:0105556955232(HeadOffice Reference:Cybersecurity Enhancement Project 'ON Description Quantity Unit Price Total Amount 1 1-Year Maintenance Service 1Service 5,500.00 5,500.00 2 System Installation & Configuration Service 1 Service 8,000.00 8,000.00 Subtotal 13,500.00 VAT7% 945.00 Grand Total (in words):Fourteen Thousand,Four Hundred Grand Total 14,445.00 And Forty-Five Euro,Zero Cents Less Withholding Tax 3% (on service total of 13,500.00):405.00 Net Payable:14,040.00 Signature. Joshua Yang) Chief Financial Officer Authorized Signatory",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "4 PII items detected and masked",
+      "pii_handling": {
+        "detected": true,
+        "count": 4,
+        "types_found": [
+          "PHONE_NUMBER"
+        ],
+        "all_masked": true
+      }
+    },
+    "summary": "PO PO-2025-0010 | Vendor Department of International Trade Professional Network Engineering Ltd Promotion | Buyer Vendor: Department of International Trade Professional Network Engineering Ltd Promotion Address:76224 Williams WellsApt.934 Address:USNV Myers,FPOAA 98062 Victorton,OH65760 TaxID:0994000226354 Tax ID:0105556955232(HeadOffice Reference:Cybersecurity Enhancement Project 'ON Description Quantity Unit Price Total Amount 1 1-Year Maintenance Service 1Service 5,500.00 5,500.00 2 System Installation & Configuration Service 1 Service 8,000.00 8,000.00 Subtotal 13,500.00 VAT7% 945.00 Grand Total (in words):Fourteen Thousand,Four Hundred Grand Total 14,445.00 And Forty-Five Euro,Zero Cents Less Withholding Tax 3% (on service total of 13,500.00):405.00 Net Payable:14,040.00 Signature. Joshua Yang) Chief Financial Officer Authorized Signatory [Page 1] Purchase Order PONo. PO-2025-0010 Date: October 28,2025 ProjectNo.:PROJ-2025-78481 Buyer: | Total 14445.0 | 2025-10-28",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T13:23:31Z",
+      "doc_type": "purchase_order"
+    }
+  },
+  {
+    "filename": "PO_PO-2025-0005.pdf",
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.9606255251785805
+    },
+    "full_text_ocr": "[Page 1] Purchase Order PONo. PO-2025-0005 Date: November 09,2025 Project No.:PROJ-2025-85682 Buyer: Vendor: Digital Government Development Agency Advance Business Integration Ltd Address:61133Heather Mills,Harrismouth Address:7268 Walker Oval,Susanside,FL AK71751 53479 Tax ID:0994000155261 TaxID:0105584624164 HeadOffice Reference:Government Cloud Development Project 'ON Descriptiond Quantity Unit Price Total Amount 1 Core Switch Cisco C9500 2Unit(s) 9,500.00 19,000.00 2 Database Server License 1 Set 6,000.00 6,000.00 3 Enterprise Server Dell R760 4 Unit(s) 15,000.00 60,000.00 4 Network Management Software License (3-Year) 1 Set 4,200.00 4,200.00 5 Administrator Training Service 1 Service 1,500.00 1,500.00 Subtotal 90,700.00 VAT7% 6,349.00 Grand Total (in words):Ninety-Seven Thousand And Grand Total 97,049.00 Forty-Nine Euro,Zero Cents Less Withholding Tax 3% (on service total of 1,500.00)45.00 Net Payable:97,004.00 Signature (Casey Fitzgerald) Chief Financial Officer Authorized Signatory",
+    "extracted_data": {
+      "po_number": "PO-2025-0005",
+      "po_date": "2025-11-09",
+      "po_date_str": "November 09,2025",
+      "delivery_date_str": "February 06, 2026",
+      "project_number": "PROJ-2025-85682",
+      "project_name": "No.:PROJ-2025-85682",
+      "buyer": {
+        "name": "Vendor: Digital Government Development Agency Advance Business Integration Ltd Address:61133Heather Mills,Harrismouth Address:7268 Walker Oval,Susanside,FL AK71751 53479 Tax ID:0994000155261 TaxID:0105584624164 HeadOffice Reference:Government Cloud Development Project 'ON Descriptiond Quantity Unit Price Total Amount 1 Core Switch Cisco C9500 2Unit(s) 9,500.00 19,000.00 2 Database Server License 1 Set 6,000.00 6,000.00 3 Enterprise Server Dell R760 4 Unit(s) 15,000.00 60,000.00 4 Network Management Software License (3-Year) 1 Set 4,200.00 4,200.00 5 Administrator Training Service 1 Service 1,500.00 1,500.00 Subtotal 90,700.00 VAT7% 6,349.00 Grand Total (in words):Ninety-Seven Thousand And Grand Total 97,049.00 Forty-Nine Euro,Zero Cents Less Withholding Tax 3% (on service total of 1,500.00)45.00 Net Payable:97,004.00 Signature (Casey Fitzgerald) Chief Financial Officer Authorized Signatory [Page 1] Purchase Order PONo. PO-2025-0005 Date: November 09,2025 Project No.:PROJ-2025-85682 Buyer:",
+        "address": "61133Heather Mills, Harrismouth",
+        "tax_id": "0994000155261"
+      },
+      "vendor": {
+        "name": "Digital Government Development Agency Advance Business Integration Ltd",
+        "address": "7268 Walker Oval, Susanside, FL, AK 71751",
+        "tax_id": "0105584624164"
+      },
+      "items": [
+        {
+          "name": "00 2 Database Server License",
+          "quantity": 1,
+          "unit": "Set",
+          "unit_price": 6000.0,
+          "total": 6000.0,
+          "type": "software"
+        },
+        {
+          "name": "3 Enterprise Server Dell R760",
+          "quantity": 4,
+          "unit": "Unit(s)",
+          "unit_price": 15000.0,
+          "total": 60000.0,
+          "type": "hardware"
+        },
+        {
+          "name": "4 Network Management Software License (3-Year)",
+          "quantity": 1,
+          "unit": "Set",
+          "unit_price": 4200.0,
+          "total": 4200.0,
+          "type": "software"
+        },
+        {
+          "name": "5 Administrator Training Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 1500.0,
+          "total": 1500.0,
+          "type": "service"
+        },
+        {
+          "name": "00 2 Database Server License",
+          "quantity": 1,
+          "unit": "Set",
+          "unit_price": 6000.0,
+          "total": 6000.0,
+          "type": "software"
+        },
+        {
+          "name": "3 Enterprise Server Dell R760",
+          "quantity": 4,
+          "unit": "Unit(s)",
+          "unit_price": 15000.0,
+          "total": 60000.0,
+          "type": "hardware"
+        },
+        {
+          "name": "4 Network Management Software License (3-Year)",
+          "quantity": 1,
+          "unit": "Set",
+          "unit_price": 4200.0,
+          "total": 4200.0,
+          "type": "software"
+        },
+        {
+          "name": "5 Administrator Training Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 1500.0,
+          "total": 1500.0,
+          "type": "service"
+        }
+      ],
+      "subtotal": 90700.0,
+      "vat_amount": 6349.0,
+      "grand_total": 97049.0,
+      "grand_total_en_str": "Ninety-Seven Thousand, Forty-Nine Euro, Zero Cents",
+      "service_total": 3000.0,
+      "wht_amount": 90.0,
+      "net_payable": 96959.0,
+      "approver_name": "Casey Fitzgerald",
+      "approver_title": "Chief Financial Officer",
+      "_validation_warning": {
+        "reason": "schema_validation_failed",
+        "first_error": "None is not of type 'string'\n\nFailed validating 'type' in schema['properties']['delivery_date_str']:\n    {'type': 'string'}\n\nOn instance['delivery_date_str']:\n    None",
+        "second_error": "None is not of type 'string'\n\nFailed validating 'type' in schema['properties']['delivery_date_str']:\n    {'type': 'string'}\n\nOn instance['delivery_date_str']:\n    None"
+      }
+    },
+    "pii_detected": [
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-0005"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-85682"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "71751 53479"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0994000155261"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0105584624164"
+      }
+    ],
+    "full_text_masked": "[Page 1] Purchase Order PONo. PO-2025-0005 Date: November 09,2025 Project No.:PROJ-2025-85682 Buyer: Vendor: Digital Government Development Agency Advance Business Integration Ltd Address:61133Heather Mills,Harrismouth Address:7268 Walker Oval,Susanside,FL AK71751 53479 Tax ID:0994000155261 TaxID:0105584624164 HeadOffice Reference:Government Cloud Development Project 'ON Descriptiond Quantity Unit Price Total Amount 1 Core Switch Cisco C9500 2Unit(s) 9,500.00 19,000.00 2 Database Server License 1 Set 6,000.00 6,000.00 3 Enterprise Server Dell R760 4 Unit(s) 15,000.00 60,000.00 4 Network Management Software License (3-Year) 1 Set 4,200.00 4,200.00 5 Administrator Training Service 1 Service 1,500.00 1,500.00 Subtotal 90,700.00 VAT7% 6,349.00 Grand Total (in words):Ninety-Seven Thousand And Grand Total 97,049.00 Forty-Nine Euro,Zero Cents Less Withholding Tax 3% (on service total of 1,500.00)45.00 Net Payable:97,004.00 Signature (Casey Fitzgerald) Chief Financial Officer Authorized Signatory",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "5 PII items detected and masked",
+      "pii_handling": {
+        "detected": true,
+        "count": 5,
+        "types_found": [
+          "PHONE_NUMBER"
+        ],
+        "all_masked": true
+      }
+    },
+    "summary": "PO PO-2025-0005 | Vendor Digital Government Development Agency Advance Business Integration Ltd | Buyer Vendor: Digital Government Development Agency Advance Business Integration Ltd Address:61133Heather Mills,Harrismouth Address:7268 Walker Oval,Susanside,FL AK71751 53479 Tax ID:0994000155261 TaxID:0105584624164 HeadOffice Reference:Government Cloud Development Project 'ON Descriptiond Quantity Unit Price Total Amount 1 Core Switch Cisco C9500 2Unit(s) 9,500.00 19,000.00 2 Database Server License 1 Set 6,000.00 6,000.00 3 Enterprise Server Dell R760 4 Unit(s) 15,000.00 60,000.00 4 Network Management Software License (3-Year) 1 Set 4,200.00 4,200.00 5 Administrator Training Service 1 Service 1,500.00 1,500.00 Subtotal 90,700.00 VAT7% 6,349.00 Grand Total (in words):Ninety-Seven Thousand And Grand Total 97,049.00 Forty-Nine Euro,Zero Cents Less Withholding Tax 3% (on service total of 1,500.00)45.00 Net Payable:97,004.00 Signature (Casey Fitzgerald) Chief Financial Officer Authorized Signatory [Page 1] Purchase Order PONo. PO-2025-0005 Date: November 09,2025 Project No.:PROJ-2025-85682 Buyer: | Total 97049.0 | 2025-11-09",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T13:23:31Z",
+      "doc_type": "purchase_order"
+    }
+  },
+  {
+    "filename": "PO_PO-2025-0003.pdf",
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.9606987674061845
+    },
+    "full_text_ocr": "[Page 1] Purchase Order Project No.:PROJ-2025-94488 PONoPO-2025-0003 Date:October 26,2025 Buyer: Vendor: Digital Government Development Agency Siam Integration Tech Co., Ltd Address:61133Heather Mills,Harrismouth Address:37964 Miller Drives,East Austin, AK71751 VA20066 Tax ID:0994000155261 Tax ID:0105506022643(Head Office) Reference:Government Cloud Development Project No. Description Quantity Unit Price Total Amount 1 Network Management Software License (3-Year) 1 Set 4,200.00 4,200.00 2 Firewall FortiGate 200F 2 Unit(s) 6,800.00 13,600.00 Subtotal 17,800.00 VAT7% 1,246.00 Grand Total (in words): Nineteen Thousand And Forty-Six Grand Total 19,046.00 EuroZero Cents Less Withholding Tax 3% (on service total of 0.00):0.00 Net Payable:19,046.00 Signature. (Brenda Aguilar) Chief Financial Officer Authorized Signatory",
+    "extracted_data": {
+      "po_number": "PO-2025-0003",
+      "po_date": "2025-10-26",
+      "po_date_str": "October 26,2025",
+      "delivery_date_str": "January 15, 2026",
+      "project_number": "PROJ-2025-94488",
+      "project_name": "No.:PROJ-2025-94488",
+      "buyer": {
+        "name": "Vendor: Digital Government Development Agency Siam Integration Tech Co., Ltd. Address:61133Heather Mills,Harrismouth Address:37964 Miller Drives,East Austin, AK71751 VA20066 Tax ID:0994000155261 Tax ID:0105506022643(Head Office) Reference:Government Cloud Development Project No. Description Quantity Unit Price Total Amount 1 Network Management Software License (3-Year) 1 Set 4,200.00 4,200.00 2 Firewall FortiGate 200F 2 Unit(s) 6,800.00 13,600.00 Subtotal 17,800.00 VAT7% 1,246.00 Grand Total (in words): Nineteen Thousand And Forty-Six Grand Total 19,046.00 EuroZero Cents Less Withholding Tax 3% (on service total of 0.00):0.00 Net Payable:19,046.00 Signature. (Brenda Aguilar) Chief Financial Officer Authorized Signatory [Page 1] Purchase Order Project No.:PROJ-2025-94488 PONoPO-2025-0003 Date:October 26,2025 Buyer:",
+        "address": "61133Heather Mills, Harrismouth",
+        "tax_id": "0994000155261"
+      },
+      "vendor": {
+        "name": "Digital Government Development Agency Siam Integration Tech Co., Ltd",
+        "address": "37964 Miller Drives, East Austin, AK71751, VA 20066",
+        "tax_id": "0105506022643"
+      },
+      "items": [
+        {
+          "name": "Description Quantity Unit Price Total Amount 1 Network Management Software License (3-Year)",
+          "quantity": 1,
+          "unit": "Set",
+          "unit_price": 4200.0,
+          "total": 4200.0,
+          "type": "software"
+        },
+        {
+          "name": "2 Firewall FortiGate 200F",
+          "quantity": 2,
+          "unit": "Unit(s)",
+          "unit_price": 6800.0,
+          "total": 13600.0,
+          "type": "hardware"
+        },
+        {
+          "name": "Description Quantity Unit Price Total Amount 1 Network Management Software License (3-Year)",
+          "quantity": 1,
+          "unit": "Set",
+          "unit_price": 4200.0,
+          "total": 4200.0,
+          "type": "software"
+        },
+        {
+          "name": "2 Firewall FortiGate 200F",
+          "quantity": 2,
+          "unit": "Unit(s)",
+          "unit_price": 6800.0,
+          "total": 13600.0,
+          "type": "hardware"
+        }
+      ],
+      "subtotal": 17800.0,
+      "vat_amount": 1246.0,
+      "grand_total": 19046.0,
+      "grand_total_en_str": "Nineteen Thousand, Forty-Six Euro, Zero Cents",
+      "service_total": 0,
+      "wht_amount": 0.0,
+      "net_payable": 19046.0,
+      "approver_name": "Brenda Aguilar",
+      "approver_title": "Chief Financial Officer",
+      "_validation_warning": {
+        "reason": "schema_validation_failed",
+        "first_error": "None is not of type 'number'\n\nFailed validating 'type' in schema['properties']['service_total']:\n    {'type': 'number'}\n\nOn instance['service_total']:\n    None",
+        "second_error": "None is not of type 'number'\n\nFailed validating 'type' in schema['properties']['service_total']:\n    {'type': 'number'}\n\nOn instance['service_total']:\n    None"
+      }
+    },
+    "pii_detected": [
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-94488"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-0003"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0994000155261"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0105506022643"
+      }
+    ],
+    "full_text_masked": "[Page 1] Purchase Order Project No.:PROJ-2025-94488 PONoPO-2025-0003 Date:October 26,2025 Buyer: Vendor: Digital Government Development Agency Siam Integration Tech Co., Ltd Address:61133Heather Mills,Harrismouth Address:37964 Miller Drives,East Austin, AK71751 VA20066 Tax ID:0994000155261 Tax ID:0105506022643(Head Office) Reference:Government Cloud Development Project No. Description Quantity Unit Price Total Amount 1 Network Management Software License (3-Year) 1 Set 4,200.00 4,200.00 2 Firewall FortiGate 200F 2 Unit(s) 6,800.00 13,600.00 Subtotal 17,800.00 VAT7% 1,246.00 Grand Total (in words): Nineteen Thousand And Forty-Six Grand Total 19,046.00 EuroZero Cents Less Withholding Tax 3% (on service total of 0.00):0.00 Net Payable:19,046.00 Signature. (Brenda Aguilar) Chief Financial Officer Authorized Signatory",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "4 PII items detected and masked",
+      "pii_handling": {
+        "detected": true,
+        "count": 4,
+        "types_found": [
+          "PHONE_NUMBER"
+        ],
+        "all_masked": true
+      }
+    },
+    "summary": "PO PO-2025-0003 | Vendor Digital Government Development Agency Siam Integration Tech Co., Ltd | Buyer Vendor: Digital Government Development Agency Siam Integration Tech Co., Ltd. Address:61133Heather Mills,Harrismouth Address:37964 Miller Drives,East Austin, AK71751 VA20066 Tax ID:0994000155261 Tax ID:0105506022643(Head Office) Reference:Government Cloud Development Project No. Description Quantity Unit Price Total Amount 1 Network Management Software License (3-Year) 1 Set 4,200.00 4,200.00 2 Firewall FortiGate 200F 2 Unit(s) 6,800.00 13,600.00 Subtotal 17,800.00 VAT7% 1,246.00 Grand Total (in words): Nineteen Thousand And Forty-Six Grand Total 19,046.00 EuroZero Cents Less Withholding Tax 3% (on service total of 0.00):0.00 Net Payable:19,046.00 Signature. (Brenda Aguilar) Chief Financial Officer Authorized Signatory [Page 1] Purchase Order Project No.:PROJ-2025-94488 PONoPO-2025-0003 Date:October 26,2025 Buyer: | Total 19046.0 | 2025-10-26",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T13:23:31Z",
+      "doc_type": "purchase_order"
+    }
+  },
+  {
+    "filename": "PO_PO-2025-0009.pdf",
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.9879518436348956
+    },
+    "full_text_ocr": "[Page 1] PO No.: PO-2025-0009 Purchase Order Date: November 06, 2025 Project No.: PROJ-2025-78151 Buyer: Vendor: Digital Government Development Agency Network Expert Consulting Co., Ltd. Address: 61133 Heather Mills, Harrismouth, Address: 57565 Wood Forest Apt. 978, AK 71751 North Brianhaven, AZ 24352 Tax ID: 0994000155261 Tax ID: 0105504961876 (Head Office) Reference: Cybersecurity Enhancement Project No. Description Quantity Unit Price Total Amount 1 Storage Array 50TB 5 Unit(s) 20,000.00 100,000.00 2 VMWare vSphere Enterprise License (16 cores) 1 Set 5,000.00 5,000.00 3 Enterprise Server Dell R760 1 Unit(s) 15,000.00 15,000.00 Subtotal 120,000.00 VAT 7% 8,400.00 Grand Total (in words): One Hundred And Twenty-Eight Grand Total 128,400.00 Thousand, Four Hundred Euro, Zero Cents. Less Withholding Tax 3% (on service total of 0.00): 0.00 Net Payable:128,400.00 Signature. (Tammy Gonzales MD) Chief Financial Officer Authorized Signatory",
+    "extracted_data": {
+      "po_number": "PO-2025-0009",
+      "po_date": "2025-11-06",
+      "po_date_str": "November 06, 2025",
+      "delivery_date_str": "January 28, 2026",
+      "project_number": "PROJ-2025-78151",
+      "project_name": "No.: PROJ-2025-78151",
+      "buyer": {
+        "name": "Vendor: Digital Government Development Agency Network Expert Consulting Co., Ltd.. Address: 61133 Heather Mills, Harrismouth, Address: 57565 Wood Forest Apt. 978, AK 71751 North Brianhaven, AZ 24352 Tax ID: 0994000155261 Tax ID: 0105504961876 (Head Office) Reference: Cybersecurity Enhancement Project No. Description Quantity Unit Price Total Amount 1 Storage Array 50TB 5 Unit(s) 20,000.00 100,000.00 2 VMWare vSphere Enterprise License (16 cores) 1 Set 5,000.00 5,000.00 3 Enterprise Server Dell R760 1 Unit(s) 15,000.00 15,000.00 Subtotal 120,000.00 VAT 7% 8,400.00 Grand Total (in words): One Hundred And Twenty-Eight Grand Total 128,400.00 Thousand, Four Hundred Euro, Zero Cents. Less Withholding Tax 3% (on service total of 0.00): 0.00 Net Payable:128,400.00 Signature. (Tammy Gonzales MD) Chief Financial Officer Authorized Signatory [Page 1] PO No.: PO-2025-0009 Purchase Order Date: November 06, 2025 Project No.: PROJ-2025-78151 Buyer:",
+        "address": "61133 Heather Mills, Harrismouth",
+        "tax_id": "0994000155261"
+      },
+      "vendor": {
+        "name": "Digital Government Development Agency Network Expert Consulting Co., Ltd",
+        "address": "57565 Wood Forest Apt. 978, AK 71751 North Brianhaven, AZ 24352",
+        "tax_id": "0105504961876"
+      },
+      "items": [
+        {
+          "name": "Description Quantity Unit Price Total Amount 1 Storage Array 50TB",
+          "quantity": 5,
+          "unit": "Unit(s)",
+          "unit_price": 20000.0,
+          "total": 100000.0,
+          "type": "hardware"
+        },
+        {
+          "name": "2 VMWare vSphere Enterprise License (16 cores)",
+          "quantity": 1,
+          "unit": "Set",
+          "unit_price": 5000.0,
+          "total": 5000.0,
+          "type": "software"
+        },
+        {
+          "name": "3 Enterprise Server Dell R760",
+          "quantity": 1,
+          "unit": "Unit(s)",
+          "unit_price": 15000.0,
+          "total": 15000.0,
+          "type": "hardware"
+        },
+        {
+          "name": "Description Quantity Unit Price Total Amount 1 Storage Array 50TB",
+          "quantity": 5,
+          "unit": "Unit(s)",
+          "unit_price": 20000.0,
+          "total": 100000.0,
+          "type": "hardware"
+        },
+        {
+          "name": "2 VMWare vSphere Enterprise License (16 cores)",
+          "quantity": 1,
+          "unit": "Set",
+          "unit_price": 5000.0,
+          "total": 5000.0,
+          "type": "software"
+        },
+        {
+          "name": "3 Enterprise Server Dell R760",
+          "quantity": 1,
+          "unit": "Unit(s)",
+          "unit_price": 15000.0,
+          "total": 15000.0,
+          "type": "hardware"
+        }
+      ],
+      "subtotal": 120000.0,
+      "vat_amount": 8400.0,
+      "grand_total": 128400.0,
+      "grand_total_en_str": "One Hundred And Twenty-Eight Thousand, Four Hundred Euro, Zero Cents",
+      "service_total": 0,
+      "wht_amount": 0.0,
+      "net_payable": 128400.0,
+      "approver_name": null,
+      "approver_title": null,
+      "_validation_warning": {
+        "reason": "schema_validation_failed",
+        "first_error": "None is not of type 'string'\n\nFailed validating 'type' in schema['properties']['grand_total_en_str']:\n    {'type': 'string',\n     'pattern': '^[A-Za-z ,\\\\-]+ And [A-Za-z ,\\\\-]+ Euro, Zero Cents$',\n     'description': 'English words for grand_total with comma before '\n                    \"hundreds and 'And' before tens.\"}\n\nOn instance['grand_total_en_str']:\n    None",
+        "second_error": "None is not of type 'string'\n\nFailed validating 'type' in schema['properties']['grand_total_en_str']:\n    {'type': 'string',\n     'pattern': '^[A-Za-z ,\\\\-]+ And [A-Za-z ,\\\\-]+ Euro, Zero Cents$',\n     'description': 'English words for grand_total with comma before '\n                    \"hundreds and 'And' before tens.\"}\n\nOn instance['grand_total_en_str']:\n    None"
+      }
+    },
+    "pii_detected": [
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-0009"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-78151"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0994000155261"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0105504961876"
+      }
+    ],
+    "full_text_masked": "[Page 1] PO No.: PO-2025-0009 Purchase Order Date: November 06, 2025 Project No.: PROJ-2025-78151 Buyer: Vendor: Digital Government Development Agency Network Expert Consulting Co., Ltd. Address: 61133 Heather Mills, Harrismouth, Address: 57565 Wood Forest Apt. 978, AK 71751 North Brianhaven, AZ 24352 Tax ID: 0994000155261 Tax ID: 0105504961876 (Head Office) Reference: Cybersecurity Enhancement Project No. Description Quantity Unit Price Total Amount 1 Storage Array 50TB 5 Unit(s) 20,000.00 100,000.00 2 VMWare vSphere Enterprise License (16 cores) 1 Set 5,000.00 5,000.00 3 Enterprise Server Dell R760 1 Unit(s) 15,000.00 15,000.00 Subtotal 120,000.00 VAT 7% 8,400.00 Grand Total (in words): One Hundred And Twenty-Eight Grand Total 128,400.00 Thousand, Four Hundred Euro, Zero Cents. Less Withholding Tax 3% (on service total of 0.00): 0.00 Net Payable:128,400.00 Signature. (Tammy Gonzales MD) Chief Financial Officer Authorized Signatory",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "4 PII items detected and masked",
+      "pii_handling": {
+        "detected": true,
+        "count": 4,
+        "types_found": [
+          "PHONE_NUMBER"
+        ],
+        "all_masked": true
+      }
+    },
+    "summary": "PO PO-2025-0009 | Vendor Digital Government Development Agency Network Expert Consulting Co., Ltd | Buyer Vendor: Digital Government Development Agency Network Expert Consulting Co., Ltd.. Address: 61133 Heather Mills, Harrismouth, Address: 57565 Wood Forest Apt. 978, AK 71751 North Brianhaven, AZ 24352 Tax ID: 0994000155261 Tax ID: 0105504961876 (Head Office) Reference: Cybersecurity Enhancement Project No. Description Quantity Unit Price Total Amount 1 Storage Array 50TB 5 Unit(s) 20,000.00 100,000.00 2 VMWare vSphere Enterprise License (16 cores) 1 Set 5,000.00 5,000.00 3 Enterprise Server Dell R760 1 Unit(s) 15,000.00 15,000.00 Subtotal 120,000.00 VAT 7% 8,400.00 Grand Total (in words): One Hundred And Twenty-Eight Grand Total 128,400.00 Thousand, Four Hundred Euro, Zero Cents. Less Withholding Tax 3% (on service total of 0.00): 0.00 Net Payable:128,400.00 Signature. (Tammy Gonzales MD) Chief Financial Officer Authorized Signatory [Page 1] PO No.: PO-2025-0009 Purchase Order Date: November 06, 2025 Project No.: PROJ-2025-78151 Buyer: | Total 128400.0 | 2025-11-06",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T13:23:31Z",
+      "doc_type": "purchase_order"
+    }
+  },
+  {
+    "filename": "PO_PO-2025-0004.pdf",
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.9665893727824801
+    },
+    "full_text_ocr": "[Page 1] Purchase Order Project No.:PROJ-2025-82631 PONo.PO-2025-0004 Date:October 29,2025 Buyer: Vendor: Department of International Trade Cyber Security Enterprise Co.,Ltd. Promotion Address:22277 CalhounCreek,SouthJohn Address:USNV Myers,FPOAA 98062 PA63508 Tax ID:0994000226354 TaxID:0105524484518HeadOffice) Reference:Government Cloud Development Project No. Description Quantity Unit Price Total Amount 1 1-Year Maintenance Service 1 Service 5,500.00 5,500.00 2 Administrator Training Service 1 Service 1,500.00 1,500.00 Subtotal 7,000.00 VAT7% 490.00 Grand Total (in words):Seven ThousandFour Hundred And Grand Total 7,490.00 Ninety Euro,Zero Cents Less Withholding Tax 3% (on service total of 7,000.00):210.00 Net Payable:7,280.00 Signature. (Kevin Johnson) Chief Financial Officer Authorized Signatory",
+    "extracted_data": {
+      "po_number": "PO-2025-0004",
+      "po_date": "2025-10-29",
+      "po_date_str": "October 29,2025",
+      "delivery_date_str": "January 13, 2026",
+      "project_number": "PROJ-2025-82631",
+      "project_name": "No.:PROJ-2025-82631",
+      "buyer": {
+        "name": "Vendor: Department of International Trade Cyber Security Enterprise Co., Ltd.. Promotion Address:22277 CalhounCreek,SouthJohn Address:USNV Myers,FPOAA 98062 PA63508 Tax ID:0994000226354 TaxID:0105524484518HeadOffice) Reference:Government Cloud Development Project No. Description Quantity Unit Price Total Amount 1 1-Year Maintenance Service 1 Service 5,500.00 5,500.00 2 Administrator Training Service 1 Service 1,500.00 1,500.00 Subtotal 7,000.00 VAT7% 490.00 Grand Total (in words):Seven ThousandFour Hundred And Grand Total 7,490.00 Ninety Euro,Zero Cents Less Withholding Tax 3% (on service total of 7,000.00):210.00 Net Payable:7,280.00 Signature. (Kevin Johnson) Chief Financial Officer Authorized Signatory [Page 1] Purchase Order Project No.:PROJ-2025-82631 PONo.PO-2025-0004 Date:October 29,2025 Buyer:",
+        "address": "22277 CalhounCreek, SouthJohn",
+        "tax_id": "0994000226354"
+      },
+      "vendor": {
+        "name": "Department of International Trade Cyber Security Enterprise Co., Ltd.. Promotion",
+        "address": "USNV Myers, FPOAA 98062, PA 63508",
+        "tax_id": "0105524484518"
+      },
+      "items": [
+        {
+          "name": "Description Quantity Unit Price Total Amount 1 1-Year Maintenance Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 5500.0,
+          "total": 5500.0,
+          "type": "service"
+        },
+        {
+          "name": "2 Administrator Training Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 1500.0,
+          "total": 1500.0,
+          "type": "service"
+        },
+        {
+          "name": "Description Quantity Unit Price Total Amount 1 1-Year Maintenance Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 5500.0,
+          "total": 5500.0,
+          "type": "service"
+        },
+        {
+          "name": "2 Administrator Training Service",
+          "quantity": 1,
+          "unit": "Service",
+          "unit_price": 1500.0,
+          "total": 1500.0,
+          "type": "service"
+        }
+      ],
+      "subtotal": 7000.0,
+      "vat_amount": 490.0,
+      "grand_total": 7490.0,
+      "grand_total_en_str": "Seven Thousand, Four Hundred And Ninety Euro, Zero Cents",
+      "service_total": 14000.0,
+      "wht_amount": 420.0,
+      "net_payable": 7070.0,
+      "approver_name": "Kevin Johnson",
+      "approver_title": "Chief Financial Officer",
+      "_validation_warning": {
+        "reason": "schema_validation_failed",
+        "first_error": "None is not of type 'string'\n\nFailed validating 'type' in schema['properties']['grand_total_en_str']:\n    {'type': 'string',\n     'pattern': '^[A-Za-z ,\\\\-]+ And [A-Za-z ,\\\\-]+ Euro, Zero Cents$',\n     'description': 'English words for grand_total with comma before '\n                    \"hundreds and 'And' before tens.\"}\n\nOn instance['grand_total_en_str']:\n    None",
+        "second_error": "None is not of type 'string'\n\nFailed validating 'type' in schema['properties']['grand_total_en_str']:\n    {'type': 'string',\n     'pattern': '^[A-Za-z ,\\\\-]+ And [A-Za-z ,\\\\-]+ Euro, Zero Cents$',\n     'description': 'English words for grand_total with comma before '\n                    \"hundreds and 'And' before tens.\"}\n\nOn instance['grand_total_en_str']:\n    None"
+      }
+    },
+    "pii_detected": [
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-82631"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-0004"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0994000226354"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0105524484518"
+      }
+    ],
+    "full_text_masked": "[Page 1] Purchase Order Project No.:PROJ-2025-82631 PONo.PO-2025-0004 Date:October 29,2025 Buyer: Vendor: Department of International Trade Cyber Security Enterprise Co.,Ltd. Promotion Address:22277 CalhounCreek,SouthJohn Address:USNV Myers,FPOAA 98062 PA63508 Tax ID:0994000226354 TaxID:0105524484518HeadOffice) Reference:Government Cloud Development Project No. Description Quantity Unit Price Total Amount 1 1-Year Maintenance Service 1 Service 5,500.00 5,500.00 2 Administrator Training Service 1 Service 1,500.00 1,500.00 Subtotal 7,000.00 VAT7% 490.00 Grand Total (in words):Seven ThousandFour Hundred And Grand Total 7,490.00 Ninety Euro,Zero Cents Less Withholding Tax 3% (on service total of 7,000.00):210.00 Net Payable:7,280.00 Signature. (Kevin Johnson) Chief Financial Officer Authorized Signatory",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "4 PII items detected and masked",
+      "pii_handling": {
+        "detected": true,
+        "count": 4,
+        "types_found": [
+          "PHONE_NUMBER"
+        ],
+        "all_masked": true
+      }
+    },
+    "summary": "PO PO-2025-0004 | Vendor Department of International Trade Cyber Security Enterprise Co., Ltd.. Promotion | Buyer Vendor: Department of International Trade Cyber Security Enterprise Co., Ltd.. Promotion Address:22277 CalhounCreek,SouthJohn Address:USNV Myers,FPOAA 98062 PA63508 Tax ID:0994000226354 TaxID:0105524484518HeadOffice) Reference:Government Cloud Development Project No. Description Quantity Unit Price Total Amount 1 1-Year Maintenance Service 1 Service 5,500.00 5,500.00 2 Administrator Training Service 1 Service 1,500.00 1,500.00 Subtotal 7,000.00 VAT7% 490.00 Grand Total (in words):Seven ThousandFour Hundred And Grand Total 7,490.00 Ninety Euro,Zero Cents Less Withholding Tax 3% (on service total of 7,000.00):210.00 Net Payable:7,280.00 Signature. (Kevin Johnson) Chief Financial Officer Authorized Signatory [Page 1] Purchase Order Project No.:PROJ-2025-82631 PONo.PO-2025-0004 Date:October 29,2025 Buyer: | Total 7490.0 | 2025-10-29",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T13:23:31Z",
+      "doc_type": "purchase_order"
+    }
+  },
+  {
+    "filename": "PO_PO-2025-0007.pdf",
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.9883131995087578
+    },
+    "full_text_ocr": "[Page 1] PO No.: PO-2025-0007 Purchase Order Date: November 08, 2025 Project No.: PROJ-2025-56781 Buyer: Vendor: Ministry of Finance Kingdom IT Solutions PCL Address: 313 Sanders Rest, Normaview, SD Address: 67595 Anderson Plaza Apt. 865 42029 Markside, GA 12558 Tax ID: 0994000021239 Tax ID: 0105510563900 (Head Office) Reference: Government Cloud Development Project No. Descriptiond Quantity Unit Price Total Amount 1 Storage Array 50TB 1 Unit(s) 20,000.00 20,000.00 2 Storage Array 50TB 1 Unit(s) 20,000.00 20,000.00 Subtotal 40,000.00 VAT 7% 2,800.00 Grand Total (in words): Forty-Two Thousand, Eight Hundred Grand Total 42,800.00 Euro, Zero Cents Less Withholding Tax 3% (on service total of 0.00): 0.00 Net Payable:42,800.00 Signature (Juan Kelley) Chief Financial Officer Authorized Signatory",
+    "extracted_data": {
+      "po_number": "PO-2025-0007",
+      "po_date": "2025-11-08",
+      "po_date_str": "November 08, 2025",
+      "delivery_date_str": "January 24, 2026",
+      "project_number": "PROJ-2025-56781",
+      "project_name": "No.: PROJ-2025-56781",
+      "buyer": {
+        "name": "Vendor: Ministry of Finance Kingdom IT Solutions PCL Address: 313 Sanders Rest, Normaview, SD Address: 67595 Anderson Plaza Apt. 865 42029 Markside, GA 12558 Tax ID: 0994000021239 Tax ID: 0105510563900 (Head Office) Reference: Government Cloud Development Project No. Descriptiond Quantity Unit Price Total Amount 1 Storage Array 50TB 1 Unit(s) 20,000.00 20,000.00 2 Storage Array 50TB 1 Unit(s) 20,000.00 20,000.00 Subtotal 40,000.00 VAT 7% 2,800.00 Grand Total (in words): Forty-Two Thousand, Eight Hundred Grand Total 42,800.00 Euro, Zero Cents Less Withholding Tax 3% (on service total of 0.00): 0.00 Net Payable:42,800.00 Signature (Juan Kelley) Chief Financial Officer Authorized Signatory [Page 1] PO No.: PO-2025-0007 Purchase Order Date: November 08, 2025 Project No.: PROJ-2025-56781 Buyer:",
+        "address": "313 Sanders Rest, Normaview, SD",
+        "tax_id": "0994000021239"
+      },
+      "vendor": {
+        "name": "Ministry of Finance Kingdom IT Solutions PCL",
+        "address": "67595 Anderson Plaza Apt. 865 42029 Markside, GA 12558",
+        "tax_id": "0105510563900"
+      },
+      "items": [
+        {
+          "name": "Descriptiond Quantity Unit Price Total Amount 1 Storage Array 50TB",
+          "quantity": 1,
+          "unit": "Unit(s)",
+          "unit_price": 20000.0,
+          "total": 20000.0,
+          "type": "hardware"
+        },
+        {
+          "name": "2 Storage Array 50TB",
+          "quantity": 1,
+          "unit": "Unit(s)",
+          "unit_price": 20000.0,
+          "total": 20000.0,
+          "type": "hardware"
+        },
+        {
+          "name": "Descriptiond Quantity Unit Price Total Amount 1 Storage Array 50TB",
+          "quantity": 1,
+          "unit": "Unit(s)",
+          "unit_price": 20000.0,
+          "total": 20000.0,
+          "type": "hardware"
+        },
+        {
+          "name": "2 Storage Array 50TB",
+          "quantity": 1,
+          "unit": "Unit(s)",
+          "unit_price": 20000.0,
+          "total": 20000.0,
+          "type": "hardware"
+        }
+      ],
+      "subtotal": 40000.0,
+      "vat_amount": 2800.0,
+      "grand_total": 42800.0,
+      "grand_total_en_str": "Forty-Two Thousand, Eight Hundred Euro, Zero Cents",
+      "service_total": 0,
+      "wht_amount": 0.0,
+      "net_payable": 42800.0,
+      "approver_name": "Juan Kelley",
+      "approver_title": "Chief Financial Officer",
+      "_validation_warning": {
+        "reason": "schema_validation_failed",
+        "first_error": "None is not of type 'number'\n\nFailed validating 'type' in schema['properties']['wht_amount']:\n    {'type': 'number'}\n\nOn instance['wht_amount']:\n    None",
+        "second_error": "None is not of type 'number'\n\nFailed validating 'type' in schema['properties']['wht_amount']:\n    {'type': 'number'}\n\nOn instance['wht_amount']:\n    None"
+      }
+    },
+    "pii_detected": [
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-0007"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-56781"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "865 42029"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0994000021239"
+      },
+      {
+        "type": "PHONE_NUMBER",
+        "text": "0105510563900"
+      }
+    ],
+    "full_text_masked": "[Page 1] PO No.: PO-2025-0007 Purchase Order Date: November 08, 2025 Project No.: PROJ-2025-56781 Buyer: Vendor: Ministry of Finance Kingdom IT Solutions PCL Address: 313 Sanders Rest, Normaview, SD Address: 67595 Anderson Plaza Apt. 865 42029 Markside, GA 12558 Tax ID: 0994000021239 Tax ID: 0105510563900 (Head Office) Reference: Government Cloud Development Project No. Descriptiond Quantity Unit Price Total Amount 1 Storage Array 50TB 1 Unit(s) 20,000.00 20,000.00 2 Storage Array 50TB 1 Unit(s) 20,000.00 20,000.00 Subtotal 40,000.00 VAT 7% 2,800.00 Grand Total (in words): Forty-Two Thousand, Eight Hundred Grand Total 42,800.00 Euro, Zero Cents Less Withholding Tax 3% (on service total of 0.00): 0.00 Net Payable:42,800.00 Signature (Juan Kelley) Chief Financial Officer Authorized Signatory",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "5 PII items detected and masked",
+      "pii_handling": {
+        "detected": true,
+        "count": 5,
+        "types_found": [
+          "PHONE_NUMBER"
+        ],
+        "all_masked": true
+      }
+    },
+    "summary": "PO PO-2025-0007 | Vendor Ministry of Finance Kingdom IT Solutions PCL | Buyer Vendor: Ministry of Finance Kingdom IT Solutions PCL Address: 313 Sanders Rest, Normaview, SD Address: 67595 Anderson Plaza Apt. 865 42029 Markside, GA 12558 Tax ID: 0994000021239 Tax ID: 0105510563900 (Head Office) Reference: Government Cloud Development Project No. Descriptiond Quantity Unit Price Total Amount 1 Storage Array 50TB 1 Unit(s) 20,000.00 20,000.00 2 Storage Array 50TB 1 Unit(s) 20,000.00 20,000.00 Subtotal 40,000.00 VAT 7% 2,800.00 Grand Total (in words): Forty-Two Thousand, Eight Hundred Grand Total 42,800.00 Euro, Zero Cents Less Withholding Tax 3% (on service total of 0.00): 0.00 Net Payable:42,800.00 Signature (Juan Kelley) Chief Financial Officer Authorized Signatory [Page 1] PO No.: PO-2025-0007 Purchase Order Date: November 08, 2025 Project No.: PROJ-2025-56781 Buyer: | Total 42800.0 | 2025-11-08",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T13:23:31Z",
+      "doc_type": "purchase_order"
+    }
+  }
+]

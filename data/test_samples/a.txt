@@ -1,0 +1,310 @@
+{
+    "invoice_INV-2025-0001.pdf": {
+        "invoice_id": "INV-2025-0001",
+        "issue_date": "2025-11-01",
+        "customer_name": "StellarWorks Inc.",
+        "customer_address": "456 Galaxy Avenue, Seattle, WA 98101",
+        "subtotal": 1434.5,
+        "tax_amount": 100.42,
+        "total": 1534.91,
+        "line_items": [
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 9,
+                "unit_price": 75.5,
+                "line_total": 679.5
+            },
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 1,
+                "unit_price": 75.5,
+                "line_total": 75.5
+            },
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 9,
+                "unit_price": 75.5,
+                "line_total": 679.5
+            }
+        ]
+    },
+    "invoice_INV-2025-0002.pdf": {
+        "invoice_id": "INV-2025-0002",
+        "issue_date": "2025-10-20",
+        "customer_name": "StellarWorks Inc.",
+        "customer_address": "456 Galaxy Avenue, Seattle, WA 98101",
+        "subtotal": 5330.5,
+        "tax_amount": 373.14,
+        "total": 5703.64,
+        "line_items": [
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 10,
+                "unit_price": 75.5,
+                "line_total": 755.0
+            },
+            {
+                "description": "Quantum Processor Core",
+                "quantity": 4,
+                "unit_price": 450.0,
+                "line_total": 1800.0
+            },
+            {
+                "description": "Quantum Processor Core",
+                "quantity": 6,
+                "unit_price": 450.0,
+                "line_total": 2700.0
+            },
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 1,
+                "unit_price": 75.5,
+                "line_total": 75.5
+            }
+        ]
+    },
+    "invoice_INV-2025-0003.pdf": {
+        "invoice_id": "INV-2025-0003",
+        "issue_date": "2025-11-06",
+        "customer_name": "StellarWorks Inc.",
+        "customer_address": "456 Galaxy Avenue, Seattle, WA 98101",
+        "subtotal": 8553.0,
+        "tax_amount": 598.71,
+        "total": 9151.71,
+        "line_items": [
+            {
+                "description": "Quantum Processor Core",
+                "quantity": 7,
+                "unit_price": 450.0,
+                "line_total": 3150.0
+            },
+            {
+                "description": "Quantum Processor Core",
+                "quantity": 8,
+                "unit_price": 450.0,
+                "line_total": 3600.0
+            },
+            {
+                "description": "Quantum Processor Core",
+                "quantity": 3,
+                "unit_price": 450.0,
+                "line_total": 1350.0
+            },
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 6,
+                "unit_price": 75.5,
+                "line_total": 453.0
+            }
+        ]
+    },
+    "invoice_INV-2025-0004.pdf": {
+        "invoice_id": "INV-2025-0004",
+        "issue_date": "2025-10-11",
+        "customer_name": "QuantumLeap Tech",
+        "customer_address": "123 Quantum Drive, Silicon Valley, CA 94043",
+        "subtotal": 302.0,
+        "tax_amount": 21.14,
+        "total": 323.14,
+        "line_items": [
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 4,
+                "unit_price": 75.5,
+                "line_total": 302.0
+            }
+        ]
+    },
+    "invoice_INV-2025-0005.pdf": {
+        "invoice_id": "INV-2025-0005",
+        "issue_date": "2025-11-01",
+        "customer_name": "StellarWorks Inc.",
+        "customer_address": "456 Galaxy Avenue, Seattle, WA 98101",
+        "subtotal": 9160.0,
+        "tax_amount": 641.2,
+        "total": 9801.2,
+        "line_items": [
+            {
+                "description": "Quantum Processor Core",
+                "quantity": 9,
+                "unit_price": 450.0,
+                "line_total": 4050.0
+            },
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 7,
+                "unit_price": 75.5,
+                "line_total": 528.5
+            },
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 10,
+                "unit_price": 75.5,
+                "line_total": 755.0
+            },
+            {
+                "description": "Quantum Processor Core",
+                "quantity": 8,
+                "unit_price": 450.0,
+                "line_total": 3600.0
+            },
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 3,
+                "unit_price": 75.5,
+                "line_total": 226.5
+            }
+        ]
+    },
+    "invoice_INV-2025-0006.pdf": {
+        "invoice_id": "INV-2025-0006",
+        "issue_date": "2025-11-10",
+        "customer_name": "StellarWorks Inc.",
+        "customer_address": "456 Galaxy Avenue, Seattle, WA 98101",
+        "subtotal": 528.5,
+        "tax_amount": 37.0,
+        "total": 565.5,
+        "line_items": [
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 7,
+                "unit_price": 75.5,
+                "line_total": 528.5
+            }
+        ]
+    },
+    "invoice_INV-2025-0007.pdf": {
+        "invoice_id": "INV-2025-0007",
+        "issue_date": "2025-10-17",
+        "customer_name": "QuantumLeap Tech",
+        "customer_address": "123 Quantum Drive, Silicon Valley, CA 94043",
+        "subtotal": 4050.0,
+        "tax_amount": 283.5,
+        "total": 4333.5,
+        "line_items": [
+            {
+                "description": "Quantum Processor Core",
+                "quantity": 9,
+                "unit_price": 450.0,
+                "line_total": 4050.0
+            }
+        ]
+    },
+    "invoice_INV-2025-0008.pdf": {
+        "invoice_id": "INV-2025-0008",
+        "issue_date": "2025-10-13",
+        "customer_name": "QuantumLeap Tech",
+        "customer_address": "123 Quantum Drive, Silicon Valley, CA 94043",
+        "subtotal": 5409.0,
+        "tax_amount": 378.63,
+        "total": 5787.63,
+        "line_items": [
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 6,
+                "unit_price": 75.5,
+                "line_total": 453.0
+            },
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 7,
+                "unit_price": 75.5,
+                "line_total": 528.5
+            },
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 5,
+                "unit_price": 75.5,
+                "line_total": 377.5
+            },
+            {
+                "description": "Quantum Processor Core",
+                "quantity": 2,
+                "unit_price": 450.0,
+                "line_total": 900.0
+            },
+            {
+                "description": "Quantum Processor Core",
+                "quantity": 7,
+                "unit_price": 450.0,
+                "line_total": 3150.0
+            }
+        ]
+    },
+    "invoice_INV-2025-0009.pdf": {
+        "invoice_id": "INV-2025-0009",
+        "issue_date": "2025-10-21",
+        "customer_name": "QuantumLeap Tech",
+        "customer_address": "123 Quantum Drive, Silicon Valley, CA 94043",
+        "subtotal": 6605.0,
+        "tax_amount": 462.35,
+        "total": 7067.35,
+        "line_items": [
+            {
+                "description": "Quantum Processor Core",
+                "quantity": 4,
+                "unit_price": 450.0,
+                "line_total": 1800.0
+            },
+            {
+                "description": "Quantum Processor Core",
+                "quantity": 8,
+                "unit_price": 450.0,
+                "line_total": 3600.0
+            },
+            {
+                "description": "Quantum Processor Core",
+                "quantity": 1,
+                "unit_price": 450.0,
+                "line_total": 450.0
+            },
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 10,
+                "unit_price": 75.5,
+                "line_total": 755.0
+            }
+        ]
+    },
+    "invoice_INV-2025-0010.pdf": {
+        "invoice_id": "INV-2025-0010",
+        "issue_date": "2025-11-06",
+        "customer_name": "QuantumLeap Tech",
+        "customer_address": "123 Quantum Drive, Silicon Valley, CA 94043",
+        "subtotal": 7656.0,
+        "tax_amount": 535.92,
+        "total": 8191.92,
+        "line_items": [
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 5,
+                "unit_price": 75.5,
+                "line_total": 377.5
+            },
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 3,
+                "unit_price": 75.5,
+                "line_total": 226.5
+            },
+            {
+                "description": "Quantum Processor Core",
+                "quantity": 6,
+                "unit_price": 450.0,
+                "line_total": 2700.0
+            },
+            {
+                "description": "HyperLoop Data Cable (10m)",
+                "quantity": 4,
+                "unit_price": 75.5,
+                "line_total": 302.0
+            },
+            {
+                "description": "Quantum Processor Core",
+                "quantity": 9,
+                "unit_price": 450.0,
+                "line_total": 4050.0
+            }
+        ]
+    },
+}

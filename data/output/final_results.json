@@ -1,0 +1,508 @@
+[
+  {
+    "filename": "invoice_INV-2025-0003.pdf",
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.9999483823776245
+    },
+    "full_text_ocr": "[Page 1] Oo.. Global Tech Services Inc. 789 Tech Park Bangkok 10n BILLTO INVOICEDETAILS StellarWorksInc. Invoice#:INV-2025-0003 456Galaxy Avenue,Seattle,WA 98101 Issue Date2025-11-06 Description Quantity Unit Price Total Quantum Processor Core 7 $450.00 $3150.00 Quantum Processor Core 8 $450.00 $3600.00 Quantum Processor Core 3 $450.00 $1350.00 HyperLoop Data Cable (10m 6 $75.50 $453.00 $9151.71",
+    "extracted_data": {
+      "invoice_id": "INV-2025-0003",
+      "issue_date": "2025-11-06",
+      "customer_name": "StellarWorks Inc",
+      "customer_address": "456 Galaxy Avenue, Seattle, WA 98101",
+      "subtotal": 8553.0,
+      "tax_amount": 598.71,
+      "total": 9151.71,
+      "line_items": [
+        {
+          "description": "Quantum Processor Core",
+          "quantity": 18,
+          "unit_price": 450.0,
+          "line_total": 8100.0
+        },
+        {
+          "description": "HyperLoop Data Cable (10m)))",
+          "quantity": 6,
+          "unit_price": 75.5,
+          "line_total": 453.0
+        }
+      ]
+    },
+    "pii_detected": [],
+    "full_text_masked": "[Page 1] Oo.. Global Tech Services Inc. 789 Tech Park Bangkok 10n BILLTO INVOICEDETAILS StellarWorksInc. Invoice#:INV-2025-0003 456Galaxy Avenue,Seattle,WA 98101 Issue Date2025-11-06 Description Quantity Unit Price Total Quantum Processor Core 7 $450.00 $3150.00 Quantum Processor Core 8 $450.00 $3600.00 Quantum Processor Core 3 $450.00 $1350.00 HyperLoop Data Cable (10m 6 $75.50 $453.00 $9151.71",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "No PII detected",
+      "pii_handling": {
+        "detected": false,
+        "count": 0,
+        "types_found": [],
+        "all_masked": true
+      }
+    },
+    "summary": "Invoice INV-2025-0003 | StellarWorks Inc | Total 9151.71 | 2025-11-06",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T17:46:53Z",
+      "doc_type": "invoice"
+    }
+  },
+  {
+    "filename": "invoice_INV-2025-0007.pdf",
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.9999475479125977
+    },
+    "full_text_ocr": "[Page 1] INVOICE Invoice#:INV-2025-0007 IssueDate:2025-10-17 789 Tech Park Bangkok 10n BILLTO: QuantumLeap Tech 123 Quantum Drive,Silicon Valley.CA 94043 Description Quantity Unit Price Total Quantum Processor Core 9 $450.00 $4050.00 Total: $4333.50",
+    "extracted_data": {
+      "invoice_id": "INV-2025-0007",
+      "issue_date": "2025-10-17",
+      "customer_name": "QuantumLeap Tech",
+      "customer_address": "123 Quantum Drive, Silicon Valley.CA 94043",
+      "subtotal": 4050.0,
+      "tax_amount": 283.5,
+      "total": 4333.5,
+      "line_items": [
+        {
+          "description": "Quantum Processor Core",
+          "quantity": 9,
+          "unit_price": 450.0,
+          "line_total": 4050.0
+        }
+      ]
+    },
+    "pii_detected": [
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-10-17 789"
+      }
+    ],
+    "full_text_masked": "[Page 1] INVOICE Invoice#:INV-2025-0007 IssueDate:2025-10-17 789 Tech Park Bangkok 10n BILLTO: QuantumLeap Tech 123 Quantum Drive,Silicon Valley.CA 94043 Description Quantity Unit Price Total Quantum Processor Core 9 $450.00 $4050.00 Total: $4333.50",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "1 PII items detected and masked",
+      "pii_handling": {
+        "detected": true,
+        "count": 1,
+        "types_found": [
+          "PHONE_NUMBER"
+        ],
+        "all_masked": true
+      }
+    },
+    "summary": "Invoice INV-2025-0007 | QuantumLeap Tech | Total 4333.5 | 2025-10-17",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T17:46:53Z",
+      "doc_type": "invoice"
+    }
+  },
+  {
+    "filename": "invoice_INV-2025-0009.pdf",
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.9999480247497559
+    },
+    "full_text_ocr": "[Page 1] INVOICE Invoice#:INV-2025-0009 Issue Date:2025-10-21 789 Tech Park Bangkok 10n BILLTO: QuantumLeap Tech 123 Quantum Drive,Silicon Valley.CA 94043 Descriptionl Quantity Unit Price Total Quantum Processor Core 4 $450.00 $1800.00 Quantum Processor Core 8 $450.00 $3600.00 Quantum Processor Core 1 $450.00 $450.00 HyperLoop Data Cable (1Om) 10 $7550 $755.00 Total: $7067.35",
+    "extracted_data": {
+      "invoice_id": "INV-2025-0009",
+      "issue_date": "2025-10-21",
+      "customer_name": "QuantumLeap Tech",
+      "customer_address": "123 Quantum Drive, Silicon Valley.CA 94043",
+      "subtotal": 6605.0,
+      "tax_amount": 462.35,
+      "total": 7067.35,
+      "line_items": [
+        {
+          "description": "Quantum Processor Core",
+          "quantity": 13,
+          "unit_price": 450.0,
+          "line_total": 5850.0
+        },
+        {
+          "description": "HyperLoop Data Cable (10m)))",
+          "quantity": 10,
+          "unit_price": 75.5,
+          "line_total": 755.0
+        }
+      ]
+    },
+    "pii_detected": [
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-10-21 789"
+      }
+    ],
+    "full_text_masked": "[Page 1] INVOICE Invoice#:INV-2025-0009 Issue Date:2025-10-21 789 Tech Park Bangkok 10n BILLTO: QuantumLeap Tech 123 Quantum Drive,Silicon Valley.CA 94043 Descriptionl Quantity Unit Price Total Quantum Processor Core 4 $450.00 $1800.00 Quantum Processor Core 8 $450.00 $3600.00 Quantum Processor Core 1 $450.00 $450.00 HyperLoop Data Cable (1Om) 10 $7550 $755.00 Total: $7067.35",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "1 PII items detected and masked",
+      "pii_handling": {
+        "detected": true,
+        "count": 1,
+        "types_found": [
+          "PHONE_NUMBER"
+        ],
+        "all_masked": true
+      }
+    },
+    "summary": "Invoice INV-2025-0009 | QuantumLeap Tech | Total 7067.35 | 2025-10-21",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T17:46:53Z",
+      "doc_type": "invoice"
+    }
+  },
+  {
+    "filename": "invoice_INV-2025-0006.pdf",
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.9999467134475708
+    },
+    "full_text_ocr": "[Page 1] Oo.. Global Tech Services Inc. 789 Tech Park Bangkok 10n BILLTO INVOICE DETAILS StellarWorksInc. Invoice#:INV-2025-0006 456Galaxy Avenue,Seattle,WA 98101 IssueDate2025-11-10 Description Quantity Unit Price Total HyperLoop Data Cable (1Om) 7 $75.50 $528.50 Total Due: $565.50",
+    "extracted_data": {
+      "invoice_id": "INV-2025-0006",
+      "issue_date": "2025-11-10",
+      "customer_name": "StellarWorks Inc",
+      "customer_address": "456Galaxy Avenue, Seattle, WA 98101",
+      "subtotal": 528.5,
+      "tax_amount": 37.0,
+      "total": 565.5,
+      "line_items": [
+        {
+          "description": "HyperLoop Data Cable (10m)))",
+          "quantity": 7,
+          "unit_price": 75.5,
+          "line_total": 528.5
+        }
+      ]
+    },
+    "pii_detected": [],
+    "full_text_masked": "[Page 1] Oo.. Global Tech Services Inc. 789 Tech Park Bangkok 10n BILLTO INVOICE DETAILS StellarWorksInc. Invoice#:INV-2025-0006 456Galaxy Avenue,Seattle,WA 98101 IssueDate2025-11-10 Description Quantity Unit Price Total HyperLoop Data Cable (1Om) 7 $75.50 $528.50 Total Due: $565.50",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "No PII detected",
+      "pii_handling": {
+        "detected": false,
+        "count": 0,
+        "types_found": [],
+        "all_masked": true
+      }
+    },
+    "summary": "Invoice INV-2025-0006 | StellarWorks Inc | Total 565.5 | 2025-11-10",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T17:46:53Z",
+      "doc_type": "invoice"
+    }
+  },
+  {
+    "filename": "invoice_INV-2025-0001.pdf",
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.999946117401123
+    },
+    "full_text_ocr": "[Page 1] INVOICE Invoice#:INV-2025-0001 Issue Date:2025-11-01 789 Tech Park,Bangkok 10no BILLTO: StellarWorksInc 456Galaxy Avenue, Seattle,WA 98101 Descriptiond Quantity Unit Price Total HyperLoop Data Cable (1Om) 9 $75.50 $679.50 HyperLoop Data Cable (1Om 1 $7550 $7550 HyperLoop Data Cable (10m 9 $75.50 $679.50 Total: $1534.91",
+    "extracted_data": {
+      "invoice_id": "INV-2025-0001",
+      "issue_date": "2025-11-01",
+      "customer_name": "StellarWorks Inc",
+      "customer_address": "456Galaxy Avenue, Seattle, WA 98101",
+      "subtotal": 2114.0,
+      "tax_amount": 147.98,
+      "total": 2261.98,
+      "line_items": [
+        {
+          "description": "HyperLoop Data Cable (10m)))",
+          "quantity": 18,
+          "unit_price": 75.5,
+          "line_total": 1359.0
+        },
+        {
+          "description": "HyperLoop Data Cable (10m))",
+          "quantity": 10,
+          "unit_price": 75.5,
+          "line_total": 755.0
+        }
+      ]
+    },
+    "pii_detected": [
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-11-01 789"
+      }
+    ],
+    "full_text_masked": "[Page 1] INVOICE Invoice#:INV-2025-0001 Issue Date:2025-11-01 789 Tech Park,Bangkok 10no BILLTO: StellarWorksInc 456Galaxy Avenue, Seattle,WA 98101 Descriptiond Quantity Unit Price Total HyperLoop Data Cable (1Om) 9 $75.50 $679.50 HyperLoop Data Cable (1Om 1 $7550 $7550 HyperLoop Data Cable (10m 9 $75.50 $679.50 Total: $1534.91",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "1 PII items detected and masked",
+      "pii_handling": {
+        "detected": true,
+        "count": 1,
+        "types_found": [
+          "PHONE_NUMBER"
+        ],
+        "all_masked": true
+      }
+    },
+    "summary": "Invoice INV-2025-0001 | StellarWorks Inc | Total 2261.98 | 2025-11-01",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T17:46:53Z",
+      "doc_type": "invoice"
+    }
+  },
+  {
+    "filename": "invoice_INV-2025-0010.pdf",
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.9999485015869141
+    },
+    "full_text_ocr": "[Page 1] SGloba INVOICE FROM BILLTO Global Tech Services Inc. QuantumLeap Tech 789 Tech Park, Bangkok 1OlIo 123 Quantum Drive, Silicon Valley, CA 94043 Description Quantity Unit Price Total HyperLoop Data Cable (1Om) 5 $75.50 $377.50 HyperLoop Data Cable (1Om) 3 $75.50 $226.50 Quantum Processor Core 6 $450.00 $2700.00 HyperLoop Data Cable (1Om) 4 $75.50 $302.00 Quantum Processor Core 6 $450.00 $4050.00 TOTAL $8191.92",
+    "extracted_data": {
+      "invoice_id": null,
+      "issue_date": null,
+      "customer_name": "QuantumLeap Tech",
+      "customer_address": "123 Quantum Drive, Silicon Valley, CA 94043",
+      "subtotal": 7656.0,
+      "tax_amount": 535.92,
+      "total": 8191.92,
+      "line_items": [
+        {
+          "description": "HyperLoop Data Cable (10m)))",
+          "quantity": 12,
+          "unit_price": 75.5,
+          "line_total": 906.0
+        },
+        {
+          "description": "Quantum Processor Core",
+          "quantity": 15,
+          "unit_price": 450.0,
+          "line_total": 6750.0
+        }
+      ]
+    },
+    "pii_detected": [],
+    "full_text_masked": "[Page 1] SGloba INVOICE FROM BILLTO Global Tech Services Inc. QuantumLeap Tech 789 Tech Park, Bangkok 1OlIo 123 Quantum Drive, Silicon Valley, CA 94043 Description Quantity Unit Price Total HyperLoop Data Cable (1Om) 5 $75.50 $377.50 HyperLoop Data Cable (1Om) 3 $75.50 $226.50 Quantum Processor Core 6 $450.00 $2700.00 HyperLoop Data Cable (1Om) 4 $75.50 $302.00 Quantum Processor Core 6 $450.00 $4050.00 TOTAL $8191.92",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "No PII detected",
+      "pii_handling": {
+        "detected": false,
+        "count": 0,
+        "types_found": [],
+        "all_masked": true
+      }
+    },
+    "summary": "QuantumLeap Tech | Total 8191.92",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T17:46:53Z",
+      "doc_type": "invoice"
+    }
+  },
+  {
+    "filename": "invoice_INV-2025-0004.pdf",
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.9999475479125977
+    },
+    "full_text_ocr": "[Page 1] OGloba INVOICE FROM BILLTO Global Tech Services Inc. QuantumLeap Tech 789 Tech Park, Bangkok 1OlIo 123 Quantum Drive, Silicon Valley, CA 94043 Description Quantity Unit Price Total HyperLoop Data Cable (1Om) 4 $75.50 $302.00 TOTAL $323.14",
+    "extracted_data": {
+      "invoice_id": null,
+      "issue_date": null,
+      "customer_name": "QuantumLeap Tech",
+      "customer_address": "123 Quantum Drive, Silicon Valley, CA 94043",
+      "subtotal": 302.0,
+      "tax_amount": 21.14,
+      "total": 323.14,
+      "line_items": [
+        {
+          "description": "HyperLoop Data Cable (10m)))",
+          "quantity": 4,
+          "unit_price": 75.5,
+          "line_total": 302.0
+        }
+      ]
+    },
+    "pii_detected": [],
+    "full_text_masked": "[Page 1] OGloba INVOICE FROM BILLTO Global Tech Services Inc. QuantumLeap Tech 789 Tech Park, Bangkok 1OlIo 123 Quantum Drive, Silicon Valley, CA 94043 Description Quantity Unit Price Total HyperLoop Data Cable (1Om) 4 $75.50 $302.00 TOTAL $323.14",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "No PII detected",
+      "pii_handling": {
+        "detected": false,
+        "count": 0,
+        "types_found": [],
+        "all_masked": true
+      }
+    },
+    "summary": "QuantumLeap Tech | Total 323.14",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T17:46:53Z",
+      "doc_type": "invoice"
+    }
+  },
+  {
+    "filename": "invoice_INV-2025-0002.pdf",
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.999948263168335
+    },
+    "full_text_ocr": "[Page 1] Globa INVOICE FROM BILLTO Global Tech Services Inc. StellarWorks Inc. 789 Tech Park, Bangkok 1OlIo 456 Galaxy Avenue, Seattle, WA 98101 Descriptionl Quantity Unit Price Total HyperLoop Data Cable (1Om) 10 $75.50 $755.00 Quantum Processor Core 4 $450.00 $1800.00 Quantum Processor Core 6 $450.00 $2700.00 HyperLoop Data Cable (1Om) 1 $75.50 $75.50 TOTAL $5703.64",
+    "extracted_data": {
+      "invoice_id": null,
+      "issue_date": null,
+      "customer_name": "StellarWorks Inc",
+      "customer_address": "789 Tech Park, Bangkok 10110",
+      "subtotal": 5330.5,
+      "tax_amount": 373.14,
+      "total": 5703.64,
+      "line_items": [
+        {
+          "description": "HyperLoop Data Cable (10m)))",
+          "quantity": 11,
+          "unit_price": 75.5,
+          "line_total": 830.5
+        },
+        {
+          "description": "Quantum Processor Core",
+          "quantity": 10,
+          "unit_price": 450.0,
+          "line_total": 4500.0
+        }
+      ]
+    },
+    "pii_detected": [],
+    "full_text_masked": "[Page 1] Globa INVOICE FROM BILLTO Global Tech Services Inc. StellarWorks Inc. 789 Tech Park, Bangkok 1OlIo 456 Galaxy Avenue, Seattle, WA 98101 Descriptionl Quantity Unit Price Total HyperLoop Data Cable (1Om) 10 $75.50 $755.00 Quantum Processor Core 4 $450.00 $1800.00 Quantum Processor Core 6 $450.00 $2700.00 HyperLoop Data Cable (1Om) 1 $75.50 $75.50 TOTAL $5703.64",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "No PII detected",
+      "pii_handling": {
+        "detected": false,
+        "count": 0,
+        "types_found": [],
+        "all_masked": true
+      }
+    },
+    "summary": "StellarWorks Inc | Total 5703.64",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T17:46:53Z",
+      "doc_type": "invoice"
+    }
+  },
+  {
+    "filename": "invoice_INV-2025-0005.pdf",
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.9999469518661499
+    },
+    "full_text_ocr": "[Page 1] INVOICE Invoice#:INV-2025-0005 Issue Date:2025-11-01 789 Tech Park,Bangkok 10n BILLTO: StellarWorksInc 456Galaxy Avenue, Seattle,WA 98101 Description Quantity Unit Price Total Quantum Processor Core 9 $450.00 $4050.00 HyperLoop Data Cable (1Om) 7 $75.50 $528.50 HyperLoop Data Cable (10m 10 $7550 $755.00 Quantum Processor Core 8 $450.00 $3600.00 HyperLoop Data Cable (1Om) 3 $7550 $226.50 Total: $9801.20",
+    "extracted_data": {
+      "invoice_id": "INV-2025-0005",
+      "issue_date": "2025-11-01",
+      "customer_name": "StellarWorks Inc",
+      "customer_address": "456Galaxy Avenue, Seattle, WA 98101",
+      "subtotal": 15955.0,
+      "tax_amount": 1116.85,
+      "total": 17071.85,
+      "line_items": [
+        {
+          "description": "Quantum Processor Core",
+          "quantity": 17,
+          "unit_price": 450.0,
+          "line_total": 7650.0
+        },
+        {
+          "description": "HyperLoop Data Cable (10m)))",
+          "quantity": 10,
+          "unit_price": 75.5,
+          "line_total": 755.0
+        },
+        {
+          "description": "HyperLoop Data Cable (10m))",
+          "quantity": 100,
+          "unit_price": 75.5,
+          "line_total": 7550.0
+        }
+      ]
+    },
+    "pii_detected": [
+      {
+        "type": "PHONE_NUMBER",
+        "text": "2025-11-01 789"
+      }
+    ],
+    "full_text_masked": "[Page 1] INVOICE Invoice#:INV-2025-0005 Issue Date:2025-11-01 789 Tech Park,Bangkok 10n BILLTO: StellarWorksInc 456Galaxy Avenue, Seattle,WA 98101 Description Quantity Unit Price Total Quantum Processor Core 9 $450.00 $4050.00 HyperLoop Data Cable (1Om) 7 $75.50 $528.50 HyperLoop Data Cable (10m 10 $7550 $755.00 Quantum Processor Core 8 $450.00 $3600.00 HyperLoop Data Cable (1Om) 3 $7550 $226.50 Total: $9801.20",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "1 PII items detected and masked",
+      "pii_handling": {
+        "detected": true,
+        "count": 1,
+        "types_found": [
+          "PHONE_NUMBER"
+        ],
+        "all_masked": true
+      }
+    },
+    "summary": "Invoice INV-2025-0005 | StellarWorks Inc | Total 17071.85 | 2025-11-01",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T17:46:53Z",
+      "doc_type": "invoice"
+    }
+  },
+  {
+    "filename": "invoice_INV-2025-0008.pdf",
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.999948263168335
+    },
+    "full_text_ocr": "[Page 1] Global Tech Services Inc. 789 Tech Park, Bangkok 10n BILLTO: INVOICE#:INV-2025-0008 QuantumLeap Tech DATE:2025-10-13 Description Quantity Unit Price Total HyperLoop Data Cable 1Om 9 $7550 $453.00 HyperLoop Data Cable (1Om) 7 $75.50 $528.50 HyperLoop Data Cable (1Om) 5 $75.50 $377.50 Quantum Processor Core 2 $450.00 $900.00 Quantum Processor Core 7 $450.00 $3150.00 TOTAL$5787.63 Thonk you for your business!",
+    "extracted_data": {
+      "invoice_id": "INV-2025-0008",
+      "issue_date": "2025-10-13",
+      "customer_name": "",
+      "customer_address": "",
+      "subtotal": 5409.0,
+      "tax_amount": 378.63,
+      "total": 5787.63,
+      "line_items": [
+        {
+          "description": "HyperLoop Data Cable (10m)))",
+          "quantity": 18,
+          "unit_price": 75.5,
+          "line_total": 1359.0
+        },
+        {
+          "description": "Quantum Processor Core",
+          "quantity": 9,
+          "unit_price": 450.0,
+          "line_total": 4050.0
+        }
+      ]
+    },
+    "pii_detected": [],
+    "full_text_masked": "[Page 1] Global Tech Services Inc. 789 Tech Park, Bangkok 10n BILLTO: INVOICE#:INV-2025-0008 QuantumLeap Tech DATE:2025-10-13 Description Quantity Unit Price Total HyperLoop Data Cable 1Om 9 $7550 $453.00 HyperLoop Data Cable (1Om) 7 $75.50 $528.50 HyperLoop Data Cable (1Om) 5 $75.50 $377.50 Quantum Processor Core 2 $450.00 $900.00 Quantum Processor Core 7 $450.00 $3150.00 TOTAL$5787.63 Thonk you for your business!",
+    "compliance": {
+      "compliance_level": "full",
+      "compliance_notes": "No PII detected",
+      "pii_handling": {
+        "detected": false,
+        "count": 0,
+        "types_found": [],
+        "all_masked": true
+      }
+    },
+    "summary": "Invoice INV-2025-0008 | Total 5787.63 | 2025-10-13",
+    "_meta": {
+      "writer": "/home/ubuntu/han/src/llm/converter.py",
+      "written_at_utc": "2025-11-11T17:46:53Z",
+      "doc_type": "invoice"
+    }
+  }
+]

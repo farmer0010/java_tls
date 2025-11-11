@@ -1,0 +1,1 @@
+CLASSIFIER_PATH=models/classifier ./run_local.sh

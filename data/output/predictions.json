@@ -1,0 +1,3594 @@
+[
+  {
+    "filename": "invoice_INV-2025-0003.pdf",
+    "full_text_ocr": "[Page 1]\nOo..\nGlobal Tech Services Inc.\n789 Tech Park Bangkok 10n\nBILLTO\nINVOICEDETAILS\nStellarWorksInc.\nInvoice#:INV-2025-0003\n456Galaxy Avenue,Seattle,WA 98101\nIssue Date2025-11-06\nDescription\nQuantity\nUnit Price\nTotal\nQuantum Processor Core\n7\n$450.00\n$3150.00\nQuantum Processor Core\n8\n$450.00\n$3600.00\nQuantum Processor Core\n3\n$450.00\n$1350.00\nHyperLoop Data Cable (10m\n6\n$75.50\n$453.00\n$9151.71",
+    "ocr_confidence": 0.9577356080214182,
+    "layout": {
+      "title": "Global Tech Services Inc.",
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "INVOICEDETAILS",
+          "position": [
+            322.0,
+            121.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Invoice#:INV-2025-0003",
+          "position": [
+            322.0,
+            135.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Issue Date2025-11-06",
+          "position": [
+            322.0,
+            148.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "Oo..",
+          "bbox": [
+            43.0,
+            44.0,
+            88.0,
+            57.0
+          ],
+          "confidence": 0.5300332903862,
+          "width": 45.0,
+          "height": 13.0
+        },
+        {
+          "text": "Global Tech Services Inc.",
+          "bbox": [
+            107.0,
+            50.0,
+            292.0,
+            68.0
+          ],
+          "confidence": 0.9630510210990906,
+          "width": 185.0,
+          "height": 18.0
+        },
+        {
+          "text": "789 Tech Park Bangkok 10n",
+          "bbox": [
+            106.0,
+            69.0,
+            228.0,
+            82.0
+          ],
+          "confidence": 0.8997021317481995,
+          "width": 122.0,
+          "height": 13.0
+        },
+        {
+          "text": "BILLTO",
+          "bbox": [
+            35.0,
+            122.0,
+            71.0,
+            133.0
+          ],
+          "confidence": 0.9731305241584778,
+          "width": 36.0,
+          "height": 11.0
+        },
+        {
+          "text": "INVOICEDETAILS",
+          "bbox": [
+            322.0,
+            121.0,
+            406.0,
+            134.0
+          ],
+          "confidence": 0.9962893724441528,
+          "width": 84.0,
+          "height": 13.0
+        },
+        {
+          "text": "StellarWorksInc.",
+          "bbox": [
+            35.0,
+            136.0,
+            111.0,
+            147.0
+          ],
+          "confidence": 0.9388865232467651,
+          "width": 76.0,
+          "height": 11.0
+        },
+        {
+          "text": "Invoice#:INV-2025-0003",
+          "bbox": [
+            322.0,
+            135.0,
+            443.0,
+            148.0
+          ],
+          "confidence": 0.9688314199447632,
+          "width": 121.0,
+          "height": 13.0
+        },
+        {
+          "text": "456Galaxy Avenue,Seattle,WA 98101",
+          "bbox": [
+            34.0,
+            148.0,
+            208.0,
+            161.0
+          ],
+          "confidence": 0.8983359336853027,
+          "width": 174.0,
+          "height": 13.0
+        },
+        {
+          "text": "Issue Date2025-11-06",
+          "bbox": [
+            322.0,
+            148.0,
+            426.0,
+            161.0
+          ],
+          "confidence": 0.9414951205253601,
+          "width": 104.0,
+          "height": 13.0
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            48.0,
+            205.0,
+            106.0,
+            221.0
+          ],
+          "confidence": 0.9960391521453857,
+          "width": 58.0,
+          "height": 16.0
+        },
+        {
+          "text": "Quantity",
+          "bbox": [
+            322.0,
+            207.0,
+            368.0,
+            221.0
+          ],
+          "confidence": 0.9957263469696045,
+          "width": 46.0,
+          "height": 14.0
+        },
+        {
+          "text": "Unit Price",
+          "bbox": [
+            394.0,
+            206.0,
+            445.0,
+            220.0
+          ],
+          "confidence": 0.9703310132026672,
+          "width": 51.0,
+          "height": 14.0
+        },
+        {
+          "text": "Total",
+          "bbox": [
+            536.0,
+            207.0,
+            564.0,
+            220.0
+          ],
+          "confidence": 0.9975789785385132,
+          "width": 28.0,
+          "height": 13.0
+        },
+        {
+          "text": "Quantum Processor Core",
+          "bbox": [
+            49.0,
+            232.0,
+            163.0,
+            245.0
+          ],
+          "confidence": 0.9777193665504456,
+          "width": 114.0,
+          "height": 13.0
+        },
+        {
+          "text": "7",
+          "bbox": [
+            351.0,
+            231.0,
+            363.0,
+            246.0
+          ],
+          "confidence": 0.9979331493377686,
+          "width": 12.0,
+          "height": 15.0
+        },
+        {
+          "text": "$450.00",
+          "bbox": [
+            407.0,
+            231.0,
+            449.0,
+            245.0
+          ],
+          "confidence": 0.9935139417648315,
+          "width": 42.0,
+          "height": 14.0
+        },
+        {
+          "text": "$3150.00",
+          "bbox": [
+            519.0,
+            231.0,
+            564.0,
+            245.0
+          ],
+          "confidence": 0.9948568940162659,
+          "width": 45.0,
+          "height": 14.0
+        },
+        {
+          "text": "Quantum Processor Core",
+          "bbox": [
+            50.0,
+            251.0,
+            162.0,
+            261.0
+          ],
+          "confidence": 0.9704710245132446,
+          "width": 112.0,
+          "height": 10.0
+        },
+        {
+          "text": "8",
+          "bbox": [
+            352.0,
+            249.0,
+            361.0,
+            262.0
+          ],
+          "confidence": 0.9971243739128113,
+          "width": 9.0,
+          "height": 13.0
+        },
+        {
+          "text": "$450.00",
+          "bbox": [
+            407.0,
+            248.0,
+            449.0,
+            262.0
+          ],
+          "confidence": 0.98968106508255,
+          "width": 42.0,
+          "height": 14.0
+        },
+        {
+          "text": "$3600.00",
+          "bbox": [
+            515.0,
+            248.0,
+            564.0,
+            262.0
+          ],
+          "confidence": 0.9927114248275757,
+          "width": 49.0,
+          "height": 14.0
+        },
+        {
+          "text": "Quantum Processor Core",
+          "bbox": [
+            50.0,
+            269.0,
+            163.0,
+            279.0
+          ],
+          "confidence": 0.969356119632721,
+          "width": 113.0,
+          "height": 10.0
+        },
+        {
+          "text": "3",
+          "bbox": [
+            352.0,
+            268.0,
+            361.0,
+            281.0
+          ],
+          "confidence": 0.9988973140716553,
+          "width": 9.0,
+          "height": 13.0
+        },
+        {
+          "text": "$450.00",
+          "bbox": [
+            406.0,
+            265.0,
+            448.0,
+            282.0
+          ],
+          "confidence": 0.9893985986709595,
+          "width": 42.0,
+          "height": 17.0
+        },
+        {
+          "text": "$1350.00",
+          "bbox": [
+            519.0,
+            265.0,
+            563.0,
+            282.0
+          ],
+          "confidence": 0.970720112323761,
+          "width": 44.0,
+          "height": 17.0
+        },
+        {
+          "text": "HyperLoop Data Cable (10m",
+          "bbox": [
+            48.0,
+            285.0,
+            179.0,
+            298.0
+          ],
+          "confidence": 0.900521993637085,
+          "width": 131.0,
+          "height": 13.0
+        },
+        {
+          "text": "6",
+          "bbox": [
+            352.0,
+            285.0,
+            361.0,
+            298.0
+          ],
+          "confidence": 0.9920517206192017,
+          "width": 9.0,
+          "height": 13.0
+        },
+        {
+          "text": "$75.50",
+          "bbox": [
+            415.0,
+            284.0,
+            448.0,
+            299.0
+          ],
+          "confidence": 0.9397507309913635,
+          "width": 33.0,
+          "height": 15.0
+        },
+        {
+          "text": "$453.00",
+          "bbox": [
+            523.0,
+            285.0,
+            564.0,
+            299.0
+          ],
+          "confidence": 0.9904383420944214,
+          "width": 41.0,
+          "height": 14.0
+        },
+        {
+          "text": "$9151.71",
+          "bbox": [
+            518.0,
+            336.0,
+            563.0,
+            354.0
+          ],
+          "confidence": 0.9974912405014038,
+          "width": 45.0,
+          "height": 18.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 3,
+        "text_density": 0.3,
+        "total_lines": 30
+      }
+    },
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.9999483823776245
+    },
+    "detected_language": "en",
+    "processing_time": 3.177461624145508,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "invoice_INV-2025-0007.pdf",
+    "full_text_ocr": "[Page 1]\nINVOICE Invoice#:INV-2025-0007\nIssueDate:2025-10-17\n789 Tech Park Bangkok 10n\nBILLTO:\nQuantumLeap Tech\n123 Quantum Drive,Silicon Valley.CA 94043\nDescription\nQuantity\nUnit Price\nTotal\nQuantum Processor Core\n9\n$450.00\n$4050.00\nTotal:\n$4333.50",
+    "ocr_confidence": 0.9695732556283474,
+    "layout": {
+      "title": "INVOICE Invoice#:INV-2025-0007",
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "INVOICE Invoice#:INV-2025-0007",
+          "position": [
+            259.0,
+            52.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "IssueDate:2025-10-17",
+          "position": [
+            358.0,
+            79.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "INVOICE Invoice#:INV-2025-0007",
+          "bbox": [
+            259.0,
+            52.0,
+            522.0,
+            78.0
+          ],
+          "confidence": 0.9336742162704468,
+          "width": 263.0,
+          "height": 26.0
+        },
+        {
+          "text": "IssueDate:2025-10-17",
+          "bbox": [
+            358.0,
+            79.0,
+            493.0,
+            93.0
+          ],
+          "confidence": 0.9623756408691406,
+          "width": 135.0,
+          "height": 14.0
+        },
+        {
+          "text": "789 Tech Park Bangkok 10n",
+          "bbox": [
+            34.0,
+            98.0,
+            169.0,
+            111.0
+          ],
+          "confidence": 0.8914193511009216,
+          "width": 135.0,
+          "height": 13.0
+        },
+        {
+          "text": "BILLTO:",
+          "bbox": [
+            34.0,
+            169.0,
+            82.0,
+            183.0
+          ],
+          "confidence": 0.9774905443191528,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "QuantumLeap Tech",
+          "bbox": [
+            35.0,
+            188.0,
+            143.0,
+            201.0
+          ],
+          "confidence": 0.9762377738952637,
+          "width": 108.0,
+          "height": 13.0
+        },
+        {
+          "text": "123 Quantum Drive,Silicon Valley.CA 94043",
+          "bbox": [
+            35.0,
+            202.0,
+            275.0,
+            216.0
+          ],
+          "confidence": 0.9256865382194519,
+          "width": 240.0,
+          "height": 14.0
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            48.0,
+            276.0,
+            106.0,
+            292.0
+          ],
+          "confidence": 0.9899095892906189,
+          "width": 58.0,
+          "height": 16.0
+        },
+        {
+          "text": "Quantity",
+          "bbox": [
+            323.0,
+            278.0,
+            368.0,
+            292.0
+          ],
+          "confidence": 0.9965772032737732,
+          "width": 45.0,
+          "height": 14.0
+        },
+        {
+          "text": "Unit Price",
+          "bbox": [
+            393.0,
+            276.0,
+            443.0,
+            292.0
+          ],
+          "confidence": 0.9504535794258118,
+          "width": 50.0,
+          "height": 16.0
+        },
+        {
+          "text": "Total",
+          "bbox": [
+            534.0,
+            278.0,
+            565.0,
+            292.0
+          ],
+          "confidence": 0.9975727200508118,
+          "width": 31.0,
+          "height": 14.0
+        },
+        {
+          "text": "Quantum Processor Core",
+          "bbox": [
+            49.0,
+            304.0,
+            164.0,
+            317.0
+          ],
+          "confidence": 0.9808334708213806,
+          "width": 115.0,
+          "height": 13.0
+        },
+        {
+          "text": "9",
+          "bbox": [
+            352.0,
+            304.0,
+            361.0,
+            315.0
+          ],
+          "confidence": 0.9685683846473694,
+          "width": 9.0,
+          "height": 11.0
+        },
+        {
+          "text": "$450.00",
+          "bbox": [
+            407.0,
+            303.0,
+            449.0,
+            317.0
+          ],
+          "confidence": 0.9930968880653381,
+          "width": 42.0,
+          "height": 14.0
+        },
+        {
+          "text": "$4050.00",
+          "bbox": [
+            515.0,
+            303.0,
+            564.0,
+            317.0
+          ],
+          "confidence": 0.9961402416229248,
+          "width": 49.0,
+          "height": 14.0
+        },
+        {
+          "text": "Total:",
+          "bbox": [
+            399.0,
+            355.0,
+            434.0,
+            370.0
+          ],
+          "confidence": 0.9909465909004211,
+          "width": 35.0,
+          "height": 15.0
+        },
+        {
+          "text": "$4333.50",
+          "bbox": [
+            510.0,
+            354.0,
+            564.0,
+            371.0
+          ],
+          "confidence": 0.9821893572807312,
+          "width": 54.0,
+          "height": 17.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 2,
+        "text_density": 0.16,
+        "total_lines": 16
+      }
+    },
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.9999475479125977
+    },
+    "detected_language": "en",
+    "processing_time": 1.549628496170044,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "invoice_INV-2025-0009.pdf",
+    "full_text_ocr": "[Page 1]\nINVOICE Invoice#:INV-2025-0009\nIssue Date:2025-10-21\n789 Tech Park Bangkok 10n\nBILLTO:\nQuantumLeap Tech\n123 Quantum Drive,Silicon Valley.CA 94043\nDescriptionl\nQuantity\nUnit Price\nTotal\nQuantum Processor Core\n4\n$450.00\n$1800.00\nQuantum Processor Core\n8\n$450.00\n$3600.00\nQuantum Processor Core\n1\n$450.00\n$450.00\nHyperLoop Data Cable (1Om)\n10\n$7550\n$755.00\nTotal:\n$7067.35",
+    "ocr_confidence": 0.9739130181925637,
+    "layout": {
+      "title": "INVOICE Invoice#:INV-2025-0009",
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "INVOICE Invoice#:INV-2025-0009",
+          "position": [
+            259.0,
+            51.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Issue Date:2025-10-21",
+          "position": [
+            358.0,
+            79.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "INVOICE Invoice#:INV-2025-0009",
+          "bbox": [
+            259.0,
+            51.0,
+            524.0,
+            79.0
+          ],
+          "confidence": 0.9623757600784302,
+          "width": 265.0,
+          "height": 28.0
+        },
+        {
+          "text": "Issue Date:2025-10-21",
+          "bbox": [
+            358.0,
+            79.0,
+            494.0,
+            93.0
+          ],
+          "confidence": 0.9479742646217346,
+          "width": 136.0,
+          "height": 14.0
+        },
+        {
+          "text": "789 Tech Park Bangkok 10n",
+          "bbox": [
+            34.0,
+            98.0,
+            169.0,
+            111.0
+          ],
+          "confidence": 0.8914193511009216,
+          "width": 135.0,
+          "height": 13.0
+        },
+        {
+          "text": "BILLTO:",
+          "bbox": [
+            34.0,
+            169.0,
+            82.0,
+            183.0
+          ],
+          "confidence": 0.9735993146896362,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "QuantumLeap Tech",
+          "bbox": [
+            35.0,
+            188.0,
+            143.0,
+            201.0
+          ],
+          "confidence": 0.9738696813583374,
+          "width": 108.0,
+          "height": 13.0
+        },
+        {
+          "text": "123 Quantum Drive,Silicon Valley.CA 94043",
+          "bbox": [
+            35.0,
+            202.0,
+            275.0,
+            216.0
+          ],
+          "confidence": 0.9256865382194519,
+          "width": 240.0,
+          "height": 14.0
+        },
+        {
+          "text": "Descriptionl",
+          "bbox": [
+            48.0,
+            276.0,
+            106.0,
+            292.0
+          ],
+          "confidence": 0.9140092730522156,
+          "width": 58.0,
+          "height": 16.0
+        },
+        {
+          "text": "Quantity",
+          "bbox": [
+            323.0,
+            278.0,
+            367.0,
+            292.0
+          ],
+          "confidence": 0.9966371059417725,
+          "width": 44.0,
+          "height": 14.0
+        },
+        {
+          "text": "Unit Price",
+          "bbox": [
+            393.0,
+            276.0,
+            443.0,
+            292.0
+          ],
+          "confidence": 0.9478108286857605,
+          "width": 50.0,
+          "height": 16.0
+        },
+        {
+          "text": "Total",
+          "bbox": [
+            534.0,
+            278.0,
+            565.0,
+            292.0
+          ],
+          "confidence": 0.9975530505180359,
+          "width": 31.0,
+          "height": 14.0
+        },
+        {
+          "text": "Quantum Processor Core",
+          "bbox": [
+            49.0,
+            304.0,
+            163.0,
+            317.0
+          ],
+          "confidence": 0.9763349294662476,
+          "width": 114.0,
+          "height": 13.0
+        },
+        {
+          "text": "4",
+          "bbox": [
+            350.0,
+            304.0,
+            365.0,
+            317.0
+          ],
+          "confidence": 0.9983680844306946,
+          "width": 15.0,
+          "height": 13.0
+        },
+        {
+          "text": "$450.00",
+          "bbox": [
+            407.0,
+            303.0,
+            449.0,
+            317.0
+          ],
+          "confidence": 0.9930474162101746,
+          "width": 42.0,
+          "height": 14.0
+        },
+        {
+          "text": "$1800.00",
+          "bbox": [
+            516.0,
+            303.0,
+            564.0,
+            317.0
+          ],
+          "confidence": 0.9899214506149292,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "Quantum Processor Core",
+          "bbox": [
+            49.0,
+            322.0,
+            163.0,
+            335.0
+          ],
+          "confidence": 0.9759339690208435,
+          "width": 114.0,
+          "height": 13.0
+        },
+        {
+          "text": "8",
+          "bbox": [
+            350.0,
+            321.0,
+            362.0,
+            336.0
+          ],
+          "confidence": 0.9965168237686157,
+          "width": 12.0,
+          "height": 15.0
+        },
+        {
+          "text": "$450.00",
+          "bbox": [
+            407.0,
+            321.0,
+            449.0,
+            335.0
+          ],
+          "confidence": 0.9932552576065063,
+          "width": 42.0,
+          "height": 14.0
+        },
+        {
+          "text": "$3600.00",
+          "bbox": [
+            515.0,
+            321.0,
+            564.0,
+            335.0
+          ],
+          "confidence": 0.9944664239883423,
+          "width": 49.0,
+          "height": 14.0
+        },
+        {
+          "text": "Quantum Processor Core",
+          "bbox": [
+            49.0,
+            340.0,
+            163.0,
+            352.0
+          ],
+          "confidence": 0.9708297848701477,
+          "width": 114.0,
+          "height": 12.0
+        },
+        {
+          "text": "1",
+          "bbox": [
+            351.0,
+            339.0,
+            363.0,
+            353.0
+          ],
+          "confidence": 0.9969611763954163,
+          "width": 12.0,
+          "height": 14.0
+        },
+        {
+          "text": "$450.00",
+          "bbox": [
+            407.0,
+            339.0,
+            449.0,
+            352.0
+          ],
+          "confidence": 0.991584837436676,
+          "width": 42.0,
+          "height": 13.0
+        },
+        {
+          "text": "$450.00",
+          "bbox": [
+            522.0,
+            339.0,
+            564.0,
+            352.0
+          ],
+          "confidence": 0.9885111451148987,
+          "width": 42.0,
+          "height": 13.0
+        },
+        {
+          "text": "HyperLoop Data Cable (1Om)",
+          "bbox": [
+            48.0,
+            358.0,
+            180.0,
+            371.0
+          ],
+          "confidence": 0.9125490188598633,
+          "width": 132.0,
+          "height": 13.0
+        },
+        {
+          "text": "10",
+          "bbox": [
+            348.0,
+            356.0,
+            362.0,
+            371.0
+          ],
+          "confidence": 0.9873073101043701,
+          "width": 14.0,
+          "height": 15.0
+        },
+        {
+          "text": "$7550",
+          "bbox": [
+            415.0,
+            355.0,
+            447.0,
+            373.0
+          ],
+          "confidence": 0.9953600764274597,
+          "width": 32.0,
+          "height": 18.0
+        },
+        {
+          "text": "$755.00",
+          "bbox": [
+            523.0,
+            357.0,
+            564.0,
+            371.0
+          ],
+          "confidence": 0.9900739789009094,
+          "width": 41.0,
+          "height": 14.0
+        },
+        {
+          "text": "Total:",
+          "bbox": [
+            399.0,
+            410.0,
+            435.0,
+            425.0
+          ],
+          "confidence": 0.9909816384315491,
+          "width": 36.0,
+          "height": 15.0
+        },
+        {
+          "text": "$7067.35",
+          "bbox": [
+            511.0,
+            409.0,
+            562.0,
+            426.0
+          ],
+          "confidence": 0.9966260194778442,
+          "width": 51.0,
+          "height": 17.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 2,
+        "text_density": 0.28,
+        "total_lines": 28
+      }
+    },
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.9999480247497559
+    },
+    "detected_language": "en",
+    "processing_time": 2.200622081756592,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "invoice_INV-2025-0006.pdf",
+    "full_text_ocr": "[Page 1]\nOo..\nGlobal Tech Services Inc.\n789 Tech Park Bangkok 10n\nBILLTO\nINVOICE DETAILS\nStellarWorksInc.\nInvoice#:INV-2025-0006\n456Galaxy Avenue,Seattle,WA 98101\nIssueDate2025-11-10\nDescription\nQuantity\nUnit Price\nTotal\nHyperLoop Data Cable (1Om)\n7\n$75.50\n$528.50\nTotal Due:\n$565.50",
+    "ocr_confidence": 0.9257994074570505,
+    "layout": {
+      "title": "Global Tech Services Inc.",
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "INVOICE DETAILS",
+          "position": [
+            322.0,
+            121.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Invoice#:INV-2025-0006",
+          "position": [
+            322.0,
+            135.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "IssueDate2025-11-10",
+          "position": [
+            322.0,
+            148.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Total Due:",
+          "position": [
+            375.0,
+            286.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "Oo..",
+          "bbox": [
+            43.0,
+            44.0,
+            88.0,
+            57.0
+          ],
+          "confidence": 0.5300332903862,
+          "width": 45.0,
+          "height": 13.0
+        },
+        {
+          "text": "Global Tech Services Inc.",
+          "bbox": [
+            107.0,
+            50.0,
+            292.0,
+            68.0
+          ],
+          "confidence": 0.9658299088478088,
+          "width": 185.0,
+          "height": 18.0
+        },
+        {
+          "text": "789 Tech Park Bangkok 10n",
+          "bbox": [
+            106.0,
+            69.0,
+            228.0,
+            82.0
+          ],
+          "confidence": 0.9015683531761169,
+          "width": 122.0,
+          "height": 13.0
+        },
+        {
+          "text": "BILLTO",
+          "bbox": [
+            35.0,
+            122.0,
+            71.0,
+            133.0
+          ],
+          "confidence": 0.9731305241584778,
+          "width": 36.0,
+          "height": 11.0
+        },
+        {
+          "text": "INVOICE DETAILS",
+          "bbox": [
+            322.0,
+            121.0,
+            406.0,
+            134.0
+          ],
+          "confidence": 0.9716762900352478,
+          "width": 84.0,
+          "height": 13.0
+        },
+        {
+          "text": "StellarWorksInc.",
+          "bbox": [
+            35.0,
+            136.0,
+            111.0,
+            147.0
+          ],
+          "confidence": 0.9303678274154663,
+          "width": 76.0,
+          "height": 11.0
+        },
+        {
+          "text": "Invoice#:INV-2025-0006",
+          "bbox": [
+            322.0,
+            135.0,
+            444.0,
+            148.0
+          ],
+          "confidence": 0.9708324670791626,
+          "width": 122.0,
+          "height": 13.0
+        },
+        {
+          "text": "456Galaxy Avenue,Seattle,WA 98101",
+          "bbox": [
+            34.0,
+            148.0,
+            208.0,
+            161.0
+          ],
+          "confidence": 0.8959729671478271,
+          "width": 174.0,
+          "height": 13.0
+        },
+        {
+          "text": "IssueDate2025-11-10",
+          "bbox": [
+            322.0,
+            148.0,
+            423.0,
+            161.0
+          ],
+          "confidence": 0.9525976777076721,
+          "width": 101.0,
+          "height": 13.0
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            48.0,
+            205.0,
+            106.0,
+            221.0
+          ],
+          "confidence": 0.9955392479896545,
+          "width": 58.0,
+          "height": 16.0
+        },
+        {
+          "text": "Quantity",
+          "bbox": [
+            322.0,
+            207.0,
+            368.0,
+            221.0
+          ],
+          "confidence": 0.9957408905029297,
+          "width": 46.0,
+          "height": 14.0
+        },
+        {
+          "text": "Unit Price",
+          "bbox": [
+            394.0,
+            206.0,
+            445.0,
+            220.0
+          ],
+          "confidence": 0.9704664945602417,
+          "width": 51.0,
+          "height": 14.0
+        },
+        {
+          "text": "Total",
+          "bbox": [
+            536.0,
+            207.0,
+            564.0,
+            220.0
+          ],
+          "confidence": 0.9976930618286133,
+          "width": 28.0,
+          "height": 13.0
+        },
+        {
+          "text": "HyperLoop Data Cable (1Om)",
+          "bbox": [
+            48.0,
+            232.0,
+            180.0,
+            245.0
+          ],
+          "confidence": 0.9227635264396667,
+          "width": 132.0,
+          "height": 13.0
+        },
+        {
+          "text": "7",
+          "bbox": [
+            353.0,
+            232.0,
+            361.0,
+            244.0
+          ],
+          "confidence": 0.7611544132232666,
+          "width": 8.0,
+          "height": 12.0
+        },
+        {
+          "text": "$75.50",
+          "bbox": [
+            415.0,
+            231.0,
+            449.0,
+            245.0
+          ],
+          "confidence": 0.9595521092414856,
+          "width": 34.0,
+          "height": 14.0
+        },
+        {
+          "text": "$528.50",
+          "bbox": [
+            524.0,
+            231.0,
+            564.0,
+            245.0
+          ],
+          "confidence": 0.9567946195602417,
+          "width": 40.0,
+          "height": 14.0
+        },
+        {
+          "text": "Total Due:",
+          "bbox": [
+            375.0,
+            286.0,
+            433.0,
+            297.0
+          ],
+          "confidence": 0.9407176971435547,
+          "width": 58.0,
+          "height": 11.0
+        },
+        {
+          "text": "$565.50",
+          "bbox": [
+            517.0,
+            284.0,
+            563.0,
+            298.0
+          ],
+          "confidence": 0.9977573752403259,
+          "width": 46.0,
+          "height": 14.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 4,
+        "text_density": 0.19,
+        "total_lines": 19
+      }
+    },
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.9999467134475708
+    },
+    "detected_language": "en",
+    "processing_time": 1.554581642150879,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "invoice_INV-2025-0001.pdf",
+    "full_text_ocr": "[Page 1]\nINVOICE Invoice#:INV-2025-0001\nIssue Date:2025-11-01\n789 Tech Park,Bangkok 10no\nBILLTO:\nStellarWorksInc\n456Galaxy Avenue, Seattle,WA 98101\nDescriptiond\nQuantity\nUnit Price\nTotal\nHyperLoop Data Cable (1Om)\n9\n$75.50\n$679.50\nHyperLoop Data Cable (1Om\n1\n$7550\n$7550\nHyperLoop Data Cable (10m\n9\n$75.50\n$679.50\nTotal:\n$1534.91",
+    "ocr_confidence": 0.9562062273422877,
+    "layout": {
+      "title": "INVOICE Invoice#:INV-2025-0001",
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "INVOICE Invoice#:INV-2025-0001",
+          "position": [
+            259.0,
+            51.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Issue Date:2025-11-01",
+          "position": [
+            357.0,
+            79.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "789 Tech Park,Bangkok 10no",
+          "position": [
+            33.0,
+            98.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "INVOICE Invoice#:INV-2025-0001",
+          "bbox": [
+            259.0,
+            51.0,
+            522.0,
+            79.0
+          ],
+          "confidence": 0.9603073596954346,
+          "width": 263.0,
+          "height": 28.0
+        },
+        {
+          "text": "Issue Date:2025-11-01",
+          "bbox": [
+            357.0,
+            79.0,
+            492.0,
+            92.0
+          ],
+          "confidence": 0.9178072810173035,
+          "width": 135.0,
+          "height": 13.0
+        },
+        {
+          "text": "789 Tech Park,Bangkok 10no",
+          "bbox": [
+            33.0,
+            98.0,
+            168.0,
+            111.0
+          ],
+          "confidence": 0.8797482252120972,
+          "width": 135.0,
+          "height": 13.0
+        },
+        {
+          "text": "BILLTO:",
+          "bbox": [
+            34.0,
+            169.0,
+            82.0,
+            183.0
+          ],
+          "confidence": 0.9781745672225952,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "StellarWorksInc",
+          "bbox": [
+            35.0,
+            188.0,
+            125.0,
+            201.0
+          ],
+          "confidence": 0.9793304204940796,
+          "width": 90.0,
+          "height": 13.0
+        },
+        {
+          "text": "456Galaxy Avenue, Seattle,WA 98101",
+          "bbox": [
+            35.0,
+            202.0,
+            242.0,
+            216.0
+          ],
+          "confidence": 0.9268016219139099,
+          "width": 207.0,
+          "height": 14.0
+        },
+        {
+          "text": "Descriptiond",
+          "bbox": [
+            48.0,
+            276.0,
+            106.0,
+            292.0
+          ],
+          "confidence": 0.921606719493866,
+          "width": 58.0,
+          "height": 16.0
+        },
+        {
+          "text": "Quantity",
+          "bbox": [
+            323.0,
+            278.0,
+            368.0,
+            292.0
+          ],
+          "confidence": 0.9964945316314697,
+          "width": 45.0,
+          "height": 14.0
+        },
+        {
+          "text": "Unit Price",
+          "bbox": [
+            394.0,
+            276.0,
+            443.0,
+            292.0
+          ],
+          "confidence": 0.9332343339920044,
+          "width": 49.0,
+          "height": 16.0
+        },
+        {
+          "text": "Total",
+          "bbox": [
+            534.0,
+            278.0,
+            565.0,
+            292.0
+          ],
+          "confidence": 0.9975681304931641,
+          "width": 31.0,
+          "height": 14.0
+        },
+        {
+          "text": "HyperLoop Data Cable (1Om)",
+          "bbox": [
+            48.0,
+            304.0,
+            180.0,
+            317.0
+          ],
+          "confidence": 0.9054490327835083,
+          "width": 132.0,
+          "height": 13.0
+        },
+        {
+          "text": "9",
+          "bbox": [
+            351.0,
+            303.0,
+            363.0,
+            318.0
+          ],
+          "confidence": 0.9928141236305237,
+          "width": 12.0,
+          "height": 15.0
+        },
+        {
+          "text": "$75.50",
+          "bbox": [
+            415.0,
+            303.0,
+            449.0,
+            317.0
+          ],
+          "confidence": 0.9634777903556824,
+          "width": 34.0,
+          "height": 14.0
+        },
+        {
+          "text": "$679.50",
+          "bbox": [
+            524.0,
+            303.0,
+            564.0,
+            317.0
+          ],
+          "confidence": 0.9281617999076843,
+          "width": 40.0,
+          "height": 14.0
+        },
+        {
+          "text": "HyperLoop Data Cable (1Om",
+          "bbox": [
+            48.0,
+            322.0,
+            179.0,
+            335.0
+          ],
+          "confidence": 0.9241761565208435,
+          "width": 131.0,
+          "height": 13.0
+        },
+        {
+          "text": "1",
+          "bbox": [
+            353.0,
+            322.0,
+            362.0,
+            335.0
+          ],
+          "confidence": 0.9950103759765625,
+          "width": 9.0,
+          "height": 13.0
+        },
+        {
+          "text": "$7550",
+          "bbox": [
+            415.0,
+            318.0,
+            448.0,
+            336.0
+          ],
+          "confidence": 0.993170440196991,
+          "width": 33.0,
+          "height": 18.0
+        },
+        {
+          "text": "$7550",
+          "bbox": [
+            529.0,
+            318.0,
+            563.0,
+            336.0
+          ],
+          "confidence": 0.9908324480056763,
+          "width": 34.0,
+          "height": 18.0
+        },
+        {
+          "text": "HyperLoop Data Cable (10m",
+          "bbox": [
+            48.0,
+            340.0,
+            179.0,
+            352.0
+          ],
+          "confidence": 0.9074617028236389,
+          "width": 131.0,
+          "height": 12.0
+        },
+        {
+          "text": "9",
+          "bbox": [
+            352.0,
+            340.0,
+            361.0,
+            352.0
+          ],
+          "confidence": 0.9883705377578735,
+          "width": 9.0,
+          "height": 12.0
+        },
+        {
+          "text": "$75.50",
+          "bbox": [
+            415.0,
+            339.0,
+            449.0,
+            353.0
+          ],
+          "confidence": 0.9641271233558655,
+          "width": 34.0,
+          "height": 14.0
+        },
+        {
+          "text": "$679.50",
+          "bbox": [
+            524.0,
+            336.0,
+            563.0,
+            354.0
+          ],
+          "confidence": 0.917727530002594,
+          "width": 39.0,
+          "height": 18.0
+        },
+        {
+          "text": "Total:",
+          "bbox": [
+            399.0,
+            392.0,
+            434.0,
+            407.0
+          ],
+          "confidence": 0.991240918636322,
+          "width": 35.0,
+          "height": 15.0
+        },
+        {
+          "text": "$1534.91",
+          "bbox": [
+            515.0,
+            391.0,
+            563.0,
+            407.0
+          ],
+          "confidence": 0.9958562850952148,
+          "width": 48.0,
+          "height": 16.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 3,
+        "text_density": 0.24,
+        "total_lines": 24
+      }
+    },
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.999946117401123
+    },
+    "detected_language": "en",
+    "processing_time": 2.5972721576690674,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "invoice_INV-2025-0010.pdf",
+    "full_text_ocr": "[Page 1]\nSGloba\nINVOICE\nFROM\nBILLTO\nGlobal Tech Services Inc.\nQuantumLeap Tech\n789 Tech Park, Bangkok 1OlIo\n123 Quantum Drive, Silicon Valley, CA 94043\nDescription\nQuantity\nUnit Price\nTotal\nHyperLoop Data Cable (1Om)\n5\n$75.50\n$377.50\nHyperLoop Data Cable (1Om)\n3\n$75.50\n$226.50\nQuantum Processor Core\n6\n$450.00\n$2700.00\nHyperLoop Data Cable (1Om)\n4\n$75.50\n$302.00\nQuantum Processor Core\n6\n$450.00\n$4050.00\nTOTAL\n$8191.92",
+    "ocr_confidence": 0.9866863980012781,
+    "layout": {
+      "title": null,
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "INVOICE",
+          "position": [
+            469.0,
+            59.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "SGloba",
+          "bbox": [
+            50.0,
+            49.0,
+            79.0,
+            58.0
+          ],
+          "confidence": 0.7661300301551819,
+          "width": 29.0,
+          "height": 9.0
+        },
+        {
+          "text": "INVOICE",
+          "bbox": [
+            469.0,
+            59.0,
+            577.0,
+            80.0
+          ],
+          "confidence": 0.9987694025039673,
+          "width": 108.0,
+          "height": 21.0
+        },
+        {
+          "text": "FROM",
+          "bbox": [
+            34.0,
+            120.0,
+            64.0,
+            134.0
+          ],
+          "confidence": 0.9991581439971924,
+          "width": 30.0,
+          "height": 14.0
+        },
+        {
+          "text": "BILLTO",
+          "bbox": [
+            323.0,
+            120.0,
+            359.0,
+            134.0
+          ],
+          "confidence": 0.9974189400672913,
+          "width": 36.0,
+          "height": 14.0
+        },
+        {
+          "text": "Global Tech Services Inc.",
+          "bbox": [
+            34.0,
+            135.0,
+            147.0,
+            148.0
+          ],
+          "confidence": 0.9754676818847656,
+          "width": 113.0,
+          "height": 13.0
+        },
+        {
+          "text": "QuantumLeap Tech",
+          "bbox": [
+            323.0,
+            135.0,
+            413.0,
+            148.0
+          ],
+          "confidence": 0.9990872144699097,
+          "width": 90.0,
+          "height": 13.0
+        },
+        {
+          "text": "789 Tech Park, Bangkok 1OlIo",
+          "bbox": [
+            34.0,
+            148.0,
+            169.0,
+            161.0
+          ],
+          "confidence": 0.9438323974609375,
+          "width": 135.0,
+          "height": 13.0
+        },
+        {
+          "text": "123 Quantum Drive, Silicon Valley, CA 94043",
+          "bbox": [
+            322.0,
+            148.0,
+            523.0,
+            161.0
+          ],
+          "confidence": 0.9912465214729309,
+          "width": 201.0,
+          "height": 13.0
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            48.0,
+            240.0,
+            106.0,
+            257.0
+          ],
+          "confidence": 0.9965490698814392,
+          "width": 58.0,
+          "height": 17.0
+        },
+        {
+          "text": "Quantity",
+          "bbox": [
+            322.0,
+            240.0,
+            367.0,
+            257.0
+          ],
+          "confidence": 0.9971890449523926,
+          "width": 45.0,
+          "height": 17.0
+        },
+        {
+          "text": "Unit Price",
+          "bbox": [
+            393.0,
+            240.0,
+            443.0,
+            257.0
+          ],
+          "confidence": 0.9870883822441101,
+          "width": 50.0,
+          "height": 17.0
+        },
+        {
+          "text": "Total",
+          "bbox": [
+            535.0,
+            239.0,
+            562.0,
+            257.0
+          ],
+          "confidence": 0.9989544153213501,
+          "width": 27.0,
+          "height": 18.0
+        },
+        {
+          "text": "HyperLoop Data Cable (1Om)",
+          "bbox": [
+            49.0,
+            268.0,
+            178.0,
+            278.0
+          ],
+          "confidence": 0.9865949153900146,
+          "width": 129.0,
+          "height": 10.0
+        },
+        {
+          "text": "5",
+          "bbox": [
+            351.0,
+            266.0,
+            363.0,
+            281.0
+          ],
+          "confidence": 0.9991363883018494,
+          "width": 12.0,
+          "height": 15.0
+        },
+        {
+          "text": "$75.50",
+          "bbox": [
+            415.0,
+            267.0,
+            449.0,
+            281.0
+          ],
+          "confidence": 0.9989101886749268,
+          "width": 34.0,
+          "height": 14.0
+        },
+        {
+          "text": "$377.50",
+          "bbox": [
+            525.0,
+            267.0,
+            564.0,
+            281.0
+          ],
+          "confidence": 0.9995235800743103,
+          "width": 39.0,
+          "height": 14.0
+        },
+        {
+          "text": "HyperLoop Data Cable (1Om)",
+          "bbox": [
+            48.0,
+            286.0,
+            180.0,
+            299.0
+          ],
+          "confidence": 0.9878971576690674,
+          "width": 132.0,
+          "height": 13.0
+        },
+        {
+          "text": "3",
+          "bbox": [
+            351.0,
+            285.0,
+            363.0,
+            300.0
+          ],
+          "confidence": 0.9992590546607971,
+          "width": 12.0,
+          "height": 15.0
+        },
+        {
+          "text": "$75.50",
+          "bbox": [
+            415.0,
+            285.0,
+            448.0,
+            299.0
+          ],
+          "confidence": 0.9991083145141602,
+          "width": 33.0,
+          "height": 14.0
+        },
+        {
+          "text": "$226.50",
+          "bbox": [
+            524.0,
+            285.0,
+            564.0,
+            299.0
+          ],
+          "confidence": 0.9997950792312622,
+          "width": 40.0,
+          "height": 14.0
+        },
+        {
+          "text": "Quantum Processor Core",
+          "bbox": [
+            49.0,
+            303.0,
+            162.0,
+            317.0
+          ],
+          "confidence": 0.9978809356689453,
+          "width": 113.0,
+          "height": 14.0
+        },
+        {
+          "text": "6",
+          "bbox": [
+            350.0,
+            303.0,
+            362.0,
+            318.0
+          ],
+          "confidence": 0.9972586631774902,
+          "width": 12.0,
+          "height": 15.0
+        },
+        {
+          "text": "$450.00",
+          "bbox": [
+            407.0,
+            303.0,
+            449.0,
+            317.0
+          ],
+          "confidence": 0.9996787309646606,
+          "width": 42.0,
+          "height": 14.0
+        },
+        {
+          "text": "$2700.00",
+          "bbox": [
+            516.0,
+            301.0,
+            563.0,
+            317.0
+          ],
+          "confidence": 0.9963333010673523,
+          "width": 47.0,
+          "height": 16.0
+        },
+        {
+          "text": "HyperLoop Data Cable (1Om)",
+          "bbox": [
+            48.0,
+            322.0,
+            180.0,
+            335.0
+          ],
+          "confidence": 0.9668312668800354,
+          "width": 132.0,
+          "height": 13.0
+        },
+        {
+          "text": "4",
+          "bbox": [
+            351.0,
+            321.0,
+            363.0,
+            335.0
+          ],
+          "confidence": 0.9986714124679565,
+          "width": 12.0,
+          "height": 14.0
+        },
+        {
+          "text": "$75.50",
+          "bbox": [
+            415.0,
+            321.0,
+            449.0,
+            335.0
+          ],
+          "confidence": 0.9989101886749268,
+          "width": 34.0,
+          "height": 14.0
+        },
+        {
+          "text": "$302.00",
+          "bbox": [
+            521.0,
+            321.0,
+            564.0,
+            335.0
+          ],
+          "confidence": 0.9985834360122681,
+          "width": 43.0,
+          "height": 14.0
+        },
+        {
+          "text": "Quantum Processor Core",
+          "bbox": [
+            49.0,
+            340.0,
+            164.0,
+            352.0
+          ],
+          "confidence": 0.9854398369789124,
+          "width": 115.0,
+          "height": 12.0
+        },
+        {
+          "text": "6",
+          "bbox": [
+            352.0,
+            341.0,
+            361.0,
+            351.0
+          ],
+          "confidence": 0.9908512234687805,
+          "width": 9.0,
+          "height": 10.0
+        },
+        {
+          "text": "$450.00",
+          "bbox": [
+            407.0,
+            339.0,
+            449.0,
+            352.0
+          ],
+          "confidence": 0.9995688796043396,
+          "width": 42.0,
+          "height": 13.0
+        },
+        {
+          "text": "$4050.00",
+          "bbox": [
+            515.0,
+            339.0,
+            564.0,
+            352.0
+          ],
+          "confidence": 0.9987345933914185,
+          "width": 49.0,
+          "height": 13.0
+        },
+        {
+          "text": "TOTAL",
+          "bbox": [
+            397.0,
+            383.0,
+            433.0,
+            394.0
+          ],
+          "confidence": 0.998709499835968,
+          "width": 36.0,
+          "height": 11.0
+        },
+        {
+          "text": "$8191.92",
+          "bbox": [
+            515.0,
+            383.0,
+            562.0,
+            394.0
+          ],
+          "confidence": 0.9987696409225464,
+          "width": 47.0,
+          "height": 11.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 1,
+        "text_density": 0.34,
+        "total_lines": 34
+      }
+    },
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.9999485015869141
+    },
+    "detected_language": "en",
+    "processing_time": 2.501476287841797,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "invoice_INV-2025-0004.pdf",
+    "full_text_ocr": "[Page 1]\nOGloba\nINVOICE\nFROM\nBILLTO\nGlobal Tech Services Inc.\nQuantumLeap Tech\n789 Tech Park, Bangkok 1OlIo\n123 Quantum Drive, Silicon Valley, CA 94043\nDescription\nQuantity\nUnit Price\nTotal\nHyperLoop Data Cable (1Om)\n4\n$75.50\n$302.00\nTOTAL\n$323.14",
+    "ocr_confidence": 0.9672658575905694,
+    "layout": {
+      "title": null,
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "INVOICE",
+          "position": [
+            468.0,
+            59.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "OGloba",
+          "bbox": [
+            48.0,
+            49.0,
+            78.0,
+            59.0
+          ],
+          "confidence": 0.5393691658973694,
+          "width": 30.0,
+          "height": 10.0
+        },
+        {
+          "text": "INVOICE",
+          "bbox": [
+            468.0,
+            59.0,
+            577.0,
+            80.0
+          ],
+          "confidence": 0.9981489181518555,
+          "width": 109.0,
+          "height": 21.0
+        },
+        {
+          "text": "FROM",
+          "bbox": [
+            34.0,
+            120.0,
+            64.0,
+            134.0
+          ],
+          "confidence": 0.9991581439971924,
+          "width": 30.0,
+          "height": 14.0
+        },
+        {
+          "text": "BILLTO",
+          "bbox": [
+            322.0,
+            119.0,
+            360.0,
+            135.0
+          ],
+          "confidence": 0.9980608820915222,
+          "width": 38.0,
+          "height": 16.0
+        },
+        {
+          "text": "Global Tech Services Inc.",
+          "bbox": [
+            34.0,
+            135.0,
+            147.0,
+            148.0
+          ],
+          "confidence": 0.9854112863540649,
+          "width": 113.0,
+          "height": 13.0
+        },
+        {
+          "text": "QuantumLeap Tech",
+          "bbox": [
+            323.0,
+            135.0,
+            414.0,
+            148.0
+          ],
+          "confidence": 0.998812198638916,
+          "width": 91.0,
+          "height": 13.0
+        },
+        {
+          "text": "789 Tech Park, Bangkok 1OlIo",
+          "bbox": [
+            34.0,
+            148.0,
+            169.0,
+            161.0
+          ],
+          "confidence": 0.9438323974609375,
+          "width": 135.0,
+          "height": 13.0
+        },
+        {
+          "text": "123 Quantum Drive, Silicon Valley, CA 94043",
+          "bbox": [
+            322.0,
+            148.0,
+            523.0,
+            161.0
+          ],
+          "confidence": 0.9912465214729309,
+          "width": 201.0,
+          "height": 13.0
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            48.0,
+            240.0,
+            106.0,
+            257.0
+          ],
+          "confidence": 0.9965490698814392,
+          "width": 58.0,
+          "height": 17.0
+        },
+        {
+          "text": "Quantity",
+          "bbox": [
+            323.0,
+            240.0,
+            367.0,
+            257.0
+          ],
+          "confidence": 0.9962155818939209,
+          "width": 44.0,
+          "height": 17.0
+        },
+        {
+          "text": "Unit Price",
+          "bbox": [
+            395.0,
+            244.0,
+            443.0,
+            254.0
+          ],
+          "confidence": 0.9823137521743774,
+          "width": 48.0,
+          "height": 10.0
+        },
+        {
+          "text": "Total",
+          "bbox": [
+            535.0,
+            239.0,
+            562.0,
+            257.0
+          ],
+          "confidence": 0.9989544153213501,
+          "width": 27.0,
+          "height": 18.0
+        },
+        {
+          "text": "HyperLoop Data Cable (1Om)",
+          "bbox": [
+            49.0,
+            268.0,
+            178.0,
+            278.0
+          ],
+          "confidence": 0.9865949153900146,
+          "width": 129.0,
+          "height": 10.0
+        },
+        {
+          "text": "4",
+          "bbox": [
+            353.0,
+            269.0,
+            361.0,
+            279.0
+          ],
+          "confidence": 0.9995219707489014,
+          "width": 8.0,
+          "height": 10.0
+        },
+        {
+          "text": "$75.50",
+          "bbox": [
+            416.0,
+            268.0,
+            448.0,
+            279.0
+          ],
+          "confidence": 0.9992339015007019,
+          "width": 32.0,
+          "height": 11.0
+        },
+        {
+          "text": "$302.00",
+          "bbox": [
+            523.0,
+            268.0,
+            563.0,
+            279.0
+          ],
+          "confidence": 0.9980263113975525,
+          "width": 40.0,
+          "height": 11.0
+        },
+        {
+          "text": "TOTAL",
+          "bbox": [
+            395.0,
+            310.0,
+            434.0,
+            324.0
+          ],
+          "confidence": 0.9994489550590515,
+          "width": 39.0,
+          "height": 14.0
+        },
+        {
+          "text": "$323.14",
+          "bbox": [
+            521.0,
+            310.0,
+            564.0,
+            324.0
+          ],
+          "confidence": 0.9998870491981506,
+          "width": 43.0,
+          "height": 14.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 1,
+        "text_density": 0.18,
+        "total_lines": 18
+      }
+    },
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.9999475479125977
+    },
+    "detected_language": "en",
+    "processing_time": 1.9389188289642334,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "invoice_INV-2025-0002.pdf",
+    "full_text_ocr": "[Page 1]\nGloba\nINVOICE\nFROM\nBILLTO\nGlobal Tech Services Inc.\nStellarWorks Inc.\n789 Tech Park, Bangkok 1OlIo\n456 Galaxy Avenue, Seattle, WA 98101\nDescriptionl\nQuantity\nUnit Price\nTotal\nHyperLoop Data Cable (1Om)\n10\n$75.50\n$755.00\nQuantum Processor Core\n4\n$450.00\n$1800.00\nQuantum Processor Core\n6\n$450.00\n$2700.00\nHyperLoop Data Cable (1Om)\n1\n$75.50\n$75.50\nTOTAL\n$5703.64",
+    "ocr_confidence": 0.9777903497219086,
+    "layout": {
+      "title": null,
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "INVOICE",
+          "position": [
+            469.0,
+            59.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "Globa",
+          "bbox": [
+            48.0,
+            49.0,
+            78.0,
+            58.0
+          ],
+          "confidence": 0.678267240524292,
+          "width": 30.0,
+          "height": 9.0
+        },
+        {
+          "text": "INVOICE",
+          "bbox": [
+            469.0,
+            59.0,
+            577.0,
+            80.0
+          ],
+          "confidence": 0.9980414509773254,
+          "width": 108.0,
+          "height": 21.0
+        },
+        {
+          "text": "FROM",
+          "bbox": [
+            34.0,
+            120.0,
+            64.0,
+            134.0
+          ],
+          "confidence": 0.9991581439971924,
+          "width": 30.0,
+          "height": 14.0
+        },
+        {
+          "text": "BILLTO",
+          "bbox": [
+            323.0,
+            120.0,
+            359.0,
+            134.0
+          ],
+          "confidence": 0.9974189400672913,
+          "width": 36.0,
+          "height": 14.0
+        },
+        {
+          "text": "Global Tech Services Inc.",
+          "bbox": [
+            34.0,
+            135.0,
+            147.0,
+            148.0
+          ],
+          "confidence": 0.9857580065727234,
+          "width": 113.0,
+          "height": 13.0
+        },
+        {
+          "text": "StellarWorks Inc.",
+          "bbox": [
+            322.0,
+            135.0,
+            399.0,
+            147.0
+          ],
+          "confidence": 0.9704540371894836,
+          "width": 77.0,
+          "height": 12.0
+        },
+        {
+          "text": "789 Tech Park, Bangkok 1OlIo",
+          "bbox": [
+            34.0,
+            148.0,
+            169.0,
+            161.0
+          ],
+          "confidence": 0.9403747320175171,
+          "width": 135.0,
+          "height": 13.0
+        },
+        {
+          "text": "456 Galaxy Avenue, Seattle, WA 98101",
+          "bbox": [
+            322.0,
+            148.0,
+            496.0,
+            161.0
+          ],
+          "confidence": 0.9939301013946533,
+          "width": 174.0,
+          "height": 13.0
+        },
+        {
+          "text": "Descriptionl",
+          "bbox": [
+            48.0,
+            240.0,
+            106.0,
+            257.0
+          ],
+          "confidence": 0.9320479035377502,
+          "width": 58.0,
+          "height": 17.0
+        },
+        {
+          "text": "Quantity",
+          "bbox": [
+            322.0,
+            240.0,
+            367.0,
+            257.0
+          ],
+          "confidence": 0.9971890449523926,
+          "width": 45.0,
+          "height": 17.0
+        },
+        {
+          "text": "Unit Price",
+          "bbox": [
+            395.0,
+            244.0,
+            443.0,
+            254.0
+          ],
+          "confidence": 0.9781665802001953,
+          "width": 48.0,
+          "height": 10.0
+        },
+        {
+          "text": "Total",
+          "bbox": [
+            535.0,
+            239.0,
+            562.0,
+            257.0
+          ],
+          "confidence": 0.9989544153213501,
+          "width": 27.0,
+          "height": 18.0
+        },
+        {
+          "text": "HyperLoop Data Cable (1Om)",
+          "bbox": [
+            49.0,
+            268.0,
+            178.0,
+            278.0
+          ],
+          "confidence": 0.9875879287719727,
+          "width": 129.0,
+          "height": 10.0
+        },
+        {
+          "text": "10",
+          "bbox": [
+            348.0,
+            267.0,
+            363.0,
+            281.0
+          ],
+          "confidence": 0.9590222835540771,
+          "width": 15.0,
+          "height": 14.0
+        },
+        {
+          "text": "$75.50",
+          "bbox": [
+            415.0,
+            267.0,
+            449.0,
+            281.0
+          ],
+          "confidence": 0.9989101886749268,
+          "width": 34.0,
+          "height": 14.0
+        },
+        {
+          "text": "$755.00",
+          "bbox": [
+            523.0,
+            267.0,
+            564.0,
+            281.0
+          ],
+          "confidence": 0.9996837973594666,
+          "width": 41.0,
+          "height": 14.0
+        },
+        {
+          "text": "Quantum Processor Core",
+          "bbox": [
+            49.0,
+            285.0,
+            162.0,
+            299.0
+          ],
+          "confidence": 0.9930811524391174,
+          "width": 113.0,
+          "height": 14.0
+        },
+        {
+          "text": "4",
+          "bbox": [
+            351.0,
+            285.0,
+            363.0,
+            299.0
+          ],
+          "confidence": 0.9986714124679565,
+          "width": 12.0,
+          "height": 14.0
+        },
+        {
+          "text": "$450.00",
+          "bbox": [
+            407.0,
+            284.0,
+            448.0,
+            298.0
+          ],
+          "confidence": 0.9995915293693542,
+          "width": 41.0,
+          "height": 14.0
+        },
+        {
+          "text": "$1800.00",
+          "bbox": [
+            517.0,
+            283.0,
+            563.0,
+            299.0
+          ],
+          "confidence": 0.9965705871582031,
+          "width": 46.0,
+          "height": 16.0
+        },
+        {
+          "text": "Quantum Processor Core",
+          "bbox": [
+            49.0,
+            303.0,
+            163.0,
+            317.0
+          ],
+          "confidence": 0.983562707901001,
+          "width": 114.0,
+          "height": 14.0
+        },
+        {
+          "text": "6",
+          "bbox": [
+            352.0,
+            304.0,
+            361.0,
+            317.0
+          ],
+          "confidence": 0.9984605312347412,
+          "width": 9.0,
+          "height": 13.0
+        },
+        {
+          "text": "$450.00",
+          "bbox": [
+            407.0,
+            303.0,
+            449.0,
+            317.0
+          ],
+          "confidence": 0.9996787309646606,
+          "width": 42.0,
+          "height": 14.0
+        },
+        {
+          "text": "$2700.00",
+          "bbox": [
+            516.0,
+            301.0,
+            563.0,
+            317.0
+          ],
+          "confidence": 0.9963333010673523,
+          "width": 47.0,
+          "height": 16.0
+        },
+        {
+          "text": "HyperLoop Data Cable (1Om)",
+          "bbox": [
+            48.0,
+            322.0,
+            180.0,
+            335.0
+          ],
+          "confidence": 0.9851362705230713,
+          "width": 132.0,
+          "height": 13.0
+        },
+        {
+          "text": "1",
+          "bbox": [
+            354.0,
+            323.0,
+            362.0,
+            334.0
+          ],
+          "confidence": 0.9983242154121399,
+          "width": 8.0,
+          "height": 11.0
+        },
+        {
+          "text": "$75.50",
+          "bbox": [
+            415.0,
+            321.0,
+            448.0,
+            335.0
+          ],
+          "confidence": 0.9991083145141602,
+          "width": 33.0,
+          "height": 14.0
+        },
+        {
+          "text": "$75.50",
+          "bbox": [
+            530.0,
+            318.0,
+            563.0,
+            336.0
+          ],
+          "confidence": 0.9724690914154053,
+          "width": 33.0,
+          "height": 18.0
+        },
+        {
+          "text": "TOTAL",
+          "bbox": [
+            396.0,
+            363.0,
+            434.0,
+            377.0
+          ],
+          "confidence": 0.9993541836738586,
+          "width": 38.0,
+          "height": 14.0
+        },
+        {
+          "text": "$5703.64",
+          "bbox": [
+            510.0,
+            363.0,
+            563.0,
+            377.0
+          ],
+          "confidence": 0.9984036684036255,
+          "width": 53.0,
+          "height": 14.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 1,
+        "text_density": 0.3,
+        "total_lines": 30
+      }
+    },
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.999948263168335
+    },
+    "detected_language": "en",
+    "processing_time": 2.2639472484588623,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "invoice_INV-2025-0005.pdf",
+    "full_text_ocr": "[Page 1]\nINVOICE Invoice#:INV-2025-0005\nIssue Date:2025-11-01\n789 Tech Park,Bangkok 10n\nBILLTO:\nStellarWorksInc\n456Galaxy Avenue, Seattle,WA 98101\nDescription\nQuantity\nUnit Price\nTotal\nQuantum Processor Core\n9\n$450.00\n$4050.00\nHyperLoop Data Cable (1Om)\n7\n$75.50\n$528.50\nHyperLoop Data Cable (10m\n10\n$7550\n$755.00\nQuantum Processor Core\n8\n$450.00\n$3600.00\nHyperLoop Data Cable (1Om)\n3\n$7550\n$226.50\nTotal:\n$9801.20",
+    "ocr_confidence": 0.9716759324073792,
+    "layout": {
+      "title": "INVOICE Invoice#:INV-2025-0005",
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "INVOICE Invoice#:INV-2025-0005",
+          "position": [
+            259.0,
+            51.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Issue Date:2025-11-01",
+          "position": [
+            357.0,
+            79.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "INVOICE Invoice#:INV-2025-0005",
+          "bbox": [
+            259.0,
+            51.0,
+            523.0,
+            79.0
+          ],
+          "confidence": 0.9658695459365845,
+          "width": 264.0,
+          "height": 28.0
+        },
+        {
+          "text": "Issue Date:2025-11-01",
+          "bbox": [
+            357.0,
+            79.0,
+            492.0,
+            92.0
+          ],
+          "confidence": 0.922487735748291,
+          "width": 135.0,
+          "height": 13.0
+        },
+        {
+          "text": "789 Tech Park,Bangkok 10n",
+          "bbox": [
+            33.0,
+            97.0,
+            168.0,
+            111.0
+          ],
+          "confidence": 0.8899045586585999,
+          "width": 135.0,
+          "height": 14.0
+        },
+        {
+          "text": "BILLTO:",
+          "bbox": [
+            34.0,
+            169.0,
+            82.0,
+            183.0
+          ],
+          "confidence": 0.9736068844795227,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "StellarWorksInc",
+          "bbox": [
+            35.0,
+            188.0,
+            125.0,
+            201.0
+          ],
+          "confidence": 0.9814521670341492,
+          "width": 90.0,
+          "height": 13.0
+        },
+        {
+          "text": "456Galaxy Avenue, Seattle,WA 98101",
+          "bbox": [
+            35.0,
+            202.0,
+            242.0,
+            216.0
+          ],
+          "confidence": 0.9268016219139099,
+          "width": 207.0,
+          "height": 14.0
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            48.0,
+            276.0,
+            106.0,
+            292.0
+          ],
+          "confidence": 0.992975652217865,
+          "width": 58.0,
+          "height": 16.0
+        },
+        {
+          "text": "Quantity",
+          "bbox": [
+            323.0,
+            278.0,
+            368.0,
+            292.0
+          ],
+          "confidence": 0.9965411424636841,
+          "width": 45.0,
+          "height": 14.0
+        },
+        {
+          "text": "Unit Price",
+          "bbox": [
+            393.0,
+            276.0,
+            443.0,
+            292.0
+          ],
+          "confidence": 0.9424096345901489,
+          "width": 50.0,
+          "height": 16.0
+        },
+        {
+          "text": "Total",
+          "bbox": [
+            534.0,
+            278.0,
+            565.0,
+            292.0
+          ],
+          "confidence": 0.9973990321159363,
+          "width": 31.0,
+          "height": 14.0
+        },
+        {
+          "text": "Quantum Processor Core",
+          "bbox": [
+            49.0,
+            303.0,
+            163.0,
+            316.0
+          ],
+          "confidence": 0.972399115562439,
+          "width": 114.0,
+          "height": 13.0
+        },
+        {
+          "text": "9",
+          "bbox": [
+            351.0,
+            303.0,
+            363.0,
+            318.0
+          ],
+          "confidence": 0.9915239810943604,
+          "width": 12.0,
+          "height": 15.0
+        },
+        {
+          "text": "$450.00",
+          "bbox": [
+            407.0,
+            303.0,
+            449.0,
+            317.0
+          ],
+          "confidence": 0.9932936429977417,
+          "width": 42.0,
+          "height": 14.0
+        },
+        {
+          "text": "$4050.00",
+          "bbox": [
+            515.0,
+            303.0,
+            564.0,
+            317.0
+          ],
+          "confidence": 0.9959103465080261,
+          "width": 49.0,
+          "height": 14.0
+        },
+        {
+          "text": "HyperLoop Data Cable (1Om)",
+          "bbox": [
+            48.0,
+            322.0,
+            180.0,
+            335.0
+          ],
+          "confidence": 0.9214394688606262,
+          "width": 132.0,
+          "height": 13.0
+        },
+        {
+          "text": "7",
+          "bbox": [
+            351.0,
+            320.0,
+            363.0,
+            335.0
+          ],
+          "confidence": 0.9979791045188904,
+          "width": 12.0,
+          "height": 15.0
+        },
+        {
+          "text": "$75.50",
+          "bbox": [
+            415.0,
+            321.0,
+            449.0,
+            335.0
+          ],
+          "confidence": 0.9717085957527161,
+          "width": 34.0,
+          "height": 14.0
+        },
+        {
+          "text": "$528.50",
+          "bbox": [
+            523.0,
+            319.0,
+            563.0,
+            336.0
+          ],
+          "confidence": 0.968967854976654,
+          "width": 40.0,
+          "height": 17.0
+        },
+        {
+          "text": "HyperLoop Data Cable (10m",
+          "bbox": [
+            48.0,
+            340.0,
+            179.0,
+            352.0
+          ],
+          "confidence": 0.9179558753967285,
+          "width": 131.0,
+          "height": 12.0
+        },
+        {
+          "text": "10",
+          "bbox": [
+            348.0,
+            339.0,
+            362.0,
+            353.0
+          ],
+          "confidence": 0.9869610071182251,
+          "width": 14.0,
+          "height": 14.0
+        },
+        {
+          "text": "$7550",
+          "bbox": [
+            415.0,
+            339.0,
+            449.0,
+            352.0
+          ],
+          "confidence": 0.9951425790786743,
+          "width": 34.0,
+          "height": 13.0
+        },
+        {
+          "text": "$755.00",
+          "bbox": [
+            523.0,
+            339.0,
+            564.0,
+            352.0
+          ],
+          "confidence": 0.9914974570274353,
+          "width": 41.0,
+          "height": 13.0
+        },
+        {
+          "text": "Quantum Processor Core",
+          "bbox": [
+            49.0,
+            359.0,
+            162.0,
+            369.0
+          ],
+          "confidence": 0.9528322815895081,
+          "width": 113.0,
+          "height": 10.0
+        },
+        {
+          "text": "8",
+          "bbox": [
+            350.0,
+            357.0,
+            362.0,
+            371.0
+          ],
+          "confidence": 0.9958492517471313,
+          "width": 12.0,
+          "height": 14.0
+        },
+        {
+          "text": "$450.00",
+          "bbox": [
+            406.0,
+            355.0,
+            447.0,
+            372.0
+          ],
+          "confidence": 0.9844862818717957,
+          "width": 41.0,
+          "height": 17.0
+        },
+        {
+          "text": "$3600.00",
+          "bbox": [
+            515.0,
+            357.0,
+            564.0,
+            371.0
+          ],
+          "confidence": 0.994482159614563,
+          "width": 49.0,
+          "height": 14.0
+        },
+        {
+          "text": "HyperLoop Data Cable (1Om)",
+          "bbox": [
+            48.0,
+            376.0,
+            180.0,
+            389.0
+          ],
+          "confidence": 0.9229323863983154,
+          "width": 132.0,
+          "height": 13.0
+        },
+        {
+          "text": "3",
+          "bbox": [
+            351.0,
+            374.0,
+            363.0,
+            389.0
+          ],
+          "confidence": 0.9990635514259338,
+          "width": 12.0,
+          "height": 15.0
+        },
+        {
+          "text": "$7550",
+          "bbox": [
+            415.0,
+            373.0,
+            448.0,
+            390.0
+          ],
+          "confidence": 0.987431526184082,
+          "width": 33.0,
+          "height": 17.0
+        },
+        {
+          "text": "$226.50",
+          "bbox": [
+            525.0,
+            375.0,
+            564.0,
+            389.0
+          ],
+          "confidence": 0.9821664094924927,
+          "width": 39.0,
+          "height": 14.0
+        },
+        {
+          "text": "Total:",
+          "bbox": [
+            398.0,
+            426.0,
+            433.0,
+            444.0
+          ],
+          "confidence": 0.9856422543525696,
+          "width": 35.0,
+          "height": 18.0
+        },
+        {
+          "text": "$9801.20",
+          "bbox": [
+            510.0,
+            429.0,
+            563.0,
+            443.0
+          ],
+          "confidence": 0.9945167303085327,
+          "width": 53.0,
+          "height": 14.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 2,
+        "text_density": 0.32,
+        "total_lines": 32
+      }
+    },
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.9999469518661499
+    },
+    "detected_language": "en",
+    "processing_time": 2.5023555755615234,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "invoice_INV-2025-0008.pdf",
+    "full_text_ocr": "[Page 1]\nGlobal Tech Services Inc.\n789 Tech Park, Bangkok 10n\nBILLTO:\nINVOICE#:INV-2025-0008\nQuantumLeap Tech\nDATE:2025-10-13\nDescription\nQuantity\nUnit Price\nTotal\nHyperLoop Data Cable 1Om\n9\n$7550\n$453.00\nHyperLoop Data Cable (1Om)\n7\n$75.50\n$528.50\nHyperLoop Data Cable (1Om)\n5\n$75.50\n$377.50\nQuantum Processor Core\n2\n$450.00\n$900.00\nQuantum Processor Core\n7\n$450.00\n$3150.00\nTOTAL$5787.63\nThonk you for your business!",
+    "ocr_confidence": 0.9660267382860184,
+    "layout": {
+      "title": null,
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "INVOICE#:INV-2025-0008",
+          "position": [
+            423.0,
+            169.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "DATE:2025-10-13",
+          "position": [
+            496.0,
+            184.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "TOTAL$5787.63",
+          "position": [
+            456.0,
+            398.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "Global Tech Services Inc.",
+          "bbox": [
+            215.0,
+            89.0,
+            398.0,
+            103.0
+          ],
+          "confidence": 0.9565786123275757,
+          "width": 183.0,
+          "height": 14.0
+        },
+        {
+          "text": "789 Tech Park, Bangkok 10n",
+          "bbox": [
+            238.0,
+            104.0,
+            373.0,
+            119.0
+          ],
+          "confidence": 0.8839473724365234,
+          "width": 135.0,
+          "height": 15.0
+        },
+        {
+          "text": "BILLTO:",
+          "bbox": [
+            34.0,
+            169.0,
+            83.0,
+            183.0
+          ],
+          "confidence": 0.9689048528671265,
+          "width": 49.0,
+          "height": 14.0
+        },
+        {
+          "text": "INVOICE#:INV-2025-0008",
+          "bbox": [
+            423.0,
+            169.0,
+            577.0,
+            182.0
+          ],
+          "confidence": 0.9653891921043396,
+          "width": 154.0,
+          "height": 13.0
+        },
+        {
+          "text": "QuantumLeap Tech",
+          "bbox": [
+            33.0,
+            183.0,
+            126.0,
+            198.0
+          ],
+          "confidence": 0.971596360206604,
+          "width": 93.0,
+          "height": 15.0
+        },
+        {
+          "text": "DATE:2025-10-13",
+          "bbox": [
+            496.0,
+            184.0,
+            578.0,
+            197.0
+          ],
+          "confidence": 0.9751182198524475,
+          "width": 82.0,
+          "height": 13.0
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            49.0,
+            240.0,
+            106.0,
+            257.0
+          ],
+          "confidence": 0.99362713098526,
+          "width": 57.0,
+          "height": 17.0
+        },
+        {
+          "text": "Quantity",
+          "bbox": [
+            323.0,
+            243.0,
+            368.0,
+            256.0
+          ],
+          "confidence": 0.9382752180099487,
+          "width": 45.0,
+          "height": 13.0
+        },
+        {
+          "text": "Unit Price",
+          "bbox": [
+            393.0,
+            240.0,
+            443.0,
+            257.0
+          ],
+          "confidence": 0.9466649293899536,
+          "width": 50.0,
+          "height": 17.0
+        },
+        {
+          "text": "Total",
+          "bbox": [
+            534.0,
+            239.0,
+            564.0,
+            257.0
+          ],
+          "confidence": 0.9963136911392212,
+          "width": 30.0,
+          "height": 18.0
+        },
+        {
+          "text": "HyperLoop Data Cable 1Om",
+          "bbox": [
+            49.0,
+            268.0,
+            178.0,
+            278.0
+          ],
+          "confidence": 0.8962685465812683,
+          "width": 129.0,
+          "height": 10.0
+        },
+        {
+          "text": "9",
+          "bbox": [
+            351.0,
+            267.0,
+            363.0,
+            282.0
+          ],
+          "confidence": 0.9912263751029968,
+          "width": 12.0,
+          "height": 15.0
+        },
+        {
+          "text": "$7550",
+          "bbox": [
+            415.0,
+            264.0,
+            448.0,
+            281.0
+          ],
+          "confidence": 0.9912595748901367,
+          "width": 33.0,
+          "height": 17.0
+        },
+        {
+          "text": "$453.00",
+          "bbox": [
+            523.0,
+            267.0,
+            564.0,
+            281.0
+          ],
+          "confidence": 0.9904809594154358,
+          "width": 41.0,
+          "height": 14.0
+        },
+        {
+          "text": "HyperLoop Data Cable (1Om)",
+          "bbox": [
+            48.0,
+            286.0,
+            180.0,
+            299.0
+          ],
+          "confidence": 0.9173230528831482,
+          "width": 132.0,
+          "height": 13.0
+        },
+        {
+          "text": "7",
+          "bbox": [
+            351.0,
+            284.0,
+            363.0,
+            299.0
+          ],
+          "confidence": 0.9980065226554871,
+          "width": 12.0,
+          "height": 15.0
+        },
+        {
+          "text": "$75.50",
+          "bbox": [
+            415.0,
+            284.0,
+            448.0,
+            299.0
+          ],
+          "confidence": 0.9231721758842468,
+          "width": 33.0,
+          "height": 15.0
+        },
+        {
+          "text": "$528.50",
+          "bbox": [
+            524.0,
+            285.0,
+            564.0,
+            299.0
+          ],
+          "confidence": 0.9488745927810669,
+          "width": 40.0,
+          "height": 14.0
+        },
+        {
+          "text": "HyperLoop Data Cable (1Om)",
+          "bbox": [
+            48.0,
+            304.0,
+            180.0,
+            317.0
+          ],
+          "confidence": 0.9163120985031128,
+          "width": 132.0,
+          "height": 13.0
+        },
+        {
+          "text": "5",
+          "bbox": [
+            352.0,
+            304.0,
+            361.0,
+            317.0
+          ],
+          "confidence": 0.9921005368232727,
+          "width": 9.0,
+          "height": 13.0
+        },
+        {
+          "text": "$75.50",
+          "bbox": [
+            415.0,
+            303.0,
+            449.0,
+            317.0
+          ],
+          "confidence": 0.9657459855079651,
+          "width": 34.0,
+          "height": 14.0
+        },
+        {
+          "text": "$377.50",
+          "bbox": [
+            525.0,
+            303.0,
+            564.0,
+            317.0
+          ],
+          "confidence": 0.9943951368331909,
+          "width": 39.0,
+          "height": 14.0
+        },
+        {
+          "text": "Quantum Processor Core",
+          "bbox": [
+            49.0,
+            322.0,
+            163.0,
+            335.0
+          ],
+          "confidence": 0.9788541197776794,
+          "width": 114.0,
+          "height": 13.0
+        },
+        {
+          "text": "2",
+          "bbox": [
+            351.0,
+            320.0,
+            363.0,
+            336.0
+          ],
+          "confidence": 0.9984488487243652,
+          "width": 12.0,
+          "height": 16.0
+        },
+        {
+          "text": "$450.00",
+          "bbox": [
+            407.0,
+            321.0,
+            448.0,
+            335.0
+          ],
+          "confidence": 0.9938561320304871,
+          "width": 41.0,
+          "height": 14.0
+        },
+        {
+          "text": "$900.00",
+          "bbox": [
+            520.0,
+            321.0,
+            564.0,
+            335.0
+          ],
+          "confidence": 0.944147527217865,
+          "width": 44.0,
+          "height": 14.0
+        },
+        {
+          "text": "Quantum Processor Core",
+          "bbox": [
+            50.0,
+            342.0,
+            162.0,
+            351.0
+          ],
+          "confidence": 0.9683964252471924,
+          "width": 112.0,
+          "height": 9.0
+        },
+        {
+          "text": "7",
+          "bbox": [
+            351.0,
+            339.0,
+            363.0,
+            352.0
+          ],
+          "confidence": 0.9990146160125732,
+          "width": 12.0,
+          "height": 13.0
+        },
+        {
+          "text": "$450.00",
+          "bbox": [
+            407.0,
+            339.0,
+            449.0,
+            352.0
+          ],
+          "confidence": 0.9918355941772461,
+          "width": 42.0,
+          "height": 13.0
+        },
+        {
+          "text": "$3150.00",
+          "bbox": [
+            519.0,
+            336.0,
+            563.0,
+            354.0
+          ],
+          "confidence": 0.9907151460647583,
+          "width": 44.0,
+          "height": 18.0
+        },
+        {
+          "text": "TOTAL$5787.63",
+          "bbox": [
+            456.0,
+            398.0,
+            563.0,
+            412.0
+          ],
+          "confidence": 0.9974983930587769,
+          "width": 107.0,
+          "height": 14.0
+        },
+        {
+          "text": "Thonk you for your business!",
+          "bbox": [
+            240.0,
+            445.0,
+            373.0,
+            457.0
+          ],
+          "confidence": 0.9285076856613159,
+          "width": 133.0,
+          "height": 12.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 3,
+        "text_density": 0.32,
+        "total_lines": 32
+      }
+    },
+    "classification": {
+      "doc_type": "invoice",
+      "confidence": 0.999948263168335
+    },
+    "detected_language": "en",
+    "processing_time": 2.4791007041931152,
+    "total_pages": 1,
+    "processed_pages": 1
+  }
+]

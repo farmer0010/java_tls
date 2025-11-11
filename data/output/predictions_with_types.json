@@ -1,0 +1,6654 @@
+[
+  {
+    "filename": "PO_PO-2025-0006.pdf",
+    "full_text_ocr": "[Page 1]\nPO No.: PO-2025-0006\nPurchase Order\nDate: November 03, 2025\nProject No.: PROJ-2025-75201\nBuyer:\nVendor:\nDigital Government Development Agency\nCloud Computing (Thailand) Co., Ltd.\nAddress: 61133 Heather Mills, Harrismouth,.\nAddress: 09230 Carolyn Inlet, North Tony,.\nAK 71751\nWY68942\nTax ID: 0994000155261\nTax ID: 0105560121510 (Head Office)\nReference: High-Performance Server Procurement Project\nNo.\nDescription\nQuantity Unit Price Total Amount\n1\n1-Year Maintenance Service\n1 Service\n5,500.00\n5,500.00\n2\n1-Year Maintenance Service\n1 Service\n5,500.00\n5,500.00\nSubtotal\n11,000.00\nVAT 7%\n770.00\nGrand Total (in words): Eleven Thousand, Seven Hundred.\nGrand Total\n11,770.00\nAnd Seventy Euro, Zero Cents\nLess Withholding Tax 3% (on service total of 11,000.00): 330.00\nNet Payable:11,440.00\nSignature.\n(Susan Morales)\nChief Financial Officer\nAuthorized Signatory",
+    "ocr_confidence": 0.9899607683931079,
+    "layout": {
+      "title": "Purchase Order",
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "PO No.: PO-2025-0006",
+          "position": [
+            434.0,
+            37.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Date: November 03, 2025",
+          "position": [
+            420.0,
+            52.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Project No.: PROJ-2025-75201",
+          "position": [
+            393.0,
+            67.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address: 61133 Heather Mills, Harrismouth,.",
+          "position": [
+            56.0,
+            228.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address: 09230 Carolyn Inlet, North Tony,.",
+          "position": [
+            310.0,
+            227.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Tax ID: 0994000155261",
+          "position": [
+            56.0,
+            255.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Tax ID: 0105560121510 (Head Office)",
+          "position": [
+            311.0,
+            256.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Reference: High-Performance Server Procurement Project",
+          "position": [
+            56.0,
+            278.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Quantity Unit Price Total Amount",
+          "position": [
+            358.0,
+            321.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total (in words): Eleven Thousand, Seven Hundred.",
+          "position": [
+            57.0,
+            435.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total",
+          "position": [
+            405.0,
+            435.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Less Withholding Tax 3% (on service total of 11,000.00): 330.00",
+          "position": [
+            56.0,
+            476.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Net Payable:11,440.00",
+          "position": [
+            55.0,
+            494.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "PO No.: PO-2025-0006",
+          "bbox": [
+            434.0,
+            37.0,
+            554.0,
+            51.0
+          ],
+          "confidence": 0.9455528259277344,
+          "width": 120.0,
+          "height": 14.0
+        },
+        {
+          "text": "Purchase Order",
+          "bbox": [
+            58.0,
+            52.0,
+            305.0,
+            79.0
+          ],
+          "confidence": 0.9883657097816467,
+          "width": 247.0,
+          "height": 27.0
+        },
+        {
+          "text": "Date: November 03, 2025",
+          "bbox": [
+            420.0,
+            52.0,
+            554.0,
+            65.0
+          ],
+          "confidence": 0.9996827840805054,
+          "width": 134.0,
+          "height": 13.0
+        },
+        {
+          "text": "Project No.: PROJ-2025-75201",
+          "bbox": [
+            393.0,
+            67.0,
+            553.0,
+            80.0
+          ],
+          "confidence": 0.9954463839530945,
+          "width": 160.0,
+          "height": 13.0
+        },
+        {
+          "text": "Buyer:",
+          "bbox": [
+            57.0,
+            192.0,
+            99.0,
+            207.0
+          ],
+          "confidence": 0.9885547757148743,
+          "width": 42.0,
+          "height": 15.0
+        },
+        {
+          "text": "Vendor:",
+          "bbox": [
+            309.0,
+            191.0,
+            353.0,
+            209.0
+          ],
+          "confidence": 0.99164217710495,
+          "width": 44.0,
+          "height": 18.0
+        },
+        {
+          "text": "Digital Government Development Agency",
+          "bbox": [
+            56.0,
+            213.0,
+            271.0,
+            228.0
+          ],
+          "confidence": 0.9908519387245178,
+          "width": 215.0,
+          "height": 15.0
+        },
+        {
+          "text": "Cloud Computing (Thailand) Co., Ltd.",
+          "bbox": [
+            311.0,
+            211.0,
+            504.0,
+            227.0
+          ],
+          "confidence": 0.9938262104988098,
+          "width": 193.0,
+          "height": 16.0
+        },
+        {
+          "text": "Address: 61133 Heather Mills, Harrismouth,.",
+          "bbox": [
+            56.0,
+            228.0,
+            283.0,
+            241.0
+          ],
+          "confidence": 0.9850000143051147,
+          "width": 227.0,
+          "height": 13.0
+        },
+        {
+          "text": "Address: 09230 Carolyn Inlet, North Tony,.",
+          "bbox": [
+            310.0,
+            227.0,
+            529.0,
+            242.0
+          ],
+          "confidence": 0.9784457683563232,
+          "width": 219.0,
+          "height": 15.0
+        },
+        {
+          "text": "AK 71751",
+          "bbox": [
+            58.0,
+            243.0,
+            108.0,
+            254.0
+          ],
+          "confidence": 0.9990293383598328,
+          "width": 50.0,
+          "height": 11.0
+        },
+        {
+          "text": "WY68942",
+          "bbox": [
+            312.0,
+            243.0,
+            365.0,
+            254.0
+          ],
+          "confidence": 0.9966503381729126,
+          "width": 53.0,
+          "height": 11.0
+        },
+        {
+          "text": "Tax ID: 0994000155261",
+          "bbox": [
+            56.0,
+            255.0,
+            180.0,
+            268.0
+          ],
+          "confidence": 0.96330726146698,
+          "width": 124.0,
+          "height": 13.0
+        },
+        {
+          "text": "Tax ID: 0105560121510 (Head Office)",
+          "bbox": [
+            311.0,
+            256.0,
+            508.0,
+            269.0
+          ],
+          "confidence": 0.987492561340332,
+          "width": 197.0,
+          "height": 13.0
+        },
+        {
+          "text": "Reference: High-Performance Server Procurement Project",
+          "bbox": [
+            56.0,
+            278.0,
+            373.0,
+            292.0
+          ],
+          "confidence": 0.9811915755271912,
+          "width": 317.0,
+          "height": 14.0
+        },
+        {
+          "text": "No.",
+          "bbox": [
+            59.0,
+            321.0,
+            82.0,
+            336.0
+          ],
+          "confidence": 0.999310314655304,
+          "width": 23.0,
+          "height": 15.0
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            193.0,
+            320.0,
+            259.0,
+            337.0
+          ],
+          "confidence": 0.9983564615249634,
+          "width": 66.0,
+          "height": 17.0
+        },
+        {
+          "text": "Quantity Unit Price Total Amount",
+          "bbox": [
+            358.0,
+            321.0,
+            550.0,
+            335.0
+          ],
+          "confidence": 0.9710643887519836,
+          "width": 192.0,
+          "height": 14.0
+        },
+        {
+          "text": "1",
+          "bbox": [
+            65.0,
+            349.0,
+            76.0,
+            364.0
+          ],
+          "confidence": 0.9996938705444336,
+          "width": 11.0,
+          "height": 15.0
+        },
+        {
+          "text": "1-Year Maintenance Service",
+          "bbox": [
+            111.0,
+            348.0,
+            259.0,
+            363.0
+          ],
+          "confidence": 0.9987930655479431,
+          "width": 148.0,
+          "height": 15.0
+        },
+        {
+          "text": "1 Service",
+          "bbox": [
+            357.0,
+            346.0,
+            407.0,
+            364.0
+          ],
+          "confidence": 0.9997328519821167,
+          "width": 50.0,
+          "height": 18.0
+        },
+        {
+          "text": "5,500.00",
+          "bbox": [
+            421.0,
+            348.0,
+            469.0,
+            362.0
+          ],
+          "confidence": 0.9980457425117493,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "5,500.00",
+          "bbox": [
+            492.0,
+            348.0,
+            540.0,
+            362.0
+          ],
+          "confidence": 0.998511791229248,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "2",
+          "bbox": [
+            65.0,
+            371.0,
+            76.0,
+            387.0
+          ],
+          "confidence": 0.998684823513031,
+          "width": 11.0,
+          "height": 16.0
+        },
+        {
+          "text": "1-Year Maintenance Service",
+          "bbox": [
+            112.0,
+            371.0,
+            259.0,
+            387.0
+          ],
+          "confidence": 0.9977741241455078,
+          "width": 147.0,
+          "height": 16.0
+        },
+        {
+          "text": "1 Service",
+          "bbox": [
+            359.0,
+            371.0,
+            409.0,
+            388.0
+          ],
+          "confidence": 0.9891579151153564,
+          "width": 50.0,
+          "height": 17.0
+        },
+        {
+          "text": "5,500.00",
+          "bbox": [
+            421.0,
+            371.0,
+            469.0,
+            387.0
+          ],
+          "confidence": 0.999573290348053,
+          "width": 48.0,
+          "height": 16.0
+        },
+        {
+          "text": "5,500.00",
+          "bbox": [
+            491.0,
+            371.0,
+            541.0,
+            388.0
+          ],
+          "confidence": 0.9997931718826294,
+          "width": 50.0,
+          "height": 17.0
+        },
+        {
+          "text": "Subtotal",
+          "bbox": [
+            422.0,
+            394.0,
+            470.0,
+            408.0
+          ],
+          "confidence": 0.9997010827064514,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "11,000.00",
+          "bbox": [
+            485.0,
+            394.0,
+            540.0,
+            408.0
+          ],
+          "confidence": 0.9998565316200256,
+          "width": 55.0,
+          "height": 14.0
+        },
+        {
+          "text": "VAT 7%",
+          "bbox": [
+            424.0,
+            414.0,
+            470.0,
+            428.0
+          ],
+          "confidence": 0.9659513831138611,
+          "width": 46.0,
+          "height": 14.0
+        },
+        {
+          "text": "770.00",
+          "bbox": [
+            501.0,
+            413.0,
+            540.0,
+            428.0
+          ],
+          "confidence": 0.9998292922973633,
+          "width": 39.0,
+          "height": 15.0
+        },
+        {
+          "text": "Grand Total (in words): Eleven Thousand, Seven Hundred.",
+          "bbox": [
+            57.0,
+            435.0,
+            327.0,
+            448.0
+          ],
+          "confidence": 0.9900990128517151,
+          "width": 270.0,
+          "height": 13.0
+        },
+        {
+          "text": "Grand Total",
+          "bbox": [
+            405.0,
+            435.0,
+            469.0,
+            446.0
+          ],
+          "confidence": 0.9561030864715576,
+          "width": 64.0,
+          "height": 11.0
+        },
+        {
+          "text": "11,770.00",
+          "bbox": [
+            482.0,
+            434.0,
+            539.0,
+            448.0
+          ],
+          "confidence": 0.9868180155754089,
+          "width": 57.0,
+          "height": 14.0
+        },
+        {
+          "text": "And Seventy Euro, Zero Cents",
+          "bbox": [
+            56.0,
+            448.0,
+            197.0,
+            461.0
+          ],
+          "confidence": 0.9998435974121094,
+          "width": 141.0,
+          "height": 13.0
+        },
+        {
+          "text": "Less Withholding Tax 3% (on service total of 11,000.00): 330.00",
+          "bbox": [
+            56.0,
+            476.0,
+            390.0,
+            489.0
+          ],
+          "confidence": 0.9987309575080872,
+          "width": 334.0,
+          "height": 13.0
+        },
+        {
+          "text": "Net Payable:11,440.00",
+          "bbox": [
+            55.0,
+            494.0,
+            183.0,
+            507.0
+          ],
+          "confidence": 0.9507039189338684,
+          "width": 128.0,
+          "height": 13.0
+        },
+        {
+          "text": "Signature.",
+          "bbox": [
+            317.0,
+            590.0,
+            372.0,
+            601.0
+          ],
+          "confidence": 0.9978616833686829,
+          "width": 55.0,
+          "height": 11.0
+        },
+        {
+          "text": "(Susan Morales)",
+          "bbox": [
+            397.0,
+            611.0,
+            482.0,
+            624.0
+          ],
+          "confidence": 0.9997150897979736,
+          "width": 85.0,
+          "height": 13.0
+        },
+        {
+          "text": "Chief Financial Officer",
+          "bbox": [
+            380.0,
+            627.0,
+            497.0,
+            643.0
+          ],
+          "confidence": 0.9999294877052307,
+          "width": 117.0,
+          "height": 16.0
+        },
+        {
+          "text": "Authorized Signatory",
+          "bbox": [
+            383.0,
+            645.0,
+            494.0,
+            660.0
+          ],
+          "confidence": 0.9996776580810547,
+          "width": 111.0,
+          "height": 15.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 13,
+        "text_density": 0.42,
+        "total_lines": 42
+      }
+    },
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.95
+    },
+    "detected_language": "en",
+    "processing_time": 6.709817171096802,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "PO_PO-2025-0008.pdf",
+    "full_text_ocr": "[Page 1]\nPurchase Order\nProject No.:PROJ-2025-18498\nPO No.:PO-2025-0008\nDate:November 09,2025\nBuyer:\nVendor:\nMinistry of Finance\nUltimate Software &Hardware Co.,Ltd.\nAddress:313 Sanders Rest,Normaview,SD\nAddress:196Kim Avenue,North\n42029\nRodneymouth,OH11762\nTax ID:0994000021239\nTax ID:0105528519642(Head Office)\nReference:High-Performance Server Procurement Project\nNo.\nDescription\nQuantity Unit Price Total Amount\n1\nDatabase Server License\n1 Set\n6,000.00\n6,000.00\n2\nAdministrator Training Service\n1 Service\n1,500.00\n1,500.00\n3\nSystem Installation &Configuration Service\n1 Service\n8,000.00\n8,000.00\nSubtotal\n15,500.00\nVAT7%\n1,085.00\nGrand Total (in words): Sixteen Thousand,Five Hundred\nGrand Total\n16,585.00\nAnd Eighty-Five Euro,Zero Cents\nLess Withholding Tax 3% (on service total of 9,500.00):285.00\nNet Payable:16,300.00\nSignature.\n(Daniel Cook)\nChief Financial Officer\nAuthorizedSignatory",
+    "ocr_confidence": 0.9641740791341091,
+    "layout": {
+      "title": null,
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "Project No.:PROJ-2025-18498",
+          "position": [
+            56.0,
+            151.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "PO No.:PO-2025-0008",
+          "position": [
+            424.0,
+            151.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Date:November 09,2025",
+          "position": [
+            424.0,
+            165.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address:313 Sanders Rest,Normaview,SD",
+          "position": [
+            56.0,
+            228.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address:196Kim Avenue,North",
+          "position": [
+            311.0,
+            228.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Tax ID:0994000021239",
+          "position": [
+            56.0,
+            256.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Tax ID:0105528519642(Head Office)",
+          "position": [
+            311.0,
+            256.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Reference:High-Performance Server Procurement Project",
+          "position": [
+            56.0,
+            278.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Quantity Unit Price Total Amount",
+          "position": [
+            357.0,
+            320.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total (in words): Sixteen Thousand,Five Hundred",
+          "position": [
+            56.0,
+            457.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total",
+          "position": [
+            403.0,
+            456.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Less Withholding Tax 3% (on service total of 9,500.00):285.00",
+          "position": [
+            55.0,
+            497.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Net Payable:16,300.00",
+          "position": [
+            56.0,
+            517.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "Purchase Order",
+          "bbox": [
+            216.0,
+            114.0,
+            381.0,
+            135.0
+          ],
+          "confidence": 0.9739732146263123,
+          "width": 165.0,
+          "height": 21.0
+        },
+        {
+          "text": "Project No.:PROJ-2025-18498",
+          "bbox": [
+            56.0,
+            151.0,
+            216.0,
+            164.0
+          ],
+          "confidence": 0.917312502861023,
+          "width": 160.0,
+          "height": 13.0
+        },
+        {
+          "text": "PO No.:PO-2025-0008",
+          "bbox": [
+            424.0,
+            151.0,
+            544.0,
+            164.0
+          ],
+          "confidence": 0.8935348391532898,
+          "width": 120.0,
+          "height": 13.0
+        },
+        {
+          "text": "Date:November 09,2025",
+          "bbox": [
+            424.0,
+            165.0,
+            559.0,
+            179.0
+          ],
+          "confidence": 0.9435141682624817,
+          "width": 135.0,
+          "height": 14.0
+        },
+        {
+          "text": "Buyer:",
+          "bbox": [
+            56.0,
+            192.0,
+            99.0,
+            207.0
+          ],
+          "confidence": 0.9900109171867371,
+          "width": 43.0,
+          "height": 15.0
+        },
+        {
+          "text": "Vendor:",
+          "bbox": [
+            310.0,
+            193.0,
+            354.0,
+            207.0
+          ],
+          "confidence": 0.9934138059616089,
+          "width": 44.0,
+          "height": 14.0
+        },
+        {
+          "text": "Ministry of Finance",
+          "bbox": [
+            56.0,
+            214.0,
+            157.0,
+            227.0
+          ],
+          "confidence": 0.9798449277877808,
+          "width": 101.0,
+          "height": 13.0
+        },
+        {
+          "text": "Ultimate Software &Hardware Co.,Ltd.",
+          "bbox": [
+            311.0,
+            214.0,
+            515.0,
+            227.0
+          ],
+          "confidence": 0.9609590172767639,
+          "width": 204.0,
+          "height": 13.0
+        },
+        {
+          "text": "Address:313 Sanders Rest,Normaview,SD",
+          "bbox": [
+            56.0,
+            228.0,
+            276.0,
+            241.0
+          ],
+          "confidence": 0.9390140175819397,
+          "width": 220.0,
+          "height": 13.0
+        },
+        {
+          "text": "Address:196Kim Avenue,North",
+          "bbox": [
+            311.0,
+            228.0,
+            481.0,
+            241.0
+          ],
+          "confidence": 0.9480605125427246,
+          "width": 170.0,
+          "height": 13.0
+        },
+        {
+          "text": "42029",
+          "bbox": [
+            56.0,
+            242.0,
+            92.0,
+            256.0
+          ],
+          "confidence": 0.9992712140083313,
+          "width": 36.0,
+          "height": 14.0
+        },
+        {
+          "text": "Rodneymouth,OH11762",
+          "bbox": [
+            310.0,
+            242.0,
+            444.0,
+            255.0
+          ],
+          "confidence": 0.9424193501472473,
+          "width": 134.0,
+          "height": 13.0
+        },
+        {
+          "text": "Tax ID:0994000021239",
+          "bbox": [
+            56.0,
+            256.0,
+            181.0,
+            269.0
+          ],
+          "confidence": 0.9388142824172974,
+          "width": 125.0,
+          "height": 13.0
+        },
+        {
+          "text": "Tax ID:0105528519642(Head Office)",
+          "bbox": [
+            311.0,
+            256.0,
+            507.0,
+            269.0
+          ],
+          "confidence": 0.8702213168144226,
+          "width": 196.0,
+          "height": 13.0
+        },
+        {
+          "text": "Reference:High-Performance Server Procurement Project",
+          "bbox": [
+            56.0,
+            278.0,
+            373.0,
+            292.0
+          ],
+          "confidence": 0.9767361879348755,
+          "width": 317.0,
+          "height": 14.0
+        },
+        {
+          "text": "No.",
+          "bbox": [
+            59.0,
+            320.0,
+            82.0,
+            336.0
+          ],
+          "confidence": 0.9979598522186279,
+          "width": 23.0,
+          "height": 16.0
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            193.0,
+            320.0,
+            259.0,
+            337.0
+          ],
+          "confidence": 0.9717519283294678,
+          "width": 66.0,
+          "height": 17.0
+        },
+        {
+          "text": "Quantity Unit Price Total Amount",
+          "bbox": [
+            357.0,
+            320.0,
+            550.0,
+            335.0
+          ],
+          "confidence": 0.9466120004653931,
+          "width": 193.0,
+          "height": 15.0
+        },
+        {
+          "text": "1",
+          "bbox": [
+            65.0,
+            349.0,
+            76.0,
+            364.0
+          ],
+          "confidence": 0.994274914264679,
+          "width": 11.0,
+          "height": 15.0
+        },
+        {
+          "text": "Database Server License",
+          "bbox": [
+            112.0,
+            348.0,
+            240.0,
+            363.0
+          ],
+          "confidence": 0.9629823565483093,
+          "width": 128.0,
+          "height": 15.0
+        },
+        {
+          "text": "1 Set",
+          "bbox": [
+            368.0,
+            348.0,
+            398.0,
+            363.0
+          ],
+          "confidence": 0.8745821714401245,
+          "width": 30.0,
+          "height": 15.0
+        },
+        {
+          "text": "6,000.00",
+          "bbox": [
+            421.0,
+            348.0,
+            469.0,
+            362.0
+          ],
+          "confidence": 0.9671981930732727,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "6,000.00",
+          "bbox": [
+            491.0,
+            348.0,
+            541.0,
+            364.0
+          ],
+          "confidence": 0.9872208833694458,
+          "width": 50.0,
+          "height": 16.0
+        },
+        {
+          "text": "2",
+          "bbox": [
+            65.0,
+            370.0,
+            76.0,
+            388.0
+          ],
+          "confidence": 0.9719406366348267,
+          "width": 11.0,
+          "height": 18.0
+        },
+        {
+          "text": "Administrator Training Service",
+          "bbox": [
+            113.0,
+            372.0,
+            272.0,
+            386.0
+          ],
+          "confidence": 0.9867375493049622,
+          "width": 159.0,
+          "height": 14.0
+        },
+        {
+          "text": "1 Service",
+          "bbox": [
+            359.0,
+            371.0,
+            409.0,
+            388.0
+          ],
+          "confidence": 0.9919331073760986,
+          "width": 50.0,
+          "height": 17.0
+        },
+        {
+          "text": "1,500.00",
+          "bbox": [
+            421.0,
+            371.0,
+            470.0,
+            386.0
+          ],
+          "confidence": 0.9899255633354187,
+          "width": 49.0,
+          "height": 15.0
+        },
+        {
+          "text": "1,500.00",
+          "bbox": [
+            492.0,
+            371.0,
+            540.0,
+            387.0
+          ],
+          "confidence": 0.9934141635894775,
+          "width": 48.0,
+          "height": 16.0
+        },
+        {
+          "text": "3",
+          "bbox": [
+            65.0,
+            394.0,
+            76.0,
+            409.0
+          ],
+          "confidence": 0.9989626407623291,
+          "width": 11.0,
+          "height": 15.0
+        },
+        {
+          "text": "System Installation &Configuration Service",
+          "bbox": [
+            113.0,
+            395.0,
+            339.0,
+            408.0
+          ],
+          "confidence": 0.9799690246582031,
+          "width": 226.0,
+          "height": 13.0
+        },
+        {
+          "text": "1 Service",
+          "bbox": [
+            358.0,
+            391.0,
+            407.0,
+            409.0
+          ],
+          "confidence": 0.9546728134155273,
+          "width": 49.0,
+          "height": 18.0
+        },
+        {
+          "text": "8,000.00",
+          "bbox": [
+            421.0,
+            394.0,
+            469.0,
+            408.0
+          ],
+          "confidence": 0.9812512993812561,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "8,000.00",
+          "bbox": [
+            491.0,
+            394.0,
+            540.0,
+            408.0
+          ],
+          "confidence": 0.9858951568603516,
+          "width": 49.0,
+          "height": 14.0
+        },
+        {
+          "text": "Subtotal",
+          "bbox": [
+            422.0,
+            417.0,
+            470.0,
+            431.0
+          ],
+          "confidence": 0.9970130920410156,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "15,500.00",
+          "bbox": [
+            485.0,
+            417.0,
+            540.0,
+            431.0
+          ],
+          "confidence": 0.9914858341217041,
+          "width": 55.0,
+          "height": 14.0
+        },
+        {
+          "text": "VAT7%",
+          "bbox": [
+            424.0,
+            436.0,
+            470.0,
+            451.0
+          ],
+          "confidence": 0.9834442138671875,
+          "width": 46.0,
+          "height": 15.0
+        },
+        {
+          "text": "1,085.00",
+          "bbox": [
+            492.0,
+            437.0,
+            540.0,
+            451.0
+          ],
+          "confidence": 0.992467999458313,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "Grand Total (in words): Sixteen Thousand,Five Hundred",
+          "bbox": [
+            56.0,
+            457.0,
+            322.0,
+            471.0
+          ],
+          "confidence": 0.9331563115119934,
+          "width": 266.0,
+          "height": 14.0
+        },
+        {
+          "text": "Grand Total",
+          "bbox": [
+            403.0,
+            456.0,
+            470.0,
+            471.0
+          ],
+          "confidence": 0.9721128344535828,
+          "width": 67.0,
+          "height": 15.0
+        },
+        {
+          "text": "16,585.00",
+          "bbox": [
+            482.0,
+            456.0,
+            539.0,
+            471.0
+          ],
+          "confidence": 0.9782102108001709,
+          "width": 57.0,
+          "height": 15.0
+        },
+        {
+          "text": "And Eighty-Five Euro,Zero Cents",
+          "bbox": [
+            55.0,
+            472.0,
+            215.0,
+            485.0
+          ],
+          "confidence": 0.9434462189674377,
+          "width": 160.0,
+          "height": 13.0
+        },
+        {
+          "text": "Less Withholding Tax 3% (on service total of 9,500.00):285.00",
+          "bbox": [
+            55.0,
+            497.0,
+            383.0,
+            510.0
+          ],
+          "confidence": 0.9138454794883728,
+          "width": 328.0,
+          "height": 13.0
+        },
+        {
+          "text": "Net Payable:16,300.00",
+          "bbox": [
+            56.0,
+            517.0,
+            183.0,
+            531.0
+          ],
+          "confidence": 0.9685468077659607,
+          "width": 127.0,
+          "height": 14.0
+        },
+        {
+          "text": "Signature.",
+          "bbox": [
+            316.0,
+            611.0,
+            371.0,
+            625.0
+          ],
+          "confidence": 0.9766902923583984,
+          "width": 55.0,
+          "height": 14.0
+        },
+        {
+          "text": "(Daniel Cook)",
+          "bbox": [
+            404.0,
+            633.0,
+            475.0,
+            647.0
+          ],
+          "confidence": 0.9007043242454529,
+          "width": 71.0,
+          "height": 14.0
+        },
+        {
+          "text": "Chief Financial Officer",
+          "bbox": [
+            381.0,
+            650.0,
+            497.0,
+            664.0
+          ],
+          "confidence": 0.9649013876914978,
+          "width": 116.0,
+          "height": 14.0
+        },
+        {
+          "text": "AuthorizedSignatory",
+          "bbox": [
+            383.0,
+            666.0,
+            495.0,
+            682.0
+          ],
+          "confidence": 0.9957721829414368,
+          "width": 112.0,
+          "height": 16.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 13,
+        "text_density": 0.47,
+        "total_lines": 47
+      }
+    },
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.95
+    },
+    "detected_language": "en",
+    "processing_time": 4.153142213821411,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "PO_PO-2025-0002.pdf",
+    "full_text_ocr": "[Page 1]\nPurchase Order\nPONo.\nPO-2025-0002\nDate:\nOctober 26,2025\nProjectNo.:PROJ-2025-37921\nBuyer:\nVendor:\nDigital Government Development Agency\nFutureTech Innovations Co., Ltd.\nAddress:61133Heather Mills,Harrismouth\nAddress:67492 Aguilar Rue,Port Morgan\nAK71751\nKS61195\nTaxID:0994000155261\nTax ID:0105565281753(Head Office\nReference:Cybersecurity Enhancement Project\n'ON\nDescription\nQuantity Unit Price Total Amount\n1\nVMWare vSphere Enterprise License(16 cores)\n1 Set\n5,000.00\n5,000.00\n2\nAdministrator Training Service\n1 Service\n1,500.00\n1,500.00\nSubtotal\n6,500.00\nVAT7%\n455.00\nGrand Total (in words): Six Thousand,Nine Hundred And\nGrand Total\n6,955.00\nFifty-Five Euro,Zero Cents\nLess Withholding Tax 3% (on service total of 1,500.00):45.00\nNet Payable:6,910.00\nSignature.\nLindsay Cain\nChief Financial Officer\nAuthorized Signatory",
+    "ocr_confidence": 0.9599164792082526,
+    "layout": {
+      "title": "Purchase Order",
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "ProjectNo.:PROJ-2025-37921",
+          "position": [
+            382.0,
+            76.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "FutureTech Innovations Co., Ltd.",
+          "position": [
+            311.0,
+            214.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address:61133Heather Mills,Harrismouth",
+          "position": [
+            56.0,
+            228.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address:67492 Aguilar Rue,Port Morgan",
+          "position": [
+            310.0,
+            227.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "TaxID:0994000155261",
+          "position": [
+            56.0,
+            255.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Tax ID:0105565281753(Head Office",
+          "position": [
+            312.0,
+            256.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Reference:Cybersecurity Enhancement Project",
+          "position": [
+            56.0,
+            278.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Quantity Unit Price Total Amount",
+          "position": [
+            358.0,
+            322.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total (in words): Six Thousand,Nine Hundred And",
+          "position": [
+            56.0,
+            433.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total",
+          "position": [
+            403.0,
+            434.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Less Withholding Tax 3% (on service total of 1,500.00):45.00",
+          "position": [
+            56.0,
+            476.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Net Payable:6,910.00",
+          "position": [
+            56.0,
+            494.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "Purchase Order",
+          "bbox": [
+            58.0,
+            44.0,
+            224.0,
+            64.0
+          ],
+          "confidence": 0.987408459186554,
+          "width": 166.0,
+          "height": 20.0
+        },
+        {
+          "text": "PONo.",
+          "bbox": [
+            380.0,
+            35.0,
+            426.0,
+            52.0
+          ],
+          "confidence": 0.8178558349609375,
+          "width": 46.0,
+          "height": 17.0
+        },
+        {
+          "text": "PO-2025-0002",
+          "bbox": [
+            452.0,
+            36.0,
+            530.0,
+            51.0
+          ],
+          "confidence": 0.9816705584526062,
+          "width": 78.0,
+          "height": 15.0
+        },
+        {
+          "text": "Date:",
+          "bbox": [
+            381.0,
+            57.0,
+            415.0,
+            72.0
+          ],
+          "confidence": 0.9881089925765991,
+          "width": 34.0,
+          "height": 15.0
+        },
+        {
+          "text": "October 26,2025",
+          "bbox": [
+            452.0,
+            57.0,
+            544.0,
+            71.0
+          ],
+          "confidence": 0.9483445882797241,
+          "width": 92.0,
+          "height": 14.0
+        },
+        {
+          "text": "ProjectNo.:PROJ-2025-37921",
+          "bbox": [
+            382.0,
+            76.0,
+            547.0,
+            90.0
+          ],
+          "confidence": 0.9423837661743164,
+          "width": 165.0,
+          "height": 14.0
+        },
+        {
+          "text": "Buyer:",
+          "bbox": [
+            56.0,
+            192.0,
+            99.0,
+            207.0
+          ],
+          "confidence": 0.9898455739021301,
+          "width": 43.0,
+          "height": 15.0
+        },
+        {
+          "text": "Vendor:",
+          "bbox": [
+            310.0,
+            193.0,
+            354.0,
+            207.0
+          ],
+          "confidence": 0.9937440752983093,
+          "width": 44.0,
+          "height": 14.0
+        },
+        {
+          "text": "Digital Government Development Agency",
+          "bbox": [
+            56.0,
+            213.0,
+            272.0,
+            228.0
+          ],
+          "confidence": 0.9746251702308655,
+          "width": 216.0,
+          "height": 15.0
+        },
+        {
+          "text": "FutureTech Innovations Co., Ltd.",
+          "bbox": [
+            311.0,
+            214.0,
+            482.0,
+            227.0
+          ],
+          "confidence": 0.9430841207504272,
+          "width": 171.0,
+          "height": 13.0
+        },
+        {
+          "text": "Address:61133Heather Mills,Harrismouth",
+          "bbox": [
+            56.0,
+            228.0,
+            282.0,
+            241.0
+          ],
+          "confidence": 0.9423641562461853,
+          "width": 226.0,
+          "height": 13.0
+        },
+        {
+          "text": "Address:67492 Aguilar Rue,Port Morgan",
+          "bbox": [
+            310.0,
+            227.0,
+            527.0,
+            242.0
+          ],
+          "confidence": 0.9327077865600586,
+          "width": 217.0,
+          "height": 15.0
+        },
+        {
+          "text": "AK71751",
+          "bbox": [
+            57.0,
+            242.0,
+            108.0,
+            256.0
+          ],
+          "confidence": 0.9974473714828491,
+          "width": 51.0,
+          "height": 14.0
+        },
+        {
+          "text": "KS61195",
+          "bbox": [
+            311.0,
+            242.0,
+            363.0,
+            256.0
+          ],
+          "confidence": 0.9960700273513794,
+          "width": 52.0,
+          "height": 14.0
+        },
+        {
+          "text": "TaxID:0994000155261",
+          "bbox": [
+            56.0,
+            255.0,
+            179.0,
+            268.0
+          ],
+          "confidence": 0.9519020915031433,
+          "width": 123.0,
+          "height": 13.0
+        },
+        {
+          "text": "Tax ID:0105565281753(Head Office",
+          "bbox": [
+            312.0,
+            256.0,
+            508.0,
+            269.0
+          ],
+          "confidence": 0.8891184329986572,
+          "width": 196.0,
+          "height": 13.0
+        },
+        {
+          "text": "Reference:Cybersecurity Enhancement Project",
+          "bbox": [
+            56.0,
+            278.0,
+            314.0,
+            292.0
+          ],
+          "confidence": 0.9881507754325867,
+          "width": 258.0,
+          "height": 14.0
+        },
+        {
+          "text": "'ON",
+          "bbox": [
+            59.0,
+            320.0,
+            82.0,
+            336.0
+          ],
+          "confidence": 0.8129956126213074,
+          "width": 23.0,
+          "height": 16.0
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            194.0,
+            320.0,
+            259.0,
+            337.0
+          ],
+          "confidence": 0.9843637943267822,
+          "width": 65.0,
+          "height": 17.0
+        },
+        {
+          "text": "Quantity Unit Price Total Amount",
+          "bbox": [
+            358.0,
+            322.0,
+            550.0,
+            335.0
+          ],
+          "confidence": 0.952440619468689,
+          "width": 192.0,
+          "height": 13.0
+        },
+        {
+          "text": "1",
+          "bbox": [
+            65.0,
+            349.0,
+            76.0,
+            364.0
+          ],
+          "confidence": 0.994209885597229,
+          "width": 11.0,
+          "height": 15.0
+        },
+        {
+          "text": "VMWare vSphere Enterprise License(16 cores)",
+          "bbox": [
+            113.0,
+            349.0,
+            355.0,
+            362.0
+          ],
+          "confidence": 0.9515569806098938,
+          "width": 242.0,
+          "height": 13.0
+        },
+        {
+          "text": "1 Set",
+          "bbox": [
+            367.0,
+            348.0,
+            398.0,
+            363.0
+          ],
+          "confidence": 0.88848876953125,
+          "width": 31.0,
+          "height": 15.0
+        },
+        {
+          "text": "5,000.00",
+          "bbox": [
+            421.0,
+            348.0,
+            469.0,
+            362.0
+          ],
+          "confidence": 0.9712095260620117,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "5,000.00",
+          "bbox": [
+            492.0,
+            348.0,
+            540.0,
+            363.0
+          ],
+          "confidence": 0.9863682985305786,
+          "width": 48.0,
+          "height": 15.0
+        },
+        {
+          "text": "2",
+          "bbox": [
+            65.0,
+            370.0,
+            76.0,
+            387.0
+          ],
+          "confidence": 0.9707807898521423,
+          "width": 11.0,
+          "height": 17.0
+        },
+        {
+          "text": "Administrator Training Service",
+          "bbox": [
+            112.0,
+            371.0,
+            271.0,
+            387.0
+          ],
+          "confidence": 0.9738226532936096,
+          "width": 159.0,
+          "height": 16.0
+        },
+        {
+          "text": "1 Service",
+          "bbox": [
+            357.0,
+            370.0,
+            410.0,
+            388.0
+          ],
+          "confidence": 0.9501045942306519,
+          "width": 53.0,
+          "height": 18.0
+        },
+        {
+          "text": "1,500.00",
+          "bbox": [
+            421.0,
+            371.0,
+            469.0,
+            387.0
+          ],
+          "confidence": 0.9921867847442627,
+          "width": 48.0,
+          "height": 16.0
+        },
+        {
+          "text": "1,500.00",
+          "bbox": [
+            491.0,
+            371.0,
+            541.0,
+            388.0
+          ],
+          "confidence": 0.9970663785934448,
+          "width": 50.0,
+          "height": 17.0
+        },
+        {
+          "text": "Subtotal",
+          "bbox": [
+            422.0,
+            394.0,
+            470.0,
+            408.0
+          ],
+          "confidence": 0.996724009513855,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "6,500.00",
+          "bbox": [
+            492.0,
+            394.0,
+            540.0,
+            408.0
+          ],
+          "confidence": 0.9898502826690674,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "VAT7%",
+          "bbox": [
+            424.0,
+            413.0,
+            470.0,
+            428.0
+          ],
+          "confidence": 0.9793338775634766,
+          "width": 46.0,
+          "height": 15.0
+        },
+        {
+          "text": "455.00",
+          "bbox": [
+            501.0,
+            413.0,
+            540.0,
+            428.0
+          ],
+          "confidence": 0.9982767701148987,
+          "width": 39.0,
+          "height": 15.0
+        },
+        {
+          "text": "Grand Total (in words): Six Thousand,Nine Hundred And",
+          "bbox": [
+            56.0,
+            433.0,
+            323.0,
+            448.0
+          ],
+          "confidence": 0.9317331314086914,
+          "width": 267.0,
+          "height": 15.0
+        },
+        {
+          "text": "Grand Total",
+          "bbox": [
+            403.0,
+            434.0,
+            470.0,
+            448.0
+          ],
+          "confidence": 0.9713691473007202,
+          "width": 67.0,
+          "height": 14.0
+        },
+        {
+          "text": "6,955.00",
+          "bbox": [
+            489.0,
+            432.0,
+            541.0,
+            449.0
+          ],
+          "confidence": 0.9862573146820068,
+          "width": 52.0,
+          "height": 17.0
+        },
+        {
+          "text": "Fifty-Five Euro,Zero Cents",
+          "bbox": [
+            56.0,
+            448.0,
+            185.0,
+            461.0
+          ],
+          "confidence": 0.9213114976882935,
+          "width": 129.0,
+          "height": 13.0
+        },
+        {
+          "text": "Less Withholding Tax 3% (on service total of 1,500.00):45.00",
+          "bbox": [
+            56.0,
+            476.0,
+            376.0,
+            489.0
+          ],
+          "confidence": 0.9278448820114136,
+          "width": 320.0,
+          "height": 13.0
+        },
+        {
+          "text": "Net Payable:6,910.00",
+          "bbox": [
+            56.0,
+            494.0,
+            177.0,
+            508.0
+          ],
+          "confidence": 0.9597137570381165,
+          "width": 121.0,
+          "height": 14.0
+        },
+        {
+          "text": "Signature.",
+          "bbox": [
+            316.0,
+            588.0,
+            371.0,
+            602.0
+          ],
+          "confidence": 0.9739937782287598,
+          "width": 55.0,
+          "height": 14.0
+        },
+        {
+          "text": "Lindsay Cain",
+          "bbox": [
+            402.0,
+            611.0,
+            476.0,
+            625.0
+          ],
+          "confidence": 0.965279757976532,
+          "width": 74.0,
+          "height": 14.0
+        },
+        {
+          "text": "Chief Financial Officer",
+          "bbox": [
+            381.0,
+            626.0,
+            497.0,
+            643.0
+          ],
+          "confidence": 0.9657671451568604,
+          "width": 116.0,
+          "height": 17.0
+        },
+        {
+          "text": "Authorized Signatory",
+          "bbox": [
+            384.0,
+            646.0,
+            494.0,
+            660.0
+          ],
+          "confidence": 0.9784432649612427,
+          "width": 110.0,
+          "height": 14.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 12,
+        "text_density": 0.44,
+        "total_lines": 44
+      }
+    },
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.95
+    },
+    "detected_language": "en",
+    "processing_time": 3.9653589725494385,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "PO_PO-2025-0001.pdf",
+    "full_text_ocr": "[Page 1]\nPurchase Order\nProject No.:PROJ-2025-75704\nPONoPO-2025-0001\nDate:October 19,2025\nBuyer:\nVendor:\nMinistry of Finance\nCyber Security Enterprise Co.,Ltd\nAddress:313 Sanders Rest,Normaview,SD\nAddress:33309Carson IslandApt.259,\n42029\nBobbybury,PW95488\nTax ID:0994000021239\nTax ID:0105570124163 (Head Office)\nReference:Government Cloud Development Project\nNo.\nDescription\nQuantity Unit Price Total Amount\n1\nSystem Installation &Configuration Service\n1 Service\n8,000.00\n8,000.00\n2\n1-Year Maintenance Service\n1 Service\n5,500.00\n5,500.00\nSubtotal\n13,500.00\nVAT7%\n945.00\nGrand Total (in words):Fourteen Thousand,Four Hundred\nGrand Total\n14,445.00\nAnd FortyFive Euro,Zero Cents\nLess Withholding Tax 3% (on service total of 13,500.00):405.00\nNet Payable:14,040.00\nSignature.\n(Jeremiah Delgado)\nChief Financial Officer\nAuthorized Signatory",
+    "ocr_confidence": 0.9673801490238735,
+    "layout": {
+      "title": null,
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "Project No.:PROJ-2025-75704",
+          "position": [
+            56.0,
+            151.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "PONoPO-2025-0001",
+          "position": [
+            424.0,
+            150.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Date:October 19,2025",
+          "position": [
+            424.0,
+            166.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address:313 Sanders Rest,Normaview,SD",
+          "position": [
+            56.0,
+            228.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address:33309Carson IslandApt.259,",
+          "position": [
+            311.0,
+            228.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Tax ID:0994000021239",
+          "position": [
+            56.0,
+            256.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Tax ID:0105570124163 (Head Office)",
+          "position": [
+            311.0,
+            256.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Reference:Government Cloud Development Project",
+          "position": [
+            55.0,
+            277.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Quantity Unit Price Total Amount",
+          "position": [
+            358.0,
+            321.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total (in words):Fourteen Thousand,Four Hundred",
+          "position": [
+            55.0,
+            433.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total",
+          "position": [
+            405.0,
+            435.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Less Withholding Tax 3% (on service total of 13,500.00):405.00",
+          "position": [
+            56.0,
+            476.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Net Payable:14,040.00",
+          "position": [
+            56.0,
+            494.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "Purchase Order",
+          "bbox": [
+            216.0,
+            114.0,
+            381.0,
+            135.0
+          ],
+          "confidence": 0.9840641617774963,
+          "width": 165.0,
+          "height": 21.0
+        },
+        {
+          "text": "Project No.:PROJ-2025-75704",
+          "bbox": [
+            56.0,
+            151.0,
+            216.0,
+            165.0
+          ],
+          "confidence": 0.9453986883163452,
+          "width": 160.0,
+          "height": 14.0
+        },
+        {
+          "text": "PONoPO-2025-0001",
+          "bbox": [
+            424.0,
+            150.0,
+            543.0,
+            165.0
+          ],
+          "confidence": 0.9605764150619507,
+          "width": 119.0,
+          "height": 15.0
+        },
+        {
+          "text": "Date:October 19,2025",
+          "bbox": [
+            424.0,
+            166.0,
+            546.0,
+            179.0
+          ],
+          "confidence": 0.9382508397102356,
+          "width": 122.0,
+          "height": 13.0
+        },
+        {
+          "text": "Buyer:",
+          "bbox": [
+            56.0,
+            192.0,
+            99.0,
+            207.0
+          ],
+          "confidence": 0.9900526404380798,
+          "width": 43.0,
+          "height": 15.0
+        },
+        {
+          "text": "Vendor:",
+          "bbox": [
+            309.0,
+            191.0,
+            353.0,
+            209.0
+          ],
+          "confidence": 0.9852797389030457,
+          "width": 44.0,
+          "height": 18.0
+        },
+        {
+          "text": "Ministry of Finance",
+          "bbox": [
+            56.0,
+            214.0,
+            157.0,
+            227.0
+          ],
+          "confidence": 0.9818493723869324,
+          "width": 101.0,
+          "height": 13.0
+        },
+        {
+          "text": "Cyber Security Enterprise Co.,Ltd",
+          "bbox": [
+            312.0,
+            214.0,
+            488.0,
+            228.0
+          ],
+          "confidence": 0.9616675972938538,
+          "width": 176.0,
+          "height": 14.0
+        },
+        {
+          "text": "Address:313 Sanders Rest,Normaview,SD",
+          "bbox": [
+            56.0,
+            228.0,
+            276.0,
+            241.0
+          ],
+          "confidence": 0.9372671246528625,
+          "width": 220.0,
+          "height": 13.0
+        },
+        {
+          "text": "Address:33309Carson IslandApt.259,",
+          "bbox": [
+            311.0,
+            228.0,
+            515.0,
+            241.0
+          ],
+          "confidence": 0.9508238434791565,
+          "width": 204.0,
+          "height": 13.0
+        },
+        {
+          "text": "42029",
+          "bbox": [
+            56.0,
+            242.0,
+            92.0,
+            256.0
+          ],
+          "confidence": 0.9992696642875671,
+          "width": 36.0,
+          "height": 14.0
+        },
+        {
+          "text": "Bobbybury,PW95488",
+          "bbox": [
+            312.0,
+            242.0,
+            427.0,
+            256.0
+          ],
+          "confidence": 0.9338496923446655,
+          "width": 115.0,
+          "height": 14.0
+        },
+        {
+          "text": "Tax ID:0994000021239",
+          "bbox": [
+            56.0,
+            256.0,
+            181.0,
+            269.0
+          ],
+          "confidence": 0.9525097608566284,
+          "width": 125.0,
+          "height": 13.0
+        },
+        {
+          "text": "Tax ID:0105570124163 (Head Office)",
+          "bbox": [
+            311.0,
+            256.0,
+            508.0,
+            269.0
+          ],
+          "confidence": 0.8779004812240601,
+          "width": 197.0,
+          "height": 13.0
+        },
+        {
+          "text": "Reference:Government Cloud Development Project",
+          "bbox": [
+            55.0,
+            277.0,
+            338.0,
+            292.0
+          ],
+          "confidence": 0.9667494297027588,
+          "width": 283.0,
+          "height": 15.0
+        },
+        {
+          "text": "No.",
+          "bbox": [
+            59.0,
+            320.0,
+            82.0,
+            336.0
+          ],
+          "confidence": 0.9978973865509033,
+          "width": 23.0,
+          "height": 16.0
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            194.0,
+            320.0,
+            259.0,
+            337.0
+          ],
+          "confidence": 0.9829883575439453,
+          "width": 65.0,
+          "height": 17.0
+        },
+        {
+          "text": "Quantity Unit Price Total Amount",
+          "bbox": [
+            358.0,
+            321.0,
+            550.0,
+            335.0
+          ],
+          "confidence": 0.9518072605133057,
+          "width": 192.0,
+          "height": 14.0
+        },
+        {
+          "text": "1",
+          "bbox": [
+            65.0,
+            349.0,
+            76.0,
+            364.0
+          ],
+          "confidence": 0.994479775428772,
+          "width": 11.0,
+          "height": 15.0
+        },
+        {
+          "text": "System Installation &Configuration Service",
+          "bbox": [
+            113.0,
+            349.0,
+            340.0,
+            362.0
+          ],
+          "confidence": 0.9763468503952026,
+          "width": 227.0,
+          "height": 13.0
+        },
+        {
+          "text": "1 Service",
+          "bbox": [
+            357.0,
+            346.0,
+            407.0,
+            364.0
+          ],
+          "confidence": 0.9442313313484192,
+          "width": 50.0,
+          "height": 18.0
+        },
+        {
+          "text": "8,000.00",
+          "bbox": [
+            421.0,
+            348.0,
+            469.0,
+            362.0
+          ],
+          "confidence": 0.9611327648162842,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "8,000.00",
+          "bbox": [
+            491.0,
+            346.0,
+            540.0,
+            364.0
+          ],
+          "confidence": 0.9301736354827881,
+          "width": 49.0,
+          "height": 18.0
+        },
+        {
+          "text": "2",
+          "bbox": [
+            65.0,
+            370.0,
+            76.0,
+            387.0
+          ],
+          "confidence": 0.9744246006011963,
+          "width": 11.0,
+          "height": 17.0
+        },
+        {
+          "text": "1-Year Maintenance Service",
+          "bbox": [
+            112.0,
+            371.0,
+            259.0,
+            387.0
+          ],
+          "confidence": 0.9675315022468567,
+          "width": 147.0,
+          "height": 16.0
+        },
+        {
+          "text": "1 Service",
+          "bbox": [
+            359.0,
+            371.0,
+            409.0,
+            388.0
+          ],
+          "confidence": 0.9922410249710083,
+          "width": 50.0,
+          "height": 17.0
+        },
+        {
+          "text": "5,500.00",
+          "bbox": [
+            421.0,
+            371.0,
+            469.0,
+            387.0
+          ],
+          "confidence": 0.9897498488426208,
+          "width": 48.0,
+          "height": 16.0
+        },
+        {
+          "text": "5,500.00",
+          "bbox": [
+            491.0,
+            371.0,
+            541.0,
+            388.0
+          ],
+          "confidence": 0.9952065944671631,
+          "width": 50.0,
+          "height": 17.0
+        },
+        {
+          "text": "Subtotal",
+          "bbox": [
+            422.0,
+            394.0,
+            470.0,
+            408.0
+          ],
+          "confidence": 0.9969863891601562,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "13,500.00",
+          "bbox": [
+            485.0,
+            394.0,
+            540.0,
+            408.0
+          ],
+          "confidence": 0.9904812574386597,
+          "width": 55.0,
+          "height": 14.0
+        },
+        {
+          "text": "VAT7%",
+          "bbox": [
+            424.0,
+            413.0,
+            470.0,
+            428.0
+          ],
+          "confidence": 0.983485996723175,
+          "width": 46.0,
+          "height": 15.0
+        },
+        {
+          "text": "945.00",
+          "bbox": [
+            501.0,
+            413.0,
+            540.0,
+            428.0
+          ],
+          "confidence": 0.9985401630401611,
+          "width": 39.0,
+          "height": 15.0
+        },
+        {
+          "text": "Grand Total (in words):Fourteen Thousand,Four Hundred",
+          "bbox": [
+            55.0,
+            433.0,
+            332.0,
+            448.0
+          ],
+          "confidence": 0.9330012202262878,
+          "width": 277.0,
+          "height": 15.0
+        },
+        {
+          "text": "Grand Total",
+          "bbox": [
+            405.0,
+            435.0,
+            470.0,
+            446.0
+          ],
+          "confidence": 0.9633529186248779,
+          "width": 65.0,
+          "height": 11.0
+        },
+        {
+          "text": "14,445.00",
+          "bbox": [
+            481.0,
+            434.0,
+            539.0,
+            448.0
+          ],
+          "confidence": 0.9825009107589722,
+          "width": 58.0,
+          "height": 14.0
+        },
+        {
+          "text": "And FortyFive Euro,Zero Cents",
+          "bbox": [
+            56.0,
+            448.0,
+            209.0,
+            461.0
+          ],
+          "confidence": 0.9508079290390015,
+          "width": 153.0,
+          "height": 13.0
+        },
+        {
+          "text": "Less Withholding Tax 3% (on service total of 13,500.00):405.00",
+          "bbox": [
+            56.0,
+            476.0,
+            390.0,
+            489.0
+          ],
+          "confidence": 0.9342876076698303,
+          "width": 334.0,
+          "height": 13.0
+        },
+        {
+          "text": "Net Payable:14,040.00",
+          "bbox": [
+            56.0,
+            494.0,
+            183.0,
+            508.0
+          ],
+          "confidence": 0.9607190489768982,
+          "width": 127.0,
+          "height": 14.0
+        },
+        {
+          "text": "Signature.",
+          "bbox": [
+            317.0,
+            590.0,
+            373.0,
+            601.0
+          ],
+          "confidence": 0.993600070476532,
+          "width": 56.0,
+          "height": 11.0
+        },
+        {
+          "text": "(Jeremiah Delgado)",
+          "bbox": [
+            388.0,
+            611.0,
+            491.0,
+            625.0
+          ],
+          "confidence": 0.9738051295280457,
+          "width": 103.0,
+          "height": 14.0
+        },
+        {
+          "text": "Chief Financial Officer",
+          "bbox": [
+            380.0,
+            627.0,
+            497.0,
+            643.0
+          ],
+          "confidence": 0.9682564735412598,
+          "width": 117.0,
+          "height": 16.0
+        },
+        {
+          "text": "Authorized Signatory",
+          "bbox": [
+            384.0,
+            646.0,
+            494.0,
+            660.0
+          ],
+          "confidence": 0.9764207601547241,
+          "width": 110.0,
+          "height": 14.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 13,
+        "text_density": 0.42,
+        "total_lines": 42
+      }
+    },
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.95
+    },
+    "detected_language": "en",
+    "processing_time": 5.380145072937012,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "PO_PO-2025-0010.pdf",
+    "full_text_ocr": "[Page 1]\nPurchase Order\nPONo.\nPO-2025-0010\nDate:\nOctober 28,2025\nProjectNo.:PROJ-2025-78481\nBuyer:\nVendor:\nDepartment of International Trade\nProfessional Network Engineering Ltd\nPromotion\nAddress:76224 Williams WellsApt.934\nAddress:USNV Myers,FPOAA 98062\nVictorton,OH65760\nTaxID:0994000226354\nTax ID:0105556955232(HeadOffice\nReference:Cybersecurity Enhancement Project\n'ON\nDescription\nQuantity Unit Price Total Amount\n1\n1-Year Maintenance Service\n1Service\n5,500.00\n5,500.00\n2\nSystem Installation & Configuration Service\n1 Service\n8,000.00\n8,000.00\nSubtotal\n13,500.00\nVAT7%\n945.00\nGrand Total (in words):Fourteen Thousand,Four Hundred\nGrand Total\n14,445.00\nAnd Forty-Five Euro,Zero Cents\nLess Withholding Tax 3% (on service total of 13,500.00):405.00\nNet Payable:14,040.00\nSignature.\nJoshua Yang)\nChief Financial Officer\nAuthorized Signatory",
+    "ocr_confidence": 0.9614756567911669,
+    "layout": {
+      "title": "Purchase Order",
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "ProjectNo.:PROJ-2025-78481",
+          "position": [
+            382.0,
+            77.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address:76224 Williams WellsApt.934",
+          "position": [
+            310.0,
+            228.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address:USNV Myers,FPOAA 98062",
+          "position": [
+            56.0,
+            242.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "TaxID:0994000226354",
+          "position": [
+            56.0,
+            256.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Tax ID:0105556955232(HeadOffice",
+          "position": [
+            311.0,
+            256.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Reference:Cybersecurity Enhancement Project",
+          "position": [
+            56.0,
+            278.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Quantity Unit Price Total Amount",
+          "position": [
+            359.0,
+            322.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total (in words):Fourteen Thousand,Four Hundred",
+          "position": [
+            55.0,
+            433.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total",
+          "position": [
+            403.0,
+            434.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Less Withholding Tax 3% (on service total of 13,500.00):405.00",
+          "position": [
+            56.0,
+            476.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Net Payable:14,040.00",
+          "position": [
+            56.0,
+            494.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "Purchase Order",
+          "bbox": [
+            58.0,
+            44.0,
+            224.0,
+            64.0
+          ],
+          "confidence": 0.9863144755363464,
+          "width": 166.0,
+          "height": 20.0
+        },
+        {
+          "text": "PONo.",
+          "bbox": [
+            380.0,
+            35.0,
+            426.0,
+            52.0
+          ],
+          "confidence": 0.8178558349609375,
+          "width": 46.0,
+          "height": 17.0
+        },
+        {
+          "text": "PO-2025-0010",
+          "bbox": [
+            452.0,
+            36.0,
+            530.0,
+            51.0
+          ],
+          "confidence": 0.9808371067047119,
+          "width": 78.0,
+          "height": 15.0
+        },
+        {
+          "text": "Date:",
+          "bbox": [
+            381.0,
+            57.0,
+            415.0,
+            72.0
+          ],
+          "confidence": 0.9881089925765991,
+          "width": 34.0,
+          "height": 15.0
+        },
+        {
+          "text": "October 28,2025",
+          "bbox": [
+            453.0,
+            57.0,
+            544.0,
+            71.0
+          ],
+          "confidence": 0.9466111063957214,
+          "width": 91.0,
+          "height": 14.0
+        },
+        {
+          "text": "ProjectNo.:PROJ-2025-78481",
+          "bbox": [
+            382.0,
+            77.0,
+            547.0,
+            91.0
+          ],
+          "confidence": 0.9429451823234558,
+          "width": 165.0,
+          "height": 14.0
+        },
+        {
+          "text": "Buyer:",
+          "bbox": [
+            56.0,
+            192.0,
+            99.0,
+            207.0
+          ],
+          "confidence": 0.9900125861167908,
+          "width": 43.0,
+          "height": 15.0
+        },
+        {
+          "text": "Vendor:",
+          "bbox": [
+            310.0,
+            193.0,
+            354.0,
+            207.0
+          ],
+          "confidence": 0.9934055209159851,
+          "width": 44.0,
+          "height": 14.0
+        },
+        {
+          "text": "Department of International Trade",
+          "bbox": [
+            57.0,
+            214.0,
+            237.0,
+            227.0
+          ],
+          "confidence": 0.9722312092781067,
+          "width": 180.0,
+          "height": 13.0
+        },
+        {
+          "text": "Professional Network Engineering Ltd",
+          "bbox": [
+            311.0,
+            214.0,
+            510.0,
+            227.0
+          ],
+          "confidence": 0.9585196375846863,
+          "width": 199.0,
+          "height": 13.0
+        },
+        {
+          "text": "Promotion",
+          "bbox": [
+            57.0,
+            229.0,
+            113.0,
+            240.0
+          ],
+          "confidence": 0.9987948536872864,
+          "width": 56.0,
+          "height": 11.0
+        },
+        {
+          "text": "Address:76224 Williams WellsApt.934",
+          "bbox": [
+            310.0,
+            228.0,
+            518.0,
+            241.0
+          ],
+          "confidence": 0.9479922652244568,
+          "width": 208.0,
+          "height": 13.0
+        },
+        {
+          "text": "Address:USNV Myers,FPOAA 98062",
+          "bbox": [
+            56.0,
+            242.0,
+            248.0,
+            255.0
+          ],
+          "confidence": 0.9325045347213745,
+          "width": 192.0,
+          "height": 13.0
+        },
+        {
+          "text": "Victorton,OH65760",
+          "bbox": [
+            310.0,
+            242.0,
+            421.0,
+            255.0
+          ],
+          "confidence": 0.9497361183166504,
+          "width": 111.0,
+          "height": 13.0
+        },
+        {
+          "text": "TaxID:0994000226354",
+          "bbox": [
+            56.0,
+            256.0,
+            182.0,
+            269.0
+          ],
+          "confidence": 0.9536170959472656,
+          "width": 126.0,
+          "height": 13.0
+        },
+        {
+          "text": "Tax ID:0105556955232(HeadOffice",
+          "bbox": [
+            311.0,
+            256.0,
+            508.0,
+            269.0
+          ],
+          "confidence": 0.9005414843559265,
+          "width": 197.0,
+          "height": 13.0
+        },
+        {
+          "text": "Reference:Cybersecurity Enhancement Project",
+          "bbox": [
+            56.0,
+            278.0,
+            314.0,
+            292.0
+          ],
+          "confidence": 0.9882559776306152,
+          "width": 258.0,
+          "height": 14.0
+        },
+        {
+          "text": "'ON",
+          "bbox": [
+            59.0,
+            320.0,
+            82.0,
+            336.0
+          ],
+          "confidence": 0.8178787231445312,
+          "width": 23.0,
+          "height": 16.0
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            193.0,
+            320.0,
+            259.0,
+            337.0
+          ],
+          "confidence": 0.9880829453468323,
+          "width": 66.0,
+          "height": 17.0
+        },
+        {
+          "text": "Quantity Unit Price Total Amount",
+          "bbox": [
+            359.0,
+            322.0,
+            550.0,
+            335.0
+          ],
+          "confidence": 0.9344117641448975,
+          "width": 191.0,
+          "height": 13.0
+        },
+        {
+          "text": "1",
+          "bbox": [
+            65.0,
+            349.0,
+            76.0,
+            364.0
+          ],
+          "confidence": 0.9941679239273071,
+          "width": 11.0,
+          "height": 15.0
+        },
+        {
+          "text": "1-Year Maintenance Service",
+          "bbox": [
+            113.0,
+            349.0,
+            260.0,
+            363.0
+          ],
+          "confidence": 0.9771687984466553,
+          "width": 147.0,
+          "height": 14.0
+        },
+        {
+          "text": "1Service",
+          "bbox": [
+            357.0,
+            347.0,
+            409.0,
+            364.0
+          ],
+          "confidence": 0.9907960891723633,
+          "width": 52.0,
+          "height": 17.0
+        },
+        {
+          "text": "5,500.00",
+          "bbox": [
+            421.0,
+            348.0,
+            469.0,
+            362.0
+          ],
+          "confidence": 0.9825032949447632,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "5,500.00",
+          "bbox": [
+            492.0,
+            346.0,
+            540.0,
+            364.0
+          ],
+          "confidence": 0.9740602970123291,
+          "width": 48.0,
+          "height": 18.0
+        },
+        {
+          "text": "2",
+          "bbox": [
+            65.0,
+            370.0,
+            76.0,
+            387.0
+          ],
+          "confidence": 0.9713414907455444,
+          "width": 11.0,
+          "height": 17.0
+        },
+        {
+          "text": "System Installation & Configuration Service",
+          "bbox": [
+            113.0,
+            372.0,
+            340.0,
+            387.0
+          ],
+          "confidence": 0.9710595011711121,
+          "width": 227.0,
+          "height": 15.0
+        },
+        {
+          "text": "1 Service",
+          "bbox": [
+            357.0,
+            370.0,
+            410.0,
+            388.0
+          ],
+          "confidence": 0.9434074759483337,
+          "width": 53.0,
+          "height": 18.0
+        },
+        {
+          "text": "8,000.00",
+          "bbox": [
+            421.0,
+            371.0,
+            469.0,
+            387.0
+          ],
+          "confidence": 0.9898035526275635,
+          "width": 48.0,
+          "height": 16.0
+        },
+        {
+          "text": "8,000.00",
+          "bbox": [
+            491.0,
+            371.0,
+            541.0,
+            388.0
+          ],
+          "confidence": 0.9926728010177612,
+          "width": 50.0,
+          "height": 17.0
+        },
+        {
+          "text": "Subtotal",
+          "bbox": [
+            422.0,
+            394.0,
+            470.0,
+            408.0
+          ],
+          "confidence": 0.9964433908462524,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "13,500.00",
+          "bbox": [
+            485.0,
+            394.0,
+            540.0,
+            408.0
+          ],
+          "confidence": 0.9928029179573059,
+          "width": 55.0,
+          "height": 14.0
+        },
+        {
+          "text": "VAT7%",
+          "bbox": [
+            424.0,
+            413.0,
+            470.0,
+            428.0
+          ],
+          "confidence": 0.9790644645690918,
+          "width": 46.0,
+          "height": 15.0
+        },
+        {
+          "text": "945.00",
+          "bbox": [
+            501.0,
+            413.0,
+            540.0,
+            428.0
+          ],
+          "confidence": 0.9985789656639099,
+          "width": 39.0,
+          "height": 15.0
+        },
+        {
+          "text": "Grand Total (in words):Fourteen Thousand,Four Hundred",
+          "bbox": [
+            55.0,
+            433.0,
+            333.0,
+            448.0
+          ],
+          "confidence": 0.9242887496948242,
+          "width": 278.0,
+          "height": 15.0
+        },
+        {
+          "text": "Grand Total",
+          "bbox": [
+            403.0,
+            434.0,
+            471.0,
+            448.0
+          ],
+          "confidence": 0.9732512831687927,
+          "width": 68.0,
+          "height": 14.0
+        },
+        {
+          "text": "14,445.00",
+          "bbox": [
+            482.0,
+            434.0,
+            539.0,
+            448.0
+          ],
+          "confidence": 0.9839461445808411,
+          "width": 57.0,
+          "height": 14.0
+        },
+        {
+          "text": "And Forty-Five Euro,Zero Cents",
+          "bbox": [
+            56.0,
+            448.0,
+            209.0,
+            461.0
+          ],
+          "confidence": 0.9361549615859985,
+          "width": 153.0,
+          "height": 13.0
+        },
+        {
+          "text": "Less Withholding Tax 3% (on service total of 13,500.00):405.00",
+          "bbox": [
+            56.0,
+            476.0,
+            390.0,
+            489.0
+          ],
+          "confidence": 0.9331899881362915,
+          "width": 334.0,
+          "height": 13.0
+        },
+        {
+          "text": "Net Payable:14,040.00",
+          "bbox": [
+            56.0,
+            494.0,
+            184.0,
+            508.0
+          ],
+          "confidence": 0.9584726691246033,
+          "width": 128.0,
+          "height": 14.0
+        },
+        {
+          "text": "Signature.",
+          "bbox": [
+            316.0,
+            588.0,
+            372.0,
+            602.0
+          ],
+          "confidence": 0.9932743310928345,
+          "width": 56.0,
+          "height": 14.0
+        },
+        {
+          "text": "Joshua Yang)",
+          "bbox": [
+            401.0,
+            611.0,
+            477.0,
+            625.0
+          ],
+          "confidence": 0.9204187393188477,
+          "width": 76.0,
+          "height": 14.0
+        },
+        {
+          "text": "Chief Financial Officer",
+          "bbox": [
+            381.0,
+            626.0,
+            497.0,
+            643.0
+          ],
+          "confidence": 0.9615452885627747,
+          "width": 116.0,
+          "height": 17.0
+        },
+        {
+          "text": "Authorized Signatory",
+          "bbox": [
+            384.0,
+            646.0,
+            494.0,
+            660.0
+          ],
+          "confidence": 0.9778583645820618,
+          "width": 110.0,
+          "height": 14.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 11,
+        "text_density": 0.44,
+        "total_lines": 44
+      }
+    },
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.95
+    },
+    "detected_language": "en",
+    "processing_time": 4.035326957702637,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "PO_PO-2025-0005.pdf",
+    "full_text_ocr": "[Page 1]\nPurchase Order\nPONo.\nPO-2025-0005\nDate:\nNovember 09,2025\nProject No.:PROJ-2025-85682\nBuyer:\nVendor:\nDigital Government Development Agency\nAdvance Business Integration Ltd\nAddress:61133Heather Mills,Harrismouth\nAddress:7268 Walker Oval,Susanside,FL\nAK71751\n53479\nTax ID:0994000155261\nTaxID:0105584624164 HeadOffice\nReference:Government Cloud Development Project\n'ON\nDescriptiond\nQuantity Unit Price Total Amount\n1\nCore Switch Cisco C9500\n2Unit(s)\n9,500.00\n19,000.00\n2\nDatabase Server License\n1 Set\n6,000.00\n6,000.00\n3\nEnterprise Server Dell R760\n4 Unit(s)\n15,000.00\n60,000.00\n4\nNetwork Management Software License (3-Year) 1 Set\n4,200.00\n4,200.00\n5\nAdministrator Training Service\n1 Service\n1,500.00\n1,500.00\nSubtotal\n90,700.00\nVAT7%\n6,349.00\nGrand Total (in words):Ninety-Seven Thousand And\nGrand Total\n97,049.00\nForty-Nine Euro,Zero Cents\nLess Withholding Tax 3% (on service total of 1,500.00)45.00\nNet Payable:97,004.00\nSignature\n(Casey Fitzgerald)\nChief Financial Officer\nAuthorized Signatory",
+    "ocr_confidence": 0.9606255251785805,
+    "layout": {
+      "title": "Purchase Order",
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "November 09,2025",
+          "position": [
+            452.0,
+            57.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Project No.:PROJ-2025-85682",
+          "position": [
+            382.0,
+            77.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address:61133Heather Mills,Harrismouth",
+          "position": [
+            56.0,
+            228.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address:7268 Walker Oval,Susanside,FL",
+          "position": [
+            311.0,
+            228.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Tax ID:0994000155261",
+          "position": [
+            56.0,
+            256.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "TaxID:0105584624164 HeadOffice",
+          "position": [
+            311.0,
+            256.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Reference:Government Cloud Development Project",
+          "position": [
+            55.0,
+            277.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Quantity Unit Price Total Amount",
+          "position": [
+            358.0,
+            321.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total (in words):Ninety-Seven Thousand And",
+          "position": [
+            56.0,
+            503.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total",
+          "position": [
+            403.0,
+            502.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Less Withholding Tax 3% (on service total of 1,500.00)45.00",
+          "position": [
+            56.0,
+            543.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Net Payable:97,004.00",
+          "position": [
+            56.0,
+            563.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "Purchase Order",
+          "bbox": [
+            58.0,
+            44.0,
+            224.0,
+            64.0
+          ],
+          "confidence": 0.9853582382202148,
+          "width": 166.0,
+          "height": 20.0
+        },
+        {
+          "text": "PONo.",
+          "bbox": [
+            380.0,
+            35.0,
+            426.0,
+            52.0
+          ],
+          "confidence": 0.8175129890441895,
+          "width": 46.0,
+          "height": 17.0
+        },
+        {
+          "text": "PO-2025-0005",
+          "bbox": [
+            452.0,
+            36.0,
+            530.0,
+            51.0
+          ],
+          "confidence": 0.9786385893821716,
+          "width": 78.0,
+          "height": 15.0
+        },
+        {
+          "text": "Date:",
+          "bbox": [
+            381.0,
+            57.0,
+            415.0,
+            72.0
+          ],
+          "confidence": 0.9881089925765991,
+          "width": 34.0,
+          "height": 15.0
+        },
+        {
+          "text": "November 09,2025",
+          "bbox": [
+            452.0,
+            57.0,
+            556.0,
+            71.0
+          ],
+          "confidence": 0.9455292224884033,
+          "width": 104.0,
+          "height": 14.0
+        },
+        {
+          "text": "Project No.:PROJ-2025-85682",
+          "bbox": [
+            382.0,
+            77.0,
+            549.0,
+            91.0
+          ],
+          "confidence": 0.9295594096183777,
+          "width": 167.0,
+          "height": 14.0
+        },
+        {
+          "text": "Buyer:",
+          "bbox": [
+            56.0,
+            192.0,
+            99.0,
+            207.0
+          ],
+          "confidence": 0.9898388981819153,
+          "width": 43.0,
+          "height": 15.0
+        },
+        {
+          "text": "Vendor:",
+          "bbox": [
+            310.0,
+            193.0,
+            354.0,
+            207.0
+          ],
+          "confidence": 0.9935630559921265,
+          "width": 44.0,
+          "height": 14.0
+        },
+        {
+          "text": "Digital Government Development Agency",
+          "bbox": [
+            56.0,
+            213.0,
+            271.0,
+            228.0
+          ],
+          "confidence": 0.9735742807388306,
+          "width": 215.0,
+          "height": 15.0
+        },
+        {
+          "text": "Advance Business Integration Ltd",
+          "bbox": [
+            312.0,
+            214.0,
+            487.0,
+            227.0
+          ],
+          "confidence": 0.9484447836875916,
+          "width": 175.0,
+          "height": 13.0
+        },
+        {
+          "text": "Address:61133Heather Mills,Harrismouth",
+          "bbox": [
+            56.0,
+            228.0,
+            282.0,
+            241.0
+          ],
+          "confidence": 0.9609564542770386,
+          "width": 226.0,
+          "height": 13.0
+        },
+        {
+          "text": "Address:7268 Walker Oval,Susanside,FL",
+          "bbox": [
+            311.0,
+            228.0,
+            526.0,
+            241.0
+          ],
+          "confidence": 0.9327391386032104,
+          "width": 215.0,
+          "height": 13.0
+        },
+        {
+          "text": "AK71751",
+          "bbox": [
+            56.0,
+            242.0,
+            109.0,
+            256.0
+          ],
+          "confidence": 0.9971388578414917,
+          "width": 53.0,
+          "height": 14.0
+        },
+        {
+          "text": "53479",
+          "bbox": [
+            311.0,
+            242.0,
+            347.0,
+            256.0
+          ],
+          "confidence": 0.9993896484375,
+          "width": 36.0,
+          "height": 14.0
+        },
+        {
+          "text": "Tax ID:0994000155261",
+          "bbox": [
+            56.0,
+            256.0,
+            180.0,
+            269.0
+          ],
+          "confidence": 0.943874716758728,
+          "width": 124.0,
+          "height": 13.0
+        },
+        {
+          "text": "TaxID:0105584624164 HeadOffice",
+          "bbox": [
+            311.0,
+            256.0,
+            508.0,
+            269.0
+          ],
+          "confidence": 0.903921365737915,
+          "width": 197.0,
+          "height": 13.0
+        },
+        {
+          "text": "Reference:Government Cloud Development Project",
+          "bbox": [
+            55.0,
+            277.0,
+            339.0,
+            292.0
+          ],
+          "confidence": 0.966802179813385,
+          "width": 284.0,
+          "height": 15.0
+        },
+        {
+          "text": "'ON",
+          "bbox": [
+            59.0,
+            320.0,
+            82.0,
+            336.0
+          ],
+          "confidence": 0.8121121525764465,
+          "width": 23.0,
+          "height": 16.0
+        },
+        {
+          "text": "Descriptiond",
+          "bbox": [
+            194.0,
+            321.0,
+            260.0,
+            335.0
+          ],
+          "confidence": 0.926787793636322,
+          "width": 66.0,
+          "height": 14.0
+        },
+        {
+          "text": "Quantity Unit Price Total Amount",
+          "bbox": [
+            358.0,
+            321.0,
+            550.0,
+            335.0
+          ],
+          "confidence": 0.9515156745910645,
+          "width": 192.0,
+          "height": 14.0
+        },
+        {
+          "text": "1",
+          "bbox": [
+            65.0,
+            349.0,
+            76.0,
+            364.0
+          ],
+          "confidence": 0.9933562278747559,
+          "width": 11.0,
+          "height": 15.0
+        },
+        {
+          "text": "Core Switch Cisco C9500",
+          "bbox": [
+            113.0,
+            349.0,
+            242.0,
+            362.0
+          ],
+          "confidence": 0.9369668364524841,
+          "width": 129.0,
+          "height": 13.0
+        },
+        {
+          "text": "2Unit(s)",
+          "bbox": [
+            359.0,
+            348.0,
+            406.0,
+            362.0
+          ],
+          "confidence": 0.9414862394332886,
+          "width": 47.0,
+          "height": 14.0
+        },
+        {
+          "text": "9,500.00",
+          "bbox": [
+            421.0,
+            348.0,
+            470.0,
+            362.0
+          ],
+          "confidence": 0.9855808019638062,
+          "width": 49.0,
+          "height": 14.0
+        },
+        {
+          "text": "19,000.00",
+          "bbox": [
+            484.0,
+            346.0,
+            540.0,
+            364.0
+          ],
+          "confidence": 0.9408412575721741,
+          "width": 56.0,
+          "height": 18.0
+        },
+        {
+          "text": "2",
+          "bbox": [
+            65.0,
+            370.0,
+            77.0,
+            387.0
+          ],
+          "confidence": 0.9986556768417358,
+          "width": 12.0,
+          "height": 17.0
+        },
+        {
+          "text": "Database Server License",
+          "bbox": [
+            113.0,
+            372.0,
+            240.0,
+            386.0
+          ],
+          "confidence": 0.9716423749923706,
+          "width": 127.0,
+          "height": 14.0
+        },
+        {
+          "text": "1 Set",
+          "bbox": [
+            368.0,
+            370.0,
+            400.0,
+            388.0
+          ],
+          "confidence": 0.912234902381897,
+          "width": 32.0,
+          "height": 18.0
+        },
+        {
+          "text": "6,000.00",
+          "bbox": [
+            421.0,
+            371.0,
+            470.0,
+            386.0
+          ],
+          "confidence": 0.9827765226364136,
+          "width": 49.0,
+          "height": 15.0
+        },
+        {
+          "text": "6,000.00",
+          "bbox": [
+            491.0,
+            371.0,
+            541.0,
+            388.0
+          ],
+          "confidence": 0.989357054233551,
+          "width": 50.0,
+          "height": 17.0
+        },
+        {
+          "text": "3",
+          "bbox": [
+            65.0,
+            394.0,
+            76.0,
+            409.0
+          ],
+          "confidence": 0.9989479184150696,
+          "width": 11.0,
+          "height": 15.0
+        },
+        {
+          "text": "Enterprise Server Dell R760",
+          "bbox": [
+            113.0,
+            394.0,
+            257.0,
+            408.0
+          ],
+          "confidence": 0.9478645324707031,
+          "width": 144.0,
+          "height": 14.0
+        },
+        {
+          "text": "4 Unit(s)",
+          "bbox": [
+            360.0,
+            394.0,
+            408.0,
+            408.0
+          ],
+          "confidence": 0.9271292090415955,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "15,000.00",
+          "bbox": [
+            414.0,
+            394.0,
+            470.0,
+            408.0
+          ],
+          "confidence": 0.9871571660041809,
+          "width": 56.0,
+          "height": 14.0
+        },
+        {
+          "text": "60,000.00",
+          "bbox": [
+            485.0,
+            394.0,
+            540.0,
+            408.0
+          ],
+          "confidence": 0.9585018157958984,
+          "width": 55.0,
+          "height": 14.0
+        },
+        {
+          "text": "4",
+          "bbox": [
+            65.0,
+            416.0,
+            76.0,
+            431.0
+          ],
+          "confidence": 0.9985678195953369,
+          "width": 11.0,
+          "height": 15.0
+        },
+        {
+          "text": "Network Management Software License (3-Year) 1 Set",
+          "bbox": [
+            112.0,
+            417.0,
+            398.0,
+            431.0
+          ],
+          "confidence": 0.9302831888198853,
+          "width": 286.0,
+          "height": 14.0
+        },
+        {
+          "text": "4,200.00",
+          "bbox": [
+            421.0,
+            416.0,
+            471.0,
+            432.0
+          ],
+          "confidence": 0.9867660999298096,
+          "width": 50.0,
+          "height": 16.0
+        },
+        {
+          "text": "4,200.00",
+          "bbox": [
+            491.0,
+            417.0,
+            540.0,
+            431.0
+          ],
+          "confidence": 0.981024980545044,
+          "width": 49.0,
+          "height": 14.0
+        },
+        {
+          "text": "5",
+          "bbox": [
+            65.0,
+            439.0,
+            76.0,
+            454.0
+          ],
+          "confidence": 0.9989874958992004,
+          "width": 11.0,
+          "height": 15.0
+        },
+        {
+          "text": "Administrator Training Service",
+          "bbox": [
+            112.0,
+            439.0,
+            271.0,
+            454.0
+          ],
+          "confidence": 0.9818744659423828,
+          "width": 159.0,
+          "height": 15.0
+        },
+        {
+          "text": "1 Service",
+          "bbox": [
+            357.0,
+            438.0,
+            409.0,
+            455.0
+          ],
+          "confidence": 0.9426053166389465,
+          "width": 52.0,
+          "height": 17.0
+        },
+        {
+          "text": "1,500.00",
+          "bbox": [
+            421.0,
+            440.0,
+            470.0,
+            454.0
+          ],
+          "confidence": 0.9902506470680237,
+          "width": 49.0,
+          "height": 14.0
+        },
+        {
+          "text": "1,500.00",
+          "bbox": [
+            491.0,
+            440.0,
+            540.0,
+            454.0
+          ],
+          "confidence": 0.9898425340652466,
+          "width": 49.0,
+          "height": 14.0
+        },
+        {
+          "text": "Subtotal",
+          "bbox": [
+            421.0,
+            460.0,
+            469.0,
+            478.0
+          ],
+          "confidence": 0.9968447685241699,
+          "width": 48.0,
+          "height": 18.0
+        },
+        {
+          "text": "90,700.00",
+          "bbox": [
+            485.0,
+            462.0,
+            540.0,
+            477.0
+          ],
+          "confidence": 0.9910635352134705,
+          "width": 55.0,
+          "height": 15.0
+        },
+        {
+          "text": "VAT7%",
+          "bbox": [
+            424.0,
+            482.0,
+            470.0,
+            496.0
+          ],
+          "confidence": 0.9845002889633179,
+          "width": 46.0,
+          "height": 14.0
+        },
+        {
+          "text": "6,349.00",
+          "bbox": [
+            491.0,
+            482.0,
+            540.0,
+            496.0
+          ],
+          "confidence": 0.9832878112792969,
+          "width": 49.0,
+          "height": 14.0
+        },
+        {
+          "text": "Grand Total (in words):Ninety-Seven Thousand And",
+          "bbox": [
+            56.0,
+            503.0,
+            303.0,
+            516.0
+          ],
+          "confidence": 0.9502145648002625,
+          "width": 247.0,
+          "height": 13.0
+        },
+        {
+          "text": "Grand Total",
+          "bbox": [
+            403.0,
+            502.0,
+            470.0,
+            516.0
+          ],
+          "confidence": 0.9629963040351868,
+          "width": 67.0,
+          "height": 14.0
+        },
+        {
+          "text": "97,049.00",
+          "bbox": [
+            482.0,
+            502.0,
+            540.0,
+            516.0
+          ],
+          "confidence": 0.9700897932052612,
+          "width": 58.0,
+          "height": 14.0
+        },
+        {
+          "text": "Forty-Nine Euro,Zero Cents",
+          "bbox": [
+            55.0,
+            516.0,
+            191.0,
+            529.0
+          ],
+          "confidence": 0.930090606212616,
+          "width": 136.0,
+          "height": 13.0
+        },
+        {
+          "text": "Less Withholding Tax 3% (on service total of 1,500.00)45.00",
+          "bbox": [
+            56.0,
+            543.0,
+            376.0,
+            557.0
+          ],
+          "confidence": 0.9374266862869263,
+          "width": 320.0,
+          "height": 14.0
+        },
+        {
+          "text": "Net Payable:97,004.00",
+          "bbox": [
+            56.0,
+            563.0,
+            183.0,
+            576.0
+          ],
+          "confidence": 0.9346039295196533,
+          "width": 127.0,
+          "height": 13.0
+        },
+        {
+          "text": "Signature",
+          "bbox": [
+            316.0,
+            658.0,
+            367.0,
+            669.0
+          ],
+          "confidence": 0.9955222010612488,
+          "width": 51.0,
+          "height": 11.0
+        },
+        {
+          "text": "(Casey Fitzgerald)",
+          "bbox": [
+            392.0,
+            679.0,
+            487.0,
+            693.0
+          ],
+          "confidence": 0.9343094229698181,
+          "width": 95.0,
+          "height": 14.0
+        },
+        {
+          "text": "Chief Financial Officer",
+          "bbox": [
+            381.0,
+            694.0,
+            498.0,
+            711.0
+          ],
+          "confidence": 0.9558128714561462,
+          "width": 117.0,
+          "height": 17.0
+        },
+        {
+          "text": "Authorized Signatory",
+          "bbox": [
+            384.0,
+            713.0,
+            495.0,
+            728.0
+          ],
+          "confidence": 0.97145015001297,
+          "width": 111.0,
+          "height": 15.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 12,
+        "text_density": 0.58,
+        "total_lines": 58
+      }
+    },
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.95
+    },
+    "detected_language": "en",
+    "processing_time": 4.897655963897705,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "PO_PO-2025-0003.pdf",
+    "full_text_ocr": "[Page 1]\nPurchase Order\nProject No.:PROJ-2025-94488\nPONoPO-2025-0003\nDate:October 26,2025\nBuyer:\nVendor:\nDigital Government Development Agency\nSiam Integration Tech Co., Ltd\nAddress:61133Heather Mills,Harrismouth\nAddress:37964 Miller Drives,East Austin,\nAK71751\nVA20066\nTax ID:0994000155261\nTax ID:0105506022643(Head Office)\nReference:Government Cloud Development Project\nNo.\nDescription\nQuantity Unit Price Total Amount\n1\nNetwork Management Software License (3-Year) 1 Set\n4,200.00\n4,200.00\n2\nFirewall FortiGate 200F\n2 Unit(s)\n6,800.00\n13,600.00\nSubtotal\n17,800.00\nVAT7%\n1,246.00\nGrand Total (in words): Nineteen Thousand And Forty-Six\nGrand Total\n19,046.00\nEuroZero Cents\nLess Withholding Tax 3% (on service total of 0.00):0.00\nNet Payable:19,046.00\nSignature.\n(Brenda Aguilar)\nChief Financial Officer\nAuthorized Signatory",
+    "ocr_confidence": 0.9606987674061845,
+    "layout": {
+      "title": null,
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "Project No.:PROJ-2025-94488",
+          "position": [
+            56.0,
+            151.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "PONoPO-2025-0003",
+          "position": [
+            424.0,
+            150.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Date:October 26,2025",
+          "position": [
+            424.0,
+            166.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address:61133Heather Mills,Harrismouth",
+          "position": [
+            56.0,
+            228.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address:37964 Miller Drives,East Austin,",
+          "position": [
+            311.0,
+            228.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Tax ID:0994000155261",
+          "position": [
+            56.0,
+            256.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Tax ID:0105506022643(Head Office)",
+          "position": [
+            311.0,
+            256.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Reference:Government Cloud Development Project",
+          "position": [
+            55.0,
+            277.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Quantity Unit Price Total Amount",
+          "position": [
+            357.0,
+            320.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total (in words): Nineteen Thousand And Forty-Six",
+          "position": [
+            56.0,
+            433.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total",
+          "position": [
+            403.0,
+            434.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Less Withholding Tax 3% (on service total of 0.00):0.00",
+          "position": [
+            56.0,
+            476.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Net Payable:19,046.00",
+          "position": [
+            55.0,
+            493.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "Purchase Order",
+          "bbox": [
+            216.0,
+            114.0,
+            381.0,
+            135.0
+          ],
+          "confidence": 0.9839739799499512,
+          "width": 165.0,
+          "height": 21.0
+        },
+        {
+          "text": "Project No.:PROJ-2025-94488",
+          "bbox": [
+            56.0,
+            151.0,
+            216.0,
+            164.0
+          ],
+          "confidence": 0.9213342070579529,
+          "width": 160.0,
+          "height": 13.0
+        },
+        {
+          "text": "PONoPO-2025-0003",
+          "bbox": [
+            424.0,
+            150.0,
+            543.0,
+            165.0
+          ],
+          "confidence": 0.9581483602523804,
+          "width": 119.0,
+          "height": 15.0
+        },
+        {
+          "text": "Date:October 26,2025",
+          "bbox": [
+            424.0,
+            166.0,
+            546.0,
+            179.0
+          ],
+          "confidence": 0.9421552419662476,
+          "width": 122.0,
+          "height": 13.0
+        },
+        {
+          "text": "Buyer:",
+          "bbox": [
+            57.0,
+            192.0,
+            99.0,
+            207.0
+          ],
+          "confidence": 0.9882612824440002,
+          "width": 42.0,
+          "height": 15.0
+        },
+        {
+          "text": "Vendor:",
+          "bbox": [
+            309.0,
+            191.0,
+            353.0,
+            209.0
+          ],
+          "confidence": 0.9851511120796204,
+          "width": 44.0,
+          "height": 18.0
+        },
+        {
+          "text": "Digital Government Development Agency",
+          "bbox": [
+            56.0,
+            213.0,
+            272.0,
+            228.0
+          ],
+          "confidence": 0.9722989201545715,
+          "width": 216.0,
+          "height": 15.0
+        },
+        {
+          "text": "Siam Integration Tech Co., Ltd",
+          "bbox": [
+            312.0,
+            214.0,
+            472.0,
+            227.0
+          ],
+          "confidence": 0.9270421266555786,
+          "width": 160.0,
+          "height": 13.0
+        },
+        {
+          "text": "Address:61133Heather Mills,Harrismouth",
+          "bbox": [
+            56.0,
+            228.0,
+            282.0,
+            241.0
+          ],
+          "confidence": 0.940507709980011,
+          "width": 226.0,
+          "height": 13.0
+        },
+        {
+          "text": "Address:37964 Miller Drives,East Austin,",
+          "bbox": [
+            311.0,
+            228.0,
+            526.0,
+            241.0
+          ],
+          "confidence": 0.9322395324707031,
+          "width": 215.0,
+          "height": 13.0
+        },
+        {
+          "text": "AK71751",
+          "bbox": [
+            56.0,
+            242.0,
+            108.0,
+            256.0
+          ],
+          "confidence": 0.9974745512008667,
+          "width": 52.0,
+          "height": 14.0
+        },
+        {
+          "text": "VA20066",
+          "bbox": [
+            311.0,
+            242.0,
+            364.0,
+            256.0
+          ],
+          "confidence": 0.9956778883934021,
+          "width": 53.0,
+          "height": 14.0
+        },
+        {
+          "text": "Tax ID:0994000155261",
+          "bbox": [
+            56.0,
+            256.0,
+            180.0,
+            269.0
+          ],
+          "confidence": 0.9447813034057617,
+          "width": 124.0,
+          "height": 13.0
+        },
+        {
+          "text": "Tax ID:0105506022643(Head Office)",
+          "bbox": [
+            311.0,
+            256.0,
+            508.0,
+            269.0
+          ],
+          "confidence": 0.8799880743026733,
+          "width": 197.0,
+          "height": 13.0
+        },
+        {
+          "text": "Reference:Government Cloud Development Project",
+          "bbox": [
+            55.0,
+            277.0,
+            338.0,
+            292.0
+          ],
+          "confidence": 0.9667983055114746,
+          "width": 283.0,
+          "height": 15.0
+        },
+        {
+          "text": "No.",
+          "bbox": [
+            59.0,
+            320.0,
+            82.0,
+            336.0
+          ],
+          "confidence": 0.9978106617927551,
+          "width": 23.0,
+          "height": 16.0
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            194.0,
+            320.0,
+            259.0,
+            337.0
+          ],
+          "confidence": 0.9811775088310242,
+          "width": 65.0,
+          "height": 17.0
+        },
+        {
+          "text": "Quantity Unit Price Total Amount",
+          "bbox": [
+            357.0,
+            320.0,
+            550.0,
+            335.0
+          ],
+          "confidence": 0.945033848285675,
+          "width": 193.0,
+          "height": 15.0
+        },
+        {
+          "text": "1",
+          "bbox": [
+            65.0,
+            349.0,
+            76.0,
+            364.0
+          ],
+          "confidence": 0.9942980408668518,
+          "width": 11.0,
+          "height": 15.0
+        },
+        {
+          "text": "Network Management Software License (3-Year) 1 Set",
+          "bbox": [
+            111.0,
+            347.0,
+            398.0,
+            363.0
+          ],
+          "confidence": 0.9429849982261658,
+          "width": 287.0,
+          "height": 16.0
+        },
+        {
+          "text": "4,200.00",
+          "bbox": [
+            421.0,
+            348.0,
+            469.0,
+            362.0
+          ],
+          "confidence": 0.9625113010406494,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "4,200.00",
+          "bbox": [
+            491.0,
+            348.0,
+            541.0,
+            364.0
+          ],
+          "confidence": 0.9865573644638062,
+          "width": 50.0,
+          "height": 16.0
+        },
+        {
+          "text": "2",
+          "bbox": [
+            65.0,
+            370.0,
+            76.0,
+            387.0
+          ],
+          "confidence": 0.9764857292175293,
+          "width": 11.0,
+          "height": 17.0
+        },
+        {
+          "text": "Firewall FortiGate 200F",
+          "bbox": [
+            113.0,
+            371.0,
+            236.0,
+            386.0
+          ],
+          "confidence": 0.9587334990501404,
+          "width": 123.0,
+          "height": 15.0
+        },
+        {
+          "text": "2 Unit(s)",
+          "bbox": [
+            357.0,
+            367.0,
+            406.0,
+            388.0
+          ],
+          "confidence": 0.8666914105415344,
+          "width": 49.0,
+          "height": 21.0
+        },
+        {
+          "text": "6,800.00",
+          "bbox": [
+            421.0,
+            371.0,
+            469.0,
+            387.0
+          ],
+          "confidence": 0.9826431274414062,
+          "width": 48.0,
+          "height": 16.0
+        },
+        {
+          "text": "13,600.00",
+          "bbox": [
+            483.0,
+            370.0,
+            541.0,
+            388.0
+          ],
+          "confidence": 0.9841889142990112,
+          "width": 58.0,
+          "height": 18.0
+        },
+        {
+          "text": "Subtotal",
+          "bbox": [
+            422.0,
+            394.0,
+            471.0,
+            408.0
+          ],
+          "confidence": 0.9967368841171265,
+          "width": 49.0,
+          "height": 14.0
+        },
+        {
+          "text": "17,800.00",
+          "bbox": [
+            485.0,
+            394.0,
+            540.0,
+            408.0
+          ],
+          "confidence": 0.9867112040519714,
+          "width": 55.0,
+          "height": 14.0
+        },
+        {
+          "text": "VAT7%",
+          "bbox": [
+            424.0,
+            413.0,
+            470.0,
+            428.0
+          ],
+          "confidence": 0.9828621745109558,
+          "width": 46.0,
+          "height": 15.0
+        },
+        {
+          "text": "1,246.00",
+          "bbox": [
+            491.0,
+            414.0,
+            540.0,
+            428.0
+          ],
+          "confidence": 0.9775068163871765,
+          "width": 49.0,
+          "height": 14.0
+        },
+        {
+          "text": "Grand Total (in words): Nineteen Thousand And Forty-Six",
+          "bbox": [
+            56.0,
+            433.0,
+            327.0,
+            448.0
+          ],
+          "confidence": 0.9403678178787231,
+          "width": 271.0,
+          "height": 15.0
+        },
+        {
+          "text": "Grand Total",
+          "bbox": [
+            403.0,
+            434.0,
+            471.0,
+            448.0
+          ],
+          "confidence": 0.9680150747299194,
+          "width": 68.0,
+          "height": 14.0
+        },
+        {
+          "text": "19,046.00",
+          "bbox": [
+            482.0,
+            434.0,
+            539.0,
+            448.0
+          ],
+          "confidence": 0.9810424447059631,
+          "width": 57.0,
+          "height": 14.0
+        },
+        {
+          "text": "EuroZero Cents",
+          "bbox": [
+            56.0,
+            448.0,
+            137.0,
+            461.0
+          ],
+          "confidence": 0.9300826787948608,
+          "width": 81.0,
+          "height": 13.0
+        },
+        {
+          "text": "Less Withholding Tax 3% (on service total of 0.00):0.00",
+          "bbox": [
+            56.0,
+            476.0,
+            347.0,
+            489.0
+          ],
+          "confidence": 0.9297338128089905,
+          "width": 291.0,
+          "height": 13.0
+        },
+        {
+          "text": "Net Payable:19,046.00",
+          "bbox": [
+            55.0,
+            493.0,
+            183.0,
+            508.0
+          ],
+          "confidence": 0.9425099492073059,
+          "width": 128.0,
+          "height": 15.0
+        },
+        {
+          "text": "Signature.",
+          "bbox": [
+            315.0,
+            587.0,
+            371.0,
+            603.0
+          ],
+          "confidence": 0.9665953516960144,
+          "width": 56.0,
+          "height": 16.0
+        },
+        {
+          "text": "(Brenda Aguilar)",
+          "bbox": [
+            396.0,
+            611.0,
+            483.0,
+            625.0
+          ],
+          "confidence": 0.9160422682762146,
+          "width": 87.0,
+          "height": 14.0
+        },
+        {
+          "text": "Chief Financial Officer",
+          "bbox": [
+            381.0,
+            627.0,
+            497.0,
+            643.0
+          ],
+          "confidence": 0.9788138270378113,
+          "width": 116.0,
+          "height": 16.0
+        },
+        {
+          "text": "Authorized Signatory",
+          "bbox": [
+            384.0,
+            646.0,
+            494.0,
+            660.0
+          ],
+          "confidence": 0.9766801595687866,
+          "width": 110.0,
+          "height": 14.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 13,
+        "text_density": 0.41,
+        "total_lines": 41
+      }
+    },
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.95
+    },
+    "detected_language": "en",
+    "processing_time": 3.966383457183838,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "PO_PO-2025-0009.pdf",
+    "full_text_ocr": "[Page 1]\nPO No.: PO-2025-0009\nPurchase Order\nDate: November 06, 2025\nProject No.: PROJ-2025-78151\nBuyer:\nVendor:\nDigital Government Development Agency\nNetwork Expert Consulting Co., Ltd.\nAddress: 61133 Heather Mills, Harrismouth,\nAddress: 57565 Wood Forest Apt. 978,\nAK 71751\nNorth Brianhaven, AZ 24352\nTax ID: 0994000155261\nTax ID: 0105504961876 (Head Office)\nReference: Cybersecurity Enhancement Project\nNo.\nDescription\nQuantity Unit Price Total Amount\n1\nStorage Array 50TB\n5 Unit(s)\n20,000.00\n100,000.00\n2\nVMWare vSphere Enterprise License (16 cores)\n1 Set\n5,000.00\n5,000.00\n3\nEnterprise Server Dell R760\n1 Unit(s)\n15,000.00\n15,000.00\nSubtotal\n120,000.00\nVAT 7%\n8,400.00\nGrand Total (in words): One Hundred And Twenty-Eight\nGrand Total 128,400.00\nThousand, Four Hundred Euro, Zero Cents.\nLess Withholding Tax 3% (on service total of 0.00): 0.00\nNet Payable:128,400.00\nSignature.\n(Tammy Gonzales MD)\nChief Financial Officer\nAuthorized Signatory",
+    "ocr_confidence": 0.9879518436348956,
+    "layout": {
+      "title": "Purchase Order",
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "PO No.: PO-2025-0009",
+          "position": [
+            434.0,
+            37.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Date: November 06, 2025",
+          "position": [
+            420.0,
+            52.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Project No.: PROJ-2025-78151",
+          "position": [
+            393.0,
+            67.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address: 61133 Heather Mills, Harrismouth,",
+          "position": [
+            56.0,
+            228.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address: 57565 Wood Forest Apt. 978,",
+          "position": [
+            311.0,
+            228.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "North Brianhaven, AZ 24352",
+          "position": [
+            311.0,
+            242.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Tax ID: 0994000155261",
+          "position": [
+            56.0,
+            255.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Tax ID: 0105504961876 (Head Office)",
+          "position": [
+            313.0,
+            258.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Reference: Cybersecurity Enhancement Project",
+          "position": [
+            56.0,
+            278.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Quantity Unit Price Total Amount",
+          "position": [
+            358.0,
+            321.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total (in words): One Hundred And Twenty-Eight",
+          "position": [
+            56.0,
+            456.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total 128,400.00",
+          "position": [
+            404.0,
+            457.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Less Withholding Tax 3% (on service total of 0.00): 0.00",
+          "position": [
+            56.0,
+            498.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Net Payable:128,400.00",
+          "position": [
+            56.0,
+            517.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "PO No.: PO-2025-0009",
+          "bbox": [
+            434.0,
+            37.0,
+            554.0,
+            51.0
+          ],
+          "confidence": 0.9471608400344849,
+          "width": 120.0,
+          "height": 14.0
+        },
+        {
+          "text": "Purchase Order",
+          "bbox": [
+            57.0,
+            52.0,
+            304.0,
+            79.0
+          ],
+          "confidence": 0.9990131258964539,
+          "width": 247.0,
+          "height": 27.0
+        },
+        {
+          "text": "Date: November 06, 2025",
+          "bbox": [
+            420.0,
+            52.0,
+            554.0,
+            65.0
+          ],
+          "confidence": 0.9995195269584656,
+          "width": 134.0,
+          "height": 13.0
+        },
+        {
+          "text": "Project No.: PROJ-2025-78151",
+          "bbox": [
+            393.0,
+            67.0,
+            553.0,
+            80.0
+          ],
+          "confidence": 0.9937669634819031,
+          "width": 160.0,
+          "height": 13.0
+        },
+        {
+          "text": "Buyer:",
+          "bbox": [
+            57.0,
+            192.0,
+            99.0,
+            207.0
+          ],
+          "confidence": 0.9885547757148743,
+          "width": 42.0,
+          "height": 15.0
+        },
+        {
+          "text": "Vendor:",
+          "bbox": [
+            310.0,
+            193.0,
+            354.0,
+            207.0
+          ],
+          "confidence": 0.999355137348175,
+          "width": 44.0,
+          "height": 14.0
+        },
+        {
+          "text": "Digital Government Development Agency",
+          "bbox": [
+            56.0,
+            213.0,
+            271.0,
+            228.0
+          ],
+          "confidence": 0.997247040271759,
+          "width": 215.0,
+          "height": 15.0
+        },
+        {
+          "text": "Network Expert Consulting Co., Ltd.",
+          "bbox": [
+            311.0,
+            214.0,
+            497.0,
+            227.0
+          ],
+          "confidence": 0.9846689701080322,
+          "width": 186.0,
+          "height": 13.0
+        },
+        {
+          "text": "Address: 61133 Heather Mills, Harrismouth,",
+          "bbox": [
+            56.0,
+            228.0,
+            283.0,
+            241.0
+          ],
+          "confidence": 0.9972046613693237,
+          "width": 227.0,
+          "height": 13.0
+        },
+        {
+          "text": "Address: 57565 Wood Forest Apt. 978,",
+          "bbox": [
+            311.0,
+            228.0,
+            510.0,
+            241.0
+          ],
+          "confidence": 0.9894363880157471,
+          "width": 199.0,
+          "height": 13.0
+        },
+        {
+          "text": "AK 71751",
+          "bbox": [
+            58.0,
+            243.0,
+            108.0,
+            254.0
+          ],
+          "confidence": 0.9990516304969788,
+          "width": 50.0,
+          "height": 11.0
+        },
+        {
+          "text": "North Brianhaven, AZ 24352",
+          "bbox": [
+            311.0,
+            242.0,
+            461.0,
+            255.0
+          ],
+          "confidence": 0.9945834875106812,
+          "width": 150.0,
+          "height": 13.0
+        },
+        {
+          "text": "Tax ID: 0994000155261",
+          "bbox": [
+            56.0,
+            255.0,
+            180.0,
+            268.0
+          ],
+          "confidence": 0.9777230620384216,
+          "width": 124.0,
+          "height": 13.0
+        },
+        {
+          "text": "Tax ID: 0105504961876 (Head Office)",
+          "bbox": [
+            313.0,
+            258.0,
+            507.0,
+            268.0
+          ],
+          "confidence": 0.9845882058143616,
+          "width": 194.0,
+          "height": 10.0
+        },
+        {
+          "text": "Reference: Cybersecurity Enhancement Project",
+          "bbox": [
+            56.0,
+            278.0,
+            313.0,
+            292.0
+          ],
+          "confidence": 0.984715461730957,
+          "width": 257.0,
+          "height": 14.0
+        },
+        {
+          "text": "No.",
+          "bbox": [
+            59.0,
+            321.0,
+            82.0,
+            336.0
+          ],
+          "confidence": 0.999310314655304,
+          "width": 23.0,
+          "height": 15.0
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            193.0,
+            320.0,
+            259.0,
+            337.0
+          ],
+          "confidence": 0.9951140880584717,
+          "width": 66.0,
+          "height": 17.0
+        },
+        {
+          "text": "Quantity Unit Price Total Amount",
+          "bbox": [
+            358.0,
+            321.0,
+            550.0,
+            335.0
+          ],
+          "confidence": 0.977968692779541,
+          "width": 192.0,
+          "height": 14.0
+        },
+        {
+          "text": "1",
+          "bbox": [
+            65.0,
+            349.0,
+            76.0,
+            363.0
+          ],
+          "confidence": 0.9991519451141357,
+          "width": 11.0,
+          "height": 14.0
+        },
+        {
+          "text": "Storage Array 50TB",
+          "bbox": [
+            113.0,
+            349.0,
+            215.0,
+            363.0
+          ],
+          "confidence": 0.9936466217041016,
+          "width": 102.0,
+          "height": 14.0
+        },
+        {
+          "text": "5 Unit(s)",
+          "bbox": [
+            360.0,
+            348.0,
+            406.0,
+            362.0
+          ],
+          "confidence": 0.9521672129631042,
+          "width": 46.0,
+          "height": 14.0
+        },
+        {
+          "text": "20,000.00",
+          "bbox": [
+            414.0,
+            348.0,
+            469.0,
+            362.0
+          ],
+          "confidence": 0.9983294010162354,
+          "width": 55.0,
+          "height": 14.0
+        },
+        {
+          "text": "100,000.00",
+          "bbox": [
+            479.0,
+            348.0,
+            540.0,
+            362.0
+          ],
+          "confidence": 0.9974401593208313,
+          "width": 61.0,
+          "height": 14.0
+        },
+        {
+          "text": "2",
+          "bbox": [
+            65.0,
+            371.0,
+            76.0,
+            388.0
+          ],
+          "confidence": 0.9416756629943848,
+          "width": 11.0,
+          "height": 17.0
+        },
+        {
+          "text": "VMWare vSphere Enterprise License (16 cores)",
+          "bbox": [
+            113.0,
+            372.0,
+            354.0,
+            386.0
+          ],
+          "confidence": 0.9988893270492554,
+          "width": 241.0,
+          "height": 14.0
+        },
+        {
+          "text": "1 Set",
+          "bbox": [
+            368.0,
+            371.0,
+            399.0,
+            387.0
+          ],
+          "confidence": 0.999591052532196,
+          "width": 31.0,
+          "height": 16.0
+        },
+        {
+          "text": "5,000.00",
+          "bbox": [
+            421.0,
+            371.0,
+            470.0,
+            386.0
+          ],
+          "confidence": 0.9991822242736816,
+          "width": 49.0,
+          "height": 15.0
+        },
+        {
+          "text": "5,000.00",
+          "bbox": [
+            491.0,
+            370.0,
+            540.0,
+            385.0
+          ],
+          "confidence": 0.9974396228790283,
+          "width": 49.0,
+          "height": 15.0
+        },
+        {
+          "text": "3",
+          "bbox": [
+            65.0,
+            394.0,
+            76.0,
+            409.0
+          ],
+          "confidence": 0.9987722039222717,
+          "width": 11.0,
+          "height": 15.0
+        },
+        {
+          "text": "Enterprise Server Dell R760",
+          "bbox": [
+            112.0,
+            393.0,
+            256.0,
+            408.0
+          ],
+          "confidence": 0.9909027218818665,
+          "width": 144.0,
+          "height": 15.0
+        },
+        {
+          "text": "1 Unit(s)",
+          "bbox": [
+            359.0,
+            394.0,
+            407.0,
+            408.0
+          ],
+          "confidence": 0.9997413158416748,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "15,000.00",
+          "bbox": [
+            414.0,
+            394.0,
+            469.0,
+            408.0
+          ],
+          "confidence": 0.9998173117637634,
+          "width": 55.0,
+          "height": 14.0
+        },
+        {
+          "text": "15,000.00",
+          "bbox": [
+            485.0,
+            394.0,
+            540.0,
+            408.0
+          ],
+          "confidence": 0.9998190402984619,
+          "width": 55.0,
+          "height": 14.0
+        },
+        {
+          "text": "Subtotal",
+          "bbox": [
+            422.0,
+            419.0,
+            470.0,
+            430.0
+          ],
+          "confidence": 0.9992300271987915,
+          "width": 48.0,
+          "height": 11.0
+        },
+        {
+          "text": "120,000.00",
+          "bbox": [
+            478.0,
+            419.0,
+            539.0,
+            430.0
+          ],
+          "confidence": 0.9998561143875122,
+          "width": 61.0,
+          "height": 11.0
+        },
+        {
+          "text": "VAT 7%",
+          "bbox": [
+            424.0,
+            436.0,
+            470.0,
+            451.0
+          ],
+          "confidence": 0.9334924817085266,
+          "width": 46.0,
+          "height": 15.0
+        },
+        {
+          "text": "8,400.00",
+          "bbox": [
+            491.0,
+            437.0,
+            540.0,
+            451.0
+          ],
+          "confidence": 0.999360203742981,
+          "width": 49.0,
+          "height": 14.0
+        },
+        {
+          "text": "Grand Total (in words): One Hundred And Twenty-Eight",
+          "bbox": [
+            56.0,
+            456.0,
+            318.0,
+            472.0
+          ],
+          "confidence": 0.9909692406654358,
+          "width": 262.0,
+          "height": 16.0
+        },
+        {
+          "text": "Grand Total 128,400.00",
+          "bbox": [
+            404.0,
+            457.0,
+            539.0,
+            471.0
+          ],
+          "confidence": 0.9470151662826538,
+          "width": 135.0,
+          "height": 14.0
+        },
+        {
+          "text": "Thousand, Four Hundred Euro, Zero Cents.",
+          "bbox": [
+            55.0,
+            470.0,
+            258.0,
+            485.0
+          ],
+          "confidence": 0.9722894430160522,
+          "width": 203.0,
+          "height": 15.0
+        },
+        {
+          "text": "Less Withholding Tax 3% (on service total of 0.00): 0.00",
+          "bbox": [
+            56.0,
+            498.0,
+            346.0,
+            511.0
+          ],
+          "confidence": 0.97537761926651,
+          "width": 290.0,
+          "height": 13.0
+        },
+        {
+          "text": "Net Payable:128,400.00",
+          "bbox": [
+            56.0,
+            517.0,
+            190.0,
+            531.0
+          ],
+          "confidence": 0.9783253073692322,
+          "width": 134.0,
+          "height": 14.0
+        },
+        {
+          "text": "Signature.",
+          "bbox": [
+            315.0,
+            610.0,
+            371.0,
+            627.0
+          ],
+          "confidence": 0.9799331426620483,
+          "width": 56.0,
+          "height": 17.0
+        },
+        {
+          "text": "(Tammy Gonzales MD)",
+          "bbox": [
+            380.0,
+            634.0,
+            498.0,
+            647.0
+          ],
+          "confidence": 0.9965758323669434,
+          "width": 118.0,
+          "height": 13.0
+        },
+        {
+          "text": "Chief Financial Officer",
+          "bbox": [
+            381.0,
+            650.0,
+            497.0,
+            663.0
+          ],
+          "confidence": 0.9990825057029724,
+          "width": 116.0,
+          "height": 13.0
+        },
+        {
+          "text": "Authorized Signatory",
+          "bbox": [
+            383.0,
+            666.0,
+            495.0,
+            682.0
+          ],
+          "confidence": 0.9987295269966125,
+          "width": 112.0,
+          "height": 16.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 14,
+        "text_density": 0.46,
+        "total_lines": 46
+      }
+    },
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.95
+    },
+    "detected_language": "en",
+    "processing_time": 4.294257879257202,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "PO_PO-2025-0004.pdf",
+    "full_text_ocr": "[Page 1]\nPurchase Order\nProject No.:PROJ-2025-82631\nPONo.PO-2025-0004\nDate:October 29,2025\nBuyer:\nVendor:\nDepartment of International Trade\nCyber Security Enterprise Co.,Ltd.\nPromotion\nAddress:22277 CalhounCreek,SouthJohn\nAddress:USNV Myers,FPOAA 98062\nPA63508\nTax ID:0994000226354\nTaxID:0105524484518HeadOffice)\nReference:Government Cloud Development Project\nNo.\nDescription\nQuantity Unit Price Total Amount\n1\n1-Year Maintenance Service\n1 Service\n5,500.00\n5,500.00\n2\nAdministrator Training Service\n1 Service\n1,500.00\n1,500.00\nSubtotal\n7,000.00\nVAT7%\n490.00\nGrand Total (in words):Seven ThousandFour Hundred And\nGrand Total\n7,490.00\nNinety Euro,Zero Cents\nLess Withholding Tax 3% (on service total of 7,000.00):210.00\nNet Payable:7,280.00\nSignature.\n(Kevin Johnson)\nChief Financial Officer\nAuthorized Signatory",
+    "ocr_confidence": 0.9665893727824801,
+    "layout": {
+      "title": null,
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "Project No.:PROJ-2025-82631",
+          "position": [
+            56.0,
+            151.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "PONo.PO-2025-0004",
+          "position": [
+            424.0,
+            150.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Date:October 29,2025",
+          "position": [
+            424.0,
+            166.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address:22277 CalhounCreek,SouthJohn",
+          "position": [
+            310.0,
+            228.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address:USNV Myers,FPOAA 98062",
+          "position": [
+            56.0,
+            242.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Tax ID:0994000226354",
+          "position": [
+            56.0,
+            256.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "TaxID:0105524484518HeadOffice)",
+          "position": [
+            311.0,
+            256.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Reference:Government Cloud Development Project",
+          "position": [
+            55.0,
+            277.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Quantity Unit Price Total Amount",
+          "position": [
+            358.0,
+            321.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total (in words):Seven ThousandFour Hundred And",
+          "position": [
+            55.0,
+            433.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total",
+          "position": [
+            403.0,
+            434.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Less Withholding Tax 3% (on service total of 7,000.00):210.00",
+          "position": [
+            56.0,
+            476.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Net Payable:7,280.00",
+          "position": [
+            56.0,
+            494.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "Purchase Order",
+          "bbox": [
+            216.0,
+            114.0,
+            381.0,
+            135.0
+          ],
+          "confidence": 0.9839540719985962,
+          "width": 165.0,
+          "height": 21.0
+        },
+        {
+          "text": "Project No.:PROJ-2025-82631",
+          "bbox": [
+            56.0,
+            151.0,
+            215.0,
+            164.0
+          ],
+          "confidence": 0.931312620639801,
+          "width": 159.0,
+          "height": 13.0
+        },
+        {
+          "text": "PONo.PO-2025-0004",
+          "bbox": [
+            424.0,
+            150.0,
+            544.0,
+            165.0
+          ],
+          "confidence": 0.9363628625869751,
+          "width": 120.0,
+          "height": 15.0
+        },
+        {
+          "text": "Date:October 29,2025",
+          "bbox": [
+            424.0,
+            166.0,
+            546.0,
+            179.0
+          ],
+          "confidence": 0.9371930956840515,
+          "width": 122.0,
+          "height": 13.0
+        },
+        {
+          "text": "Buyer:",
+          "bbox": [
+            56.0,
+            192.0,
+            99.0,
+            207.0
+          ],
+          "confidence": 0.9901835322380066,
+          "width": 43.0,
+          "height": 15.0
+        },
+        {
+          "text": "Vendor:",
+          "bbox": [
+            309.0,
+            191.0,
+            353.0,
+            209.0
+          ],
+          "confidence": 0.9853513836860657,
+          "width": 44.0,
+          "height": 18.0
+        },
+        {
+          "text": "Department of International Trade",
+          "bbox": [
+            56.0,
+            214.0,
+            237.0,
+            227.0
+          ],
+          "confidence": 0.9807578325271606,
+          "width": 181.0,
+          "height": 13.0
+        },
+        {
+          "text": "Cyber Security Enterprise Co.,Ltd.",
+          "bbox": [
+            312.0,
+            214.0,
+            488.0,
+            227.0
+          ],
+          "confidence": 0.9350246787071228,
+          "width": 176.0,
+          "height": 13.0
+        },
+        {
+          "text": "Promotion",
+          "bbox": [
+            57.0,
+            229.0,
+            113.0,
+            240.0
+          ],
+          "confidence": 0.9983994960784912,
+          "width": 56.0,
+          "height": 11.0
+        },
+        {
+          "text": "Address:22277 CalhounCreek,SouthJohn",
+          "bbox": [
+            310.0,
+            228.0,
+            537.0,
+            241.0
+          ],
+          "confidence": 0.9327431917190552,
+          "width": 227.0,
+          "height": 13.0
+        },
+        {
+          "text": "Address:USNV Myers,FPOAA 98062",
+          "bbox": [
+            56.0,
+            242.0,
+            248.0,
+            255.0
+          ],
+          "confidence": 0.9293807148933411,
+          "width": 192.0,
+          "height": 13.0
+        },
+        {
+          "text": "PA63508",
+          "bbox": [
+            311.0,
+            242.0,
+            364.0,
+            256.0
+          ],
+          "confidence": 0.996856153011322,
+          "width": 53.0,
+          "height": 14.0
+        },
+        {
+          "text": "Tax ID:0994000226354",
+          "bbox": [
+            56.0,
+            256.0,
+            182.0,
+            269.0
+          ],
+          "confidence": 0.9441282153129578,
+          "width": 126.0,
+          "height": 13.0
+        },
+        {
+          "text": "TaxID:0105524484518HeadOffice)",
+          "bbox": [
+            311.0,
+            256.0,
+            508.0,
+            269.0
+          ],
+          "confidence": 0.913797914981842,
+          "width": 197.0,
+          "height": 13.0
+        },
+        {
+          "text": "Reference:Government Cloud Development Project",
+          "bbox": [
+            55.0,
+            277.0,
+            338.0,
+            292.0
+          ],
+          "confidence": 0.966830849647522,
+          "width": 283.0,
+          "height": 15.0
+        },
+        {
+          "text": "No.",
+          "bbox": [
+            59.0,
+            320.0,
+            82.0,
+            336.0
+          ],
+          "confidence": 0.9979152679443359,
+          "width": 23.0,
+          "height": 16.0
+        },
+        {
+          "text": "Description",
+          "bbox": [
+            193.0,
+            320.0,
+            259.0,
+            337.0
+          ],
+          "confidence": 0.9690689444541931,
+          "width": 66.0,
+          "height": 17.0
+        },
+        {
+          "text": "Quantity Unit Price Total Amount",
+          "bbox": [
+            358.0,
+            321.0,
+            550.0,
+            335.0
+          ],
+          "confidence": 0.9587078094482422,
+          "width": 192.0,
+          "height": 14.0
+        },
+        {
+          "text": "1",
+          "bbox": [
+            65.0,
+            349.0,
+            76.0,
+            364.0
+          ],
+          "confidence": 0.9941919445991516,
+          "width": 11.0,
+          "height": 15.0
+        },
+        {
+          "text": "1-Year Maintenance Service",
+          "bbox": [
+            113.0,
+            349.0,
+            259.0,
+            363.0
+          ],
+          "confidence": 0.9777536392211914,
+          "width": 146.0,
+          "height": 14.0
+        },
+        {
+          "text": "1 Service",
+          "bbox": [
+            356.0,
+            344.0,
+            408.0,
+            365.0
+          ],
+          "confidence": 0.9386212825775146,
+          "width": 52.0,
+          "height": 21.0
+        },
+        {
+          "text": "5,500.00",
+          "bbox": [
+            421.0,
+            348.0,
+            469.0,
+            362.0
+          ],
+          "confidence": 0.9769391417503357,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "5,500.00",
+          "bbox": [
+            491.0,
+            346.0,
+            540.0,
+            364.0
+          ],
+          "confidence": 0.9645121693611145,
+          "width": 49.0,
+          "height": 18.0
+        },
+        {
+          "text": "2",
+          "bbox": [
+            65.0,
+            371.0,
+            76.0,
+            387.0
+          ],
+          "confidence": 0.9986166954040527,
+          "width": 11.0,
+          "height": 16.0
+        },
+        {
+          "text": "Administrator Training Service",
+          "bbox": [
+            113.0,
+            372.0,
+            272.0,
+            387.0
+          ],
+          "confidence": 0.9827045202255249,
+          "width": 159.0,
+          "height": 15.0
+        },
+        {
+          "text": "1 Service",
+          "bbox": [
+            357.0,
+            370.0,
+            409.0,
+            388.0
+          ],
+          "confidence": 0.9884486794471741,
+          "width": 52.0,
+          "height": 18.0
+        },
+        {
+          "text": "1,500.00",
+          "bbox": [
+            420.0,
+            369.0,
+            470.0,
+            388.0
+          ],
+          "confidence": 0.9955856800079346,
+          "width": 50.0,
+          "height": 19.0
+        },
+        {
+          "text": "1,500.00",
+          "bbox": [
+            492.0,
+            371.0,
+            540.0,
+            387.0
+          ],
+          "confidence": 0.993141770362854,
+          "width": 48.0,
+          "height": 16.0
+        },
+        {
+          "text": "Subtotal",
+          "bbox": [
+            422.0,
+            394.0,
+            470.0,
+            408.0
+          ],
+          "confidence": 0.9970457553863525,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "7,000.00",
+          "bbox": [
+            492.0,
+            394.0,
+            540.0,
+            408.0
+          ],
+          "confidence": 0.975387692451477,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "VAT7%",
+          "bbox": [
+            424.0,
+            413.0,
+            470.0,
+            428.0
+          ],
+          "confidence": 0.9825770258903503,
+          "width": 46.0,
+          "height": 15.0
+        },
+        {
+          "text": "490.00",
+          "bbox": [
+            501.0,
+            413.0,
+            540.0,
+            428.0
+          ],
+          "confidence": 0.998138964176178,
+          "width": 39.0,
+          "height": 15.0
+        },
+        {
+          "text": "Grand Total (in words):Seven ThousandFour Hundred And",
+          "bbox": [
+            55.0,
+            433.0,
+            338.0,
+            448.0
+          ],
+          "confidence": 0.9412081837654114,
+          "width": 283.0,
+          "height": 15.0
+        },
+        {
+          "text": "Grand Total",
+          "bbox": [
+            403.0,
+            434.0,
+            470.0,
+            448.0
+          ],
+          "confidence": 0.9656000137329102,
+          "width": 67.0,
+          "height": 14.0
+        },
+        {
+          "text": "7,490.00",
+          "bbox": [
+            488.0,
+            432.0,
+            541.0,
+            449.0
+          ],
+          "confidence": 0.9719902873039246,
+          "width": 53.0,
+          "height": 17.0
+        },
+        {
+          "text": "Ninety Euro,Zero Cents",
+          "bbox": [
+            55.0,
+            448.0,
+            171.0,
+            461.0
+          ],
+          "confidence": 0.9368072748184204,
+          "width": 116.0,
+          "height": 13.0
+        },
+        {
+          "text": "Less Withholding Tax 3% (on service total of 7,000.00):210.00",
+          "bbox": [
+            56.0,
+            476.0,
+            383.0,
+            489.0
+          ],
+          "confidence": 0.9398182034492493,
+          "width": 327.0,
+          "height": 13.0
+        },
+        {
+          "text": "Net Payable:7,280.00",
+          "bbox": [
+            56.0,
+            494.0,
+            177.0,
+            508.0
+          ],
+          "confidence": 0.9476351737976074,
+          "width": 121.0,
+          "height": 14.0
+        },
+        {
+          "text": "Signature.",
+          "bbox": [
+            315.0,
+            587.0,
+            372.0,
+            603.0
+          ],
+          "confidence": 0.9939945340156555,
+          "width": 57.0,
+          "height": 16.0
+        },
+        {
+          "text": "(Kevin Johnson)",
+          "bbox": [
+            397.0,
+            611.0,
+            482.0,
+            624.0
+          ],
+          "confidence": 0.9128132462501526,
+          "width": 85.0,
+          "height": 13.0
+        },
+        {
+          "text": "Chief Financial Officer",
+          "bbox": [
+            380.0,
+            627.0,
+            498.0,
+            643.0
+          ],
+          "confidence": 0.9531561136245728,
+          "width": 118.0,
+          "height": 16.0
+        },
+        {
+          "text": "Authorized Signatory",
+          "bbox": [
+            384.0,
+            646.0,
+            494.0,
+            660.0
+          ],
+          "confidence": 0.9820970296859741,
+          "width": 110.0,
+          "height": 14.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 13,
+        "text_density": 0.42,
+        "total_lines": 42
+      }
+    },
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.95
+    },
+    "detected_language": "en",
+    "processing_time": 3.9405934810638428,
+    "total_pages": 1,
+    "processed_pages": 1
+  },
+  {
+    "filename": "PO_PO-2025-0007.pdf",
+    "full_text_ocr": "[Page 1]\nPO No.: PO-2025-0007\nPurchase Order\nDate: November 08, 2025\nProject No.: PROJ-2025-56781\nBuyer:\nVendor:\nMinistry of Finance\nKingdom IT Solutions PCL\nAddress: 313 Sanders Rest, Normaview, SD\nAddress: 67595 Anderson Plaza Apt. 865\n42029\nMarkside, GA 12558\nTax ID: 0994000021239\nTax ID: 0105510563900 (Head Office)\nReference: Government Cloud Development Project\nNo.\nDescriptiond\nQuantity Unit Price Total Amount\n1\nStorage Array 50TB\n1 Unit(s)\n20,000.00\n20,000.00\n2\nStorage Array 50TB\n1 Unit(s)\n20,000.00\n20,000.00\nSubtotal\n40,000.00\nVAT 7%\n2,800.00\nGrand Total (in words): Forty-Two Thousand, Eight Hundred\nGrand Total\n42,800.00\nEuro, Zero Cents\nLess Withholding Tax 3% (on service total of 0.00): 0.00\nNet Payable:42,800.00\nSignature\n(Juan Kelley)\nChief Financial Officer\nAuthorized Signatory",
+    "ocr_confidence": 0.9883131995087578,
+    "layout": {
+      "title": "Purchase Order",
+      "sections": [
+        {
+          "type": "key_value",
+          "text": "PO No.: PO-2025-0007",
+          "position": [
+            434.0,
+            37.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Date: November 08, 2025",
+          "position": [
+            420.0,
+            52.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Project No.: PROJ-2025-56781",
+          "position": [
+            393.0,
+            67.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address: 313 Sanders Rest, Normaview, SD",
+          "position": [
+            56.0,
+            228.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Address: 67595 Anderson Plaza Apt. 865",
+          "position": [
+            311.0,
+            228.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Tax ID: 0994000021239",
+          "position": [
+            56.0,
+            256.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Tax ID: 0105510563900 (Head Office)",
+          "position": [
+            312.0,
+            258.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Reference: Government Cloud Development Project",
+          "position": [
+            56.0,
+            278.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Quantity Unit Price Total Amount",
+          "position": [
+            358.0,
+            321.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total (in words): Forty-Two Thousand, Eight Hundred",
+          "position": [
+            57.0,
+            435.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Grand Total",
+          "position": [
+            405.0,
+            435.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Less Withholding Tax 3% (on service total of 0.00): 0.00",
+          "position": [
+            56.0,
+            476.0
+          ]
+        },
+        {
+          "type": "key_value",
+          "text": "Net Payable:42,800.00",
+          "position": [
+            56.0,
+            494.0
+          ]
+        }
+      ],
+      "all_boxes": [
+        {
+          "text": "PO No.: PO-2025-0007",
+          "bbox": [
+            434.0,
+            37.0,
+            553.0,
+            51.0
+          ],
+          "confidence": 0.9556110501289368,
+          "width": 119.0,
+          "height": 14.0
+        },
+        {
+          "text": "Purchase Order",
+          "bbox": [
+            58.0,
+            52.0,
+            305.0,
+            79.0
+          ],
+          "confidence": 0.9943030476570129,
+          "width": 247.0,
+          "height": 27.0
+        },
+        {
+          "text": "Date: November 08, 2025",
+          "bbox": [
+            420.0,
+            52.0,
+            554.0,
+            65.0
+          ],
+          "confidence": 0.9995326399803162,
+          "width": 134.0,
+          "height": 13.0
+        },
+        {
+          "text": "Project No.: PROJ-2025-56781",
+          "bbox": [
+            393.0,
+            67.0,
+            553.0,
+            80.0
+          ],
+          "confidence": 0.9931720495223999,
+          "width": 160.0,
+          "height": 13.0
+        },
+        {
+          "text": "Buyer:",
+          "bbox": [
+            56.0,
+            192.0,
+            99.0,
+            207.0
+          ],
+          "confidence": 0.991790235042572,
+          "width": 43.0,
+          "height": 15.0
+        },
+        {
+          "text": "Vendor:",
+          "bbox": [
+            310.0,
+            193.0,
+            354.0,
+            207.0
+          ],
+          "confidence": 0.999355137348175,
+          "width": 44.0,
+          "height": 14.0
+        },
+        {
+          "text": "Ministry of Finance",
+          "bbox": [
+            56.0,
+            214.0,
+            156.0,
+            227.0
+          ],
+          "confidence": 0.9999510049819946,
+          "width": 100.0,
+          "height": 13.0
+        },
+        {
+          "text": "Kingdom IT Solutions PCL",
+          "bbox": [
+            311.0,
+            214.0,
+            448.0,
+            227.0
+          ],
+          "confidence": 0.9994686245918274,
+          "width": 137.0,
+          "height": 13.0
+        },
+        {
+          "text": "Address: 313 Sanders Rest, Normaview, SD",
+          "bbox": [
+            56.0,
+            228.0,
+            276.0,
+            241.0
+          ],
+          "confidence": 0.990174412727356,
+          "width": 220.0,
+          "height": 13.0
+        },
+        {
+          "text": "Address: 67595 Anderson Plaza Apt. 865",
+          "bbox": [
+            311.0,
+            228.0,
+            522.0,
+            241.0
+          ],
+          "confidence": 0.9971190094947815,
+          "width": 211.0,
+          "height": 13.0
+        },
+        {
+          "text": "42029",
+          "bbox": [
+            57.0,
+            243.0,
+            91.0,
+            254.0
+          ],
+          "confidence": 0.9993010759353638,
+          "width": 34.0,
+          "height": 11.0
+        },
+        {
+          "text": "Markside, GA 12558",
+          "bbox": [
+            311.0,
+            242.0,
+            415.0,
+            255.0
+          ],
+          "confidence": 0.9590111970901489,
+          "width": 104.0,
+          "height": 13.0
+        },
+        {
+          "text": "Tax ID: 0994000021239",
+          "bbox": [
+            56.0,
+            256.0,
+            181.0,
+            269.0
+          ],
+          "confidence": 0.995042622089386,
+          "width": 125.0,
+          "height": 13.0
+        },
+        {
+          "text": "Tax ID: 0105510563900 (Head Office)",
+          "bbox": [
+            312.0,
+            258.0,
+            507.0,
+            268.0
+          ],
+          "confidence": 0.967501699924469,
+          "width": 195.0,
+          "height": 10.0
+        },
+        {
+          "text": "Reference: Government Cloud Development Project",
+          "bbox": [
+            56.0,
+            278.0,
+            339.0,
+            292.0
+          ],
+          "confidence": 0.9886807203292847,
+          "width": 283.0,
+          "height": 14.0
+        },
+        {
+          "text": "No.",
+          "bbox": [
+            59.0,
+            321.0,
+            82.0,
+            336.0
+          ],
+          "confidence": 0.999310314655304,
+          "width": 23.0,
+          "height": 15.0
+        },
+        {
+          "text": "Descriptiond",
+          "bbox": [
+            193.0,
+            320.0,
+            259.0,
+            337.0
+          ],
+          "confidence": 0.9288161396980286,
+          "width": 66.0,
+          "height": 17.0
+        },
+        {
+          "text": "Quantity Unit Price Total Amount",
+          "bbox": [
+            358.0,
+            321.0,
+            550.0,
+            335.0
+          ],
+          "confidence": 0.977968692779541,
+          "width": 192.0,
+          "height": 14.0
+        },
+        {
+          "text": "1",
+          "bbox": [
+            64.0,
+            349.0,
+            76.0,
+            364.0
+          ],
+          "confidence": 0.9995006322860718,
+          "width": 12.0,
+          "height": 15.0
+        },
+        {
+          "text": "Storage Array 50TB",
+          "bbox": [
+            113.0,
+            349.0,
+            215.0,
+            363.0
+          ],
+          "confidence": 0.9882442951202393,
+          "width": 102.0,
+          "height": 14.0
+        },
+        {
+          "text": "1 Unit(s)",
+          "bbox": [
+            359.0,
+            348.0,
+            406.0,
+            362.0
+          ],
+          "confidence": 0.9966487884521484,
+          "width": 47.0,
+          "height": 14.0
+        },
+        {
+          "text": "20,000.00",
+          "bbox": [
+            414.0,
+            348.0,
+            469.0,
+            362.0
+          ],
+          "confidence": 0.9983294010162354,
+          "width": 55.0,
+          "height": 14.0
+        },
+        {
+          "text": "20,000.00",
+          "bbox": [
+            484.0,
+            348.0,
+            540.0,
+            362.0
+          ],
+          "confidence": 0.9981448650360107,
+          "width": 56.0,
+          "height": 14.0
+        },
+        {
+          "text": "2",
+          "bbox": [
+            65.0,
+            371.0,
+            76.0,
+            387.0
+          ],
+          "confidence": 0.998684823513031,
+          "width": 11.0,
+          "height": 16.0
+        },
+        {
+          "text": "Storage Array 50TB",
+          "bbox": [
+            113.0,
+            372.0,
+            214.0,
+            387.0
+          ],
+          "confidence": 0.9894888401031494,
+          "width": 101.0,
+          "height": 15.0
+        },
+        {
+          "text": "1 Unit(s)",
+          "bbox": [
+            359.0,
+            371.0,
+            407.0,
+            387.0
+          ],
+          "confidence": 0.9995181560516357,
+          "width": 48.0,
+          "height": 16.0
+        },
+        {
+          "text": "20,000.00",
+          "bbox": [
+            413.0,
+            370.0,
+            470.0,
+            388.0
+          ],
+          "confidence": 0.999088704586029,
+          "width": 57.0,
+          "height": 18.0
+        },
+        {
+          "text": "20,000.00",
+          "bbox": [
+            483.0,
+            370.0,
+            541.0,
+            388.0
+          ],
+          "confidence": 0.9868162870407104,
+          "width": 58.0,
+          "height": 18.0
+        },
+        {
+          "text": "Subtotal",
+          "bbox": [
+            422.0,
+            394.0,
+            470.0,
+            408.0
+          ],
+          "confidence": 0.9997010827064514,
+          "width": 48.0,
+          "height": 14.0
+        },
+        {
+          "text": "40,000.00",
+          "bbox": [
+            485.0,
+            394.0,
+            540.0,
+            408.0
+          ],
+          "confidence": 0.9995269775390625,
+          "width": 55.0,
+          "height": 14.0
+        },
+        {
+          "text": "VAT 7%",
+          "bbox": [
+            424.0,
+            414.0,
+            470.0,
+            428.0
+          ],
+          "confidence": 0.9659513831138611,
+          "width": 46.0,
+          "height": 14.0
+        },
+        {
+          "text": "2,800.00",
+          "bbox": [
+            491.0,
+            413.0,
+            541.0,
+            429.0
+          ],
+          "confidence": 0.9992379546165466,
+          "width": 50.0,
+          "height": 16.0
+        },
+        {
+          "text": "Grand Total (in words): Forty-Two Thousand, Eight Hundred",
+          "bbox": [
+            57.0,
+            435.0,
+            341.0,
+            448.0
+          ],
+          "confidence": 0.9926217794418335,
+          "width": 284.0,
+          "height": 13.0
+        },
+        {
+          "text": "Grand Total",
+          "bbox": [
+            405.0,
+            435.0,
+            469.0,
+            446.0
+          ],
+          "confidence": 0.9550015926361084,
+          "width": 64.0,
+          "height": 11.0
+        },
+        {
+          "text": "42,800.00",
+          "bbox": [
+            482.0,
+            434.0,
+            540.0,
+            448.0
+          ],
+          "confidence": 0.9880545139312744,
+          "width": 58.0,
+          "height": 14.0
+        },
+        {
+          "text": "Euro, Zero Cents",
+          "bbox": [
+            56.0,
+            448.0,
+            136.0,
+            461.0
+          ],
+          "confidence": 0.999442994594574,
+          "width": 80.0,
+          "height": 13.0
+        },
+        {
+          "text": "Less Withholding Tax 3% (on service total of 0.00): 0.00",
+          "bbox": [
+            56.0,
+            476.0,
+            347.0,
+            489.0
+          ],
+          "confidence": 0.9776950478553772,
+          "width": 291.0,
+          "height": 13.0
+        },
+        {
+          "text": "Net Payable:42,800.00",
+          "bbox": [
+            56.0,
+            494.0,
+            183.0,
+            507.0
+          ],
+          "confidence": 0.9496734142303467,
+          "width": 127.0,
+          "height": 13.0
+        },
+        {
+          "text": "Signature",
+          "bbox": [
+            315.0,
+            587.0,
+            370.0,
+            603.0
+          ],
+          "confidence": 0.9977604746818542,
+          "width": 55.0,
+          "height": 16.0
+        },
+        {
+          "text": "(Juan Kelley)",
+          "bbox": [
+            404.0,
+            611.0,
+            474.0,
+            625.0
+          ],
+          "confidence": 0.9993587732315063,
+          "width": 70.0,
+          "height": 14.0
+        },
+        {
+          "text": "Chief Financial Officer",
+          "bbox": [
+            380.0,
+            627.0,
+            497.0,
+            643.0
+          ],
+          "confidence": 0.9963711500167847,
+          "width": 117.0,
+          "height": 16.0
+        },
+        {
+          "text": "Authorized Signatory",
+          "bbox": [
+            383.0,
+            645.0,
+            494.0,
+            660.0
+          ],
+          "confidence": 0.9981827735900879,
+          "width": 111.0,
+          "height": 15.0
+        }
+      ],
+      "features": {
+        "has_table": true,
+        "num_key_value_pairs": 13,
+        "text_density": 0.42,
+        "total_lines": 42
+      }
+    },
+    "classification": {
+      "doc_type": "purchase_order",
+      "confidence": 0.95
+    },
+    "detected_language": "en",
+    "processing_time": 3.743821620941162,
+    "total_pages": 1,
+    "processed_pages": 1
+  }
+]
